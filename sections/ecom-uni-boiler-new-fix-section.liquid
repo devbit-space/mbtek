@@ -1,0 +1,1607 @@
+{% comment %}
+ EComposer (https://ecomposer.io)
+ You SHOULD NOT modify source code in this page because
+ It is automatically generated from EComposer
+ At 2026-02-05 21:13:36
+ {% endcomment %} 
+ 
+ {% assign ecom_root_url = routes.root_url %}
+ {% if ecom_root_url != '/'%}
+ {% assign ecom_root_url = routes.root_url | append: '/' %}
+ {% endif %}
+ <link rel="stylesheet" media="print" onload="this.media='all'" id="ecom-vendors-modal_css" href="https://cdn.ecomposer.app/vendors/css/ecom_modal.css" /><link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=2.1" /><noscript><link rel="stylesheet" media="all" onload="this.media='all'" id="ecom-vendors-modal_css" href="https://cdn.ecomposer.app/vendors/css/ecom_modal.css" /><link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=2.1" /></noscript><script type="text/javascript" asyc="async" id="ecom-vendors-modal_js" src="https://cdn.ecomposer.app/vendors/js/ecom_modal_new.js" ></script>
+{%capture section_id %}ecom-uni-boiler-new-fix-section{% endcapture%}{% if section and section_id == section.id and headless == true %}
+{{ content_for_header }}
+{% render 'ecom_header', ECOM_THEME: true %}{% endif %}<link href="https://fonts.googleapis.com/css?family=Jost:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Open+Sans:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Epilogue:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/>
+{{'ecom-65fb35f0989d127fa50b2b92.css' | asset_url | stylesheet_tag }}
+<script src="{{'ecom-65fb35f0989d127fa50b2b92.js' | asset_url }}" defer="defer"></script>
+<script type="text/javascript" class="ecom-page-info">
+ window.EComposer = window.EComposer || {};
+ window.EComposer.TEMPLATE_ID="65fb35f0989d127fa50b2b92";
+ window.EComposer.SECTION = {"title":"Uni Boiler Test fix version","type":"section","slug":"ecom-uni-boiler-new-fix","plan_id":5,"template_id":"65fb35f0989d127fa50b2b92"};
+ </script>
+<div class="ecom-builder" id="ecom-uni-boiler-new-fix"><div class="ecom-sections" data-section-id="{{section.id}}">
+ {% comment %}
+ // Reactive
+ * this.data.settings.product
+ {% endcomment %}
+ {% liquid
+ unless recommendations.performed
+ if request.page_type != 'product' or product == blank
+ assign selected_product = 'uni-15-boiler-65k-btu'
+ if selected_product == blank or selected_product == '' or all_products[selected_product] == blank
+ assign product = collections['all'].products.first
+ else
+ assign product = all_products[selected_product]
+ if product.id == blank
+ assign product = collections['all'].products.last
+ endif
+ endif
+ endif
+ endunless
+ %}
+ {%- if product != blank -%}
+ {%- capture ec_form_id -%}product_form_{{ product.id }}_ecom-68onbr0c9p{%- endcapture -%}
+ {%- form 'product', product, id: ec_form_id, class: "ecom-product-form ecom-product-form--single ecom-click", product_id: product.id, data-product_id: product.id,data-product-id: product.id, data-handle: product.handle-%}
+ <section class="ecom-row ecom-core ecom-section ecom-68onbr0c9p" data-id="ecom-68onbr0c9p" style="z-index: inherit;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-ogdxdl02n8r"><div class="core__column--wrapper" id="ecom-ogdxdl02n8r"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-b4knhdimf2"><div class="ecom-core ecom-group core__block ecom-tjbnuiuv2tb"> <div class="core__group--wrapper tabs__wrapper ecom__element ecom__tabs tabs__wrapper--horizontal" data-r="" style=""><div class="tabs__navs-wrapper ecom-flex tabs__navs--horizontal"><div class="tabs__navs"><div class="tabs__navs--items"><div class="ecom-items tabs__nav ecom-item-active" data-target="" data-target-id="#ecom-1sg3fhtikt4"><div class="tabs_nav--content_right"><div class="tabs_nav--content"><h3 class="tabs_nav--text ecom-items--text">Features</h3></div><div class="tabs_nav--sub-text"></div></div></div><div class="ecom-items tabs__nav" data-target="" data-target-id="#ecom-jhtsu757ypf"><div class="tabs_nav--content_right"><div class="tabs_nav--content"><h3 class="tabs_nav--text ecom-items--text">Specs</h3></div><div class="tabs_nav--sub-text"></div></div></div><div class="ecom-items tabs__nav" data-target="" data-target-id="#ecom-1mrk7k0hpns"><div class="tabs_nav--content_right"><div class="tabs_nav--content"><h3 class="tabs_nav--text ecom-items--text">Reviews / Q&amp;A</h3></div><div class="tabs_nav--sub-text"></div></div></div><div class="ecom-items tabs__nav" data-target="" data-target-id="#ecom-z17e7drod0o"><div class="tabs_nav--content_right"><div class="tabs_nav--content"><div class="tabs_nav--text ecom-items--text">Manual</div></div><div class="tabs_nav--sub-text"></div></div></div></div></div></div><div class="core__group--items"><div id="ecom-1sg3fhtikt4" class="core__group--item tab__item ecom-item-active ecom-item-group-init" data-id="ecom-1sg3fhtikt4" style=""><div class="core__group--body tabs__body"><div class="core__blocks"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-no5p7woasg"><div class="ecom-row ecom-core core__block ecom-09m79fiqvni6" data-id="ecom-09m79fiqvni6" style="z-index: inherit;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-m0wmjtrpgj9"><div class="core__column--wrapper" id="ecom-m0wmjtrpgj9"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-zo2qxexo03o"><div class="ecom-row ecom-core core__block ecom-dcx0xd4ag4p" data-id="ecom-dcx0xd4ag4p" style="z-index: inherit;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first ecom-bnp7l2ly0mm"><div class="core__column--wrapper" id="ecom-bnp7l2ly0mm"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-n14n2hau0g8"><div class="ecom__element element__heading ecom-element ecom-html ecom-type-deffault" section_id="ecom-68onbr0c9p" deep="3"><h3 class="ecom__heading ecom-db"><div>UNI Wood Boiler</div><div><font color="#ff9900">Main Features</font></div></h3></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-bs9hny28czb"><div class="ecom-row ecom-core core__block ecom-fruynkibmi" data-id="ecom-fruynkibmi" style="z-index: inherit;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first ecom-ww8hunowzj7"><div class="core__column--wrapper" id="ecom-ww8hunowzj7"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-0qig5t9izzyh"><div class="ecom-element ecom-base-iconlist" section_id="ecom-68onbr0c9p" deep="4"><ul class="ecom-iconlist--list" data-layout="default"><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM320 352h-48V144c0-5.906-3.25-11.31-8.453-14.09c-5.172-2.812-11.5-2.5-16.42 .7813l-48 32C191.8 167.6 189.8 177.5 194.7 184.9c4.875 7.344 14.8 9.312 22.19 4.438L240 173.9V352H192c-8.844 0-16 7.156-16 16S183.2 384 192 384h128c8.844 0 16-7.156 16-16S328.8 352 320 352z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Fire Box</p><div class="ecom-iconlist--des">Includes a large loading chamber</div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM336 352H218.5l87.27-76.5c34.63-30.38 38.64-81.88 9.172-117.2c-14.66-17.56-35.28-28.22-58.08-30c-22.95-2-44.84 5.5-62.02 20.56L177.6 163.9C170.1 169.8 170.3 179.8 176.1 186.5C181.9 193.2 192 193.8 198.7 188l17.27-15.09C226.6 163.6 240.2 159.3 254.4 160.2c14.12 1.125 26.91 7.719 36 18.62c18.27 21.91 15.77 53.81-5.688 72.66l-119.3 104.5c-5.016 4.406-6.781 11.44-4.422 17.66C163.4 379.9 169.3 384 176 384h160c8.844 0 16-7.156 16-16S344.8 352 336 352z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Smart Controller</p><div class="ecom-iconlist--des">Multiple customizable options</div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM272 224H251.3l79.16-67.84c5.094-4.375 6.922-11.44 4.594-17.72C332.7 132.2 326.7 128 320 128H176C167.2 128 160 135.2 160 144S167.2 160 176 160h100.8L197.6 227.8C192.5 232.2 190.7 239.3 193 245.6C195.3 251.8 201.3 256 208 256h64C298.5 256 320 277.5 320 304S298.5 352 272 352H217.5c-11.97 0-22.55-7.625-26.33-19c-2.797-8.344-11.8-12.94-20.25-10.12c-8.375 2.812-12.91 11.88-10.12 20.25C168.1 367.6 191.8 384 217.5 384H272c44.11 0 80-35.88 80-80S316.1 224 272 224z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Automated Fan</p><div class="ecom-iconlist--des">Several speed options</div></div></div></li></ul></div></div> </div></div></div></div> <div class="ecom-column ecom-core core__column--last ecom-w901cc80my"><div class="core__column--wrapper" id="ecom-w901cc80my"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-eb6pkeuapqj"><div class="ecom-element ecom-base-iconlist" section_id="ecom-68onbr0c9p" deep="4"><ul class="ecom-iconlist--list" data-layout="default"><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM336 288H320V208C320 199.2 312.8 192 304 192S288 199.2 288 208V288H183.6l55.23-138.1c3.281-8.188-.7187-17.5-8.922-20.78C221.8 125.9 212.4 129.8 209.1 138.1l-64 160C143.2 303 143.8 308.6 146.8 312.1C149.7 317.4 154.7 320 160 320h128v48c0 8.844 7.156 16 16 16s16-7.156 16-16V320h16c8.844 0 16-7.156 16-16S344.8 288 336 288z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Burning time</p><div class="ecom-iconlist--des">Up to 24 Hours</div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM285.9 233.5L204 223.6L220.4 160H320c8.844 0 16-7.156 16-16S328.8 128 320 128H208C200.7 128 194.3 132.9 192.5 140l-24 93.31C167.4 237.8 168.2 242.6 170.8 246.4C173.4 250.2 177.5 252.7 182.1 253.2l99.86 12C303.6 268 320 286.6 320 308.4C320 332.5 300.5 352 276.4 352H218.4c-12.36 0-23.28-7.875-27.2-19.59C188.4 324 179.3 319.4 170.9 322.3c-8.391 2.812-12.91 11.88-10.11 20.25C169.1 367.3 192.2 384 218.4 384h58.06C318.1 384 352 350.1 352 308.4C352 270.5 323.6 238.3 285.9 233.5z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Heat exchanger</p><div class="ecom-iconlist--des">Efficient tubular design</div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM265.4 192.1l48.19-36.14c7.062-5.312 8.5-15.34 3.219-22.41C313.7 130.2 308.8 128 304 128c-3.344 0-6.719 1.031-9.594 3.188L204.8 198.4C163.2 229.6 160 277.7 160 288c0 52.94 43.06 96 96 96s96-43.06 96-96C352 238.3 313.9 197.8 265.4 192.1zM256 352c-35.35 0-64-28.65-64-64c0-35.35 28.65-64 64-64s64 28.65 64 64C320 323.3 291.3 352 256 352z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Boiler Steel Frame</p><div class="ecom-iconlist--des">High-strength grade, 5mm thick&nbsp;</div></div></div></li></ul></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div> <div class="ecom-column ecom-core core__column--last ecom-h010tbakh97"><div class="core__column--wrapper" id="ecom-h010tbakh97"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-wsqimghlrun"><div class="ecom-element ecom-base-image" section_id="ecom-68onbr0c9p" deep="3"><figure><div class="ecom-container-image ecom-image-align"><div class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay" style=""><a href="https://cdn.shopify.com/s/files/1/2939/8336/files/UNI-main-features.jpg?v=1659230790" class="ecom-image-picture-link ecom-image-picture ecom-base-image-container-overlay ecom-flex"><picture><img class="" loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/UNI-main-features.jpg?v=1659230790" alt="UNI-main-features"></picture></a></div></div></figure></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-tqyisgrp39"><div class="ecom-row ecom-core core__block ecom-ck4drtblu4b" data-id="ecom-ck4drtblu4b" style="z-index: inherit;"><div class="core__row--columns"></div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-sm8zkjwrwlm"><div data-v-b0f5e792="" class="ecom__element ecom-element element__code exporting" section_id="ecom-68onbr0c9p" deep="1"><div class="title-features">
+ <h1>Main Features</h1>
+</div>
+<div class="container">
+ <div class="flip-card grid-a">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div class="front-container">
+ <h2>Thickness nearly 1/4"</h2>
+ <svg
+ xmlns="http://www.w3.org/2000/svg"
+ width="35px"
+ height="35px"
+ viewBox="0 0 48 48"
+ >
+ <title>line-thickness-solid</title>
+ <g id="Layer_2" data-name="Layer 2">
+ <g id="invisible_box" data-name="invisible box">
+ <rect width="48" height="48" fill="none" />
+ </g>
+ <g id="icons_Q2" data-name="icons Q2">
+ <rect x="4" y="40" width="40" height="2" rx="1" ry="1" />
+ <rect x="4" y="31" width="40" height="4" rx="1" ry="1" />
+ <rect x="4" y="20" width="40" height="6" rx="1" ry="1" />
+ <rect x="4" y="7" width="40" height="8" rx="1" ry="1" />
+ </g>
+ </g>
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ UNI boilers are constructed with
+ <span style="letter-spacing: normal">ASTM A106,&nbsp;</span> the
+ highest quality certified boiler steel with powder coated boiler
+ casing. This unit is distinguished by its enlarged loading chamber
+ featuring durable cast-iron grates. High-quality multi-layer
+ coating, non-combustible 2" insulation, and thermal protection
+ systems ensure long-term and worry-free operation.
+ </p>
+ </div>
+ </div>
+ </div>
+
+ <div class="flip-card grid-b">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div class="front-container">
+ <h2>Powerful controller</h2>
+ <svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:serif="http://www.serif.com/"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ fill="#000000"
+ width="45px"
+ height="45px"
+ viewBox="0 0 48 48"
+ style="
+ fill-rule: evenodd;
+ clip-rule: evenodd;
+ stroke-linejoin: round;
+ stroke-miterlimit: 1.41421;
+ "
+ version="1.1"
+ xml:space="preserve"
+ >
+ <g id="configuration_dashboard">
+ <g id="window">
+ <path
+ d="M3.745,35.693L3.745,12.764C3.745,11.093 5.101,9.738 6.771,9.738L41.42,9.738C43.088,9.738 44.448,11.091 44.448,12.764L44.448,35.693C44.448,37.363 43.091,38.719 41.42,38.719L6.771,38.719C5.101,38.719 3.745,37.363 3.745,35.693ZM42.534,35.693L42.534,12.764C42.534,12.153 42.036,11.653 41.42,11.653L6.771,11.653C6.158,11.653 5.661,12.151 5.661,12.764L5.661,35.693C5.661,36.305 6.158,36.803 6.771,36.803L41.42,36.803C42.034,36.803 42.534,36.305 42.534,35.693Z"
+ id="window1"
+ />
+
+ <path
+ d="M7.107,13.576C7.107,13.07 7.52,12.657 8.026,12.657C8.533,12.657 8.944,13.07 8.944,13.576C8.944,14.081 8.533,14.493 8.026,14.493C7.52,14.493 7.107,14.081 7.107,13.576ZM9.707,13.576C9.707,13.07 10.119,12.657 10.625,12.657C11.131,12.657 11.544,13.07 11.544,13.576C11.544,14.081 11.131,14.493 10.625,14.493C10.119,14.493 9.707,14.081 9.707,13.576ZM12.306,13.576C12.306,13.07 12.718,12.657 13.223,12.657C13.729,12.657 14.142,13.07 14.142,13.576C14.142,14.081 13.729,14.493 13.223,14.493C12.718,14.493 12.306,14.081 12.306,13.576Z"
+ id="window-actions"
+ />
+ </g>
+
+ <g id="gauge-bottom">
+ <path
+ d="M25.933,32.62C25.933,28.904 28.946,25.889 32.664,25.889C36.382,25.889 39.397,28.904 39.397,32.62C39.397,32.913 39.156,33.151 38.865,33.151L26.465,33.151C26.172,33.151 25.933,32.913 25.933,32.62ZM32.664,26.953C29.729,26.953 27.316,29.187 27.025,32.066L38.303,32.066C38.011,29.187 35.596,26.953 32.664,26.953Z"
+ id="gauge"
+ />
+
+ <path
+ d="M31.711,32.698L29.776,29.075L33.157,31.443L31.711,32.698Z"
+ id="pointer"
+ />
+
+ <path
+ d="M32.661,30.889C33.492,30.889 34.169,31.566 34.169,32.397C34.169,33.228 33.492,33.905 32.661,33.905C31.83,33.905 31.153,33.228 31.153,32.397C31.153,31.566 31.83,30.889 32.661,30.889Z"
+ id="center"
+ />
+ </g>
+
+ <g id="gauge-top">
+ <path
+ d="M25.931,22.943C25.931,19.228 28.944,16.213 32.664,16.213C36.38,16.213 39.395,19.228 39.395,22.943C39.395,23.237 39.154,23.476 38.862,23.476L26.463,23.476C26.17,23.476 25.931,23.237 25.931,22.943ZM32.664,17.277C29.727,17.277 27.314,19.511 27.023,22.391L38.3,22.391C38.009,19.511 35.594,17.277 32.664,17.277Z"
+ id="gauge1"
+ />
+
+ <path
+ d="M33.617,23.023L35.551,19.398L32.17,21.767L33.617,23.023Z"
+ id="pointer1"
+ />
+
+ <path
+ d="M32.663,21.213C31.832,21.213 31.155,21.89 31.155,22.721C31.155,23.552 31.832,24.229 32.663,24.229C33.494,24.229 34.171,23.552 34.171,22.721C34.171,21.89 33.494,21.213 32.663,21.213Z"
+ id="center1"
+ />
+ </g>
+
+ <g id="vertical-trackbar">
+ <path
+ d="M20.075,32.726L20.075,18.009C20.075,17.718 20.313,17.477 20.607,17.477C20.899,17.477 21.139,17.718 21.139,18.009L21.139,32.726C21.139,33.02 20.899,33.258 20.607,33.258C20.313,33.258 20.075,33.02 20.075,32.726Z"
+ id="line"
+ />
+
+ <path
+ d="M18.321,28.73C18.321,27.544 19.288,26.577 20.474,26.577C21.66,26.577 22.627,27.544 22.627,28.73C22.627,29.916 21.66,30.883 20.474,30.883C19.288,30.883 18.321,29.916 18.321,28.73Z"
+ id="position"
+ />
+ </g>
+
+ <path
+ d="M15.634,33.641L12.999,33.641L12.999,31.002L15.634,31.002L15.634,33.641ZM15.634,29.132L12.999,29.132L12.999,26.5L15.634,26.5L15.634,29.132ZM15.634,24.623L12.999,24.623L12.999,21.993L15.634,21.993L15.634,24.623ZM15.634,20.116L12.999,20.116L12.999,17.477L15.634,17.477L15.634,20.116ZM11.432,33.641L8.794,33.641L8.794,31.002L11.432,31.002L11.432,33.641ZM11.432,29.132L8.794,29.132L8.794,26.5L11.432,26.5L11.432,29.132ZM11.432,24.623L8.794,24.623L8.794,21.993L11.432,21.993L11.432,24.623ZM11.432,20.116L8.794,20.116L8.794,17.477L11.432,17.477L11.432,20.116Z"
+ id="grid"
+ />
+ </g>
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ Our boiler is outfitted with the most recent controller, allowing
+ you to automatically control the operation of the fan with smooth
+ modulation, the central heating pump (CH), and the hot water pump
+ (DHW). You will also be able to program the combustion process
+ based on the fuel type and operating conditions.
+ </p>
+ </div>
+ </div>
+ </div>
+ <div class="flip-card grid-d">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div>
+ <h2>
+ A heat source you can count on
+ </h2>
+ <svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1"
+ id="Uploaded to svgrepo.com"
+ width="45px"
+ height="45px"
+ viewBox="0 0 32 32"
+ xml:space="preserve"
+ >
+ <style type="text/css">
+ .feather_een {
+ fill: #0b1719;
+ }
+ </style>
+ <path
+ class="feather_een"
+ d="M16,25.092V9.5C16,9.224,15.776,9,15.5,9S15,9.224,15,9.5v15.592c-0.581,0.207-1,0.756-1,1.408 c0,0.828,0.672,1.5,1.5,1.5s1.5-0.672,1.5-1.5C17,25.848,16.581,25.298,16,25.092z M15.5,27c-0.276,0-0.5-0.224-0.5-0.5 s0.224-0.5,0.5-0.5s0.5,0.224,0.5,0.5S15.776,27,15.5,27z M19,22.257V3c0-1.657-1.343-3-3-3h-1c-1.657,0-3,1.343-3,3v19.257 c-1.221,1.009-2,2.535-2,4.243c0,3.038,2.462,5.5,5.5,5.5s5.5-2.462,5.5-5.5C21,24.792,20.221,23.266,19,22.257z M15.5,31 c-2.481,0-4.5-2.019-4.5-4.5c0-1.347,0.597-2.613,1.637-3.472L12.671,23H13.5c0.276,0,0.5-0.224,0.5-0.5S13.776,22,13.5,22H13v-2 h0.5c0.276,0,0.5-0.224,0.5-0.5S13.776,19,13.5,19H13v-2h0.5c0.276,0,0.5-0.224,0.5-0.5S13.776,16,13.5,16H13v-2h0.5 c0.276,0,0.5-0.224,0.5-0.5S13.776,13,13.5,13H13v-2h0.5c0.276,0,0.5-0.224,0.5-0.5S13.776,10,13.5,10H13V8h0.5 C13.776,8,14,7.776,14,7.5S13.776,7,13.5,7H13V5h0.5C13.776,5,14,4.776,14,4.5S13.776,4,13.5,4H13V3c0-1.103,0.897-2,2-2h1 c1.103,0,2,0.897,2,2v19.728l0.363,0.3C19.403,23.887,20,25.153,20,26.5C20,28.981,17.981,31,15.5,31z"
+ />
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ This boiler is clean, full combustion extracts the greatest amount
+ of heat with a guaranteed efficiency of 86 % or more, using micro
+ air metering in the lower and higher fire chambers.
+ </p>
+ </div>
+ </div>
+ </div>
+
+ <div class="flip-card grid-e">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div>
+ <h2>Up to 24 hours</h2>
+ <svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ height="35px"
+ width="35px"
+ version="1.1"
+ id="_x32_"
+ viewBox="0 0 512 512"
+ xml:space="preserve"
+ >
+ <style type="text/css">
+ .st0 {
+ fill: #000000;
+ }
+ </style>
+ <g>
+ <path
+ class="st0"
+ d="M165.334,217.207l55.888,43.111c2.151,17.38,16.802,30.896,34.778,30.896c19.453,0,35.214-15.77,35.214-35.214 c0-0.754-0.174-1.452-0.222-2.198l81.904-96.896c5.722-6.413,5.818-15.651,0.246-20.604c-5.579-4.968-14.73-3.777-20.436,2.635 l-80.485,85.984c-4.873-2.556-10.341-4.135-16.222-4.135c-6.302,0-12.126,1.786-17.238,4.683l-52.626-36.643 c-6.786-5-16.961-2.683-22.715,5.159C157.683,201.809,158.524,212.214,165.334,217.207z"
+ />
+ <path
+ class="st0"
+ d="M256,0c-11.222,0-20.317,9.096-20.317,20.318c0,11.222,9.096,20.317,20.317,20.317 c59.54,0.008,113.246,24.072,152.286,63.079c39.008,39.032,63.072,92.746,63.079,152.286 c-0.007,59.54-24.071,113.246-63.079,152.286c-39.04,39.008-92.746,63.071-152.286,63.079 c-59.539-0.008-113.254-24.072-152.285-63.079C64.707,369.246,40.643,315.54,40.635,256c0.008-43.262,12.77-83.436,34.699-117.15 l18.857,14.094c2.04,1.524,4.738,1.905,7.127,1c2.381-0.904,4.159-2.944,4.683-5.452l12.69-60.023 c2.262-3.882,3.23-8.342,2.682-12.723l5.738-27.127c0.611-2.856-0.508-5.794-2.834-7.548c-2.342-1.738-5.476-1.976-8.048-0.579 l-89.786,48.54c-2.254,1.23-3.722,3.5-3.904,6.047c-0.191,2.54,0.936,5.016,2.984,6.548l17.174,12.833 C15.746,155.016-0.007,203.706,0,256c0.016,141.396,114.604,255.984,256,256c141.397-0.016,255.985-114.604,256-256 C511.985,114.604,397.397,0.016,256,0z"
+ />
+ </g>
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ The spacious fuel loading chamber and variable heat output from 30
+ to 100 percent are features you will only find in UNI. It is also
+ highly efficient with an exhaust gas maximum temperature of less
+ than 260°F / 300°F. When combined with a buffer tank, you can
+ access the gasification mode, which allows you to extract the most
+ energy from your solid fuel.
+ </p>
+ </div>
+ </div>
+ </div>
+
+
+ {% assign sca_product = product -%}
+ {% assign sca_product_id_str = sca_product.id | append: '' %}
+ {% assign sca_first_group = "913671159851,7508738015409,1864244363307" | split: "," %}
+ {% assign sca_second_group = "1656110415915,1656106516523,1549549568043" | split: "," %}
+ {% assign sca_third_group = "920825561131,920726274091" | split: "," %}
+ {% if sca_first_group contains sca_product_id_str %} 
+ <div class="item7"
+ style="height: 500px;max-heigth:90vh;background: url('https://cdn.shopify.com/s/files/1/2939/8336/files/2_UNI_corporate.png?v=1756420653') no-repeat scroll center center/cover;">
+ <div>
+ <h1></h1>
+ </div>
+ </div>
+ {% elsif sca_second_group contains sca_product_id_str %}
+ <div class="item7"
+ style="height: 500px;max-heigth:90vh;background: url('https://cdn.shopify.com/s/files/1/2939/8336/files/2_UNI_livestock_heating.png?v=1756420652') no-repeat scroll center center/cover;">
+ <div>
+ <h1></h1>
+ </div>
+ </div>
+ {% else %}
+ <div class="item7"
+ style="height: 500px;max-heigth:90vh;background: url('https://cdn.shopify.com/s/files/1/2939/8336/files/2_UNI_warehause.png?v=1756420653') no-repeat scroll center center/cover;">
+ <div>
+ <h1></h1>
+ </div>
+ </div>
+ {% endif %}
+</div>
+
+<script>
+
+ const flipCards = document.querySelectorAll(".flip-card");
+
+ flipCards.forEach((card) => {
+ card.addEventListener("click", () => {
+ card.classList.toggle("flipped");
+ });
+ });
+</script></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-cxnffj6husf"><div data-v-b0f5e792="" class="ecom__element ecom-element element__code exporting" section_id="ecom-68onbr0c9p" deep="1"> <div class="container-video">
+ <h1 class="titleSlider-video">Customer video reviews</h1>
+ <div class="wrapper-video">
+ <svg id="left-video" width="24px" height="24px" viewBox="0 0 24 24" stroke-width="1.5" fill="none"
+ xmlns="http://www.w3.org/2000/svg" color="#000000" class="arrow-left">
+ <path d="M11 6L5 12L11 18" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+ stroke-linejoin="round"></path>
+ <path d="M19 6L13 12L19 18" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+ stroke-linejoin="round"></path>
+ </svg>
+ <div class="carousel-video">
+ <iframe
+ class="image-item"
+ id="ecom-elements__popup-video-ecom-65hwy0rrzw8"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/avICywxA5Ws?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=avICywxA5Ws&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/avICywxA5Ws?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=avICywxA5Ws&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-2ia8gqao60x"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/ELsYjO7KzH8?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=ELsYjO7KzH8&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/ELsYjO7KzH8?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=ELsYjO7KzH8&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-urjj52c4gbo"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/1BNCRVlReyE?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=1BNCRVlReyE&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/1BNCRVlReyE?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=1BNCRVlReyE&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-qk5opyznt3m"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/hs89g6QcDCM?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=hs89g6QcDCM&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/hs89g6QcDCM?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=hs89g6QcDCM&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-gcye7a6c6th"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/eTY8w8yTCqg?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=eTY8w8yTCqg&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/eTY8w8yTCqg?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=eTY8w8yTCqg&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ class="image-item"
+ id="ecom-elements__popup-video-ecom-65hwy0rrzw8"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/avICywxA5Ws?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=avICywxA5Ws&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/avICywxA5Ws?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=avICywxA5Ws&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <div class="youtube-style-box">
+ <a href="https://www.youtube.com/@mbtekofficial" target="_blank" class="play-button">View more
+ videos on our <img src="https://www.gstatic.com/youtube/img/branding/youtubelogo/svg/youtubelogo.svg" alt="YouTube Logo" class="youtube-logo"></a>
+ </div>
+ </div>
+ <svg id="right-video" width="24px" height="24px" viewBox="0 0 24 24" stroke-width="1.5" fill="none"
+ xmlns="http://www.w3.org/2000/svg" color="#000000" class="arrow-right">
+ <path d="M13 6L19 12L13 18" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+ stroke-linejoin="round"></path>
+ <path d="M5 6L11 12L5 18" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+ stroke-linejoin="round"></path>
+ </svg>
+ </div>
+ </div>
+ <script>
+ const carouselVideo = document.querySelector(".carousel-video"),
+ firstVideo = carouselVideo.querySelectorAll("iframe")[0],
+ arrowVideoIcons = document.querySelectorAll(".wrapper-video svg");
+
+ let isDragVideoStart = false,
+ isDraggingVideo = false,
+ prevPageVideoX,
+ prevScrollLeftVideo,
+ positionVideoDiff;
+ const showHideVideoIcons = () => {
+ // showing and hiding prev/next icon according to carouselVideo scroll left value
+ let scrollVideoWidth =
+ carouselVideo.scrollWidth - carouselVideo.clientWidth; // getting max scrollable width
+ arrowVideoIcons[0].style.display =
+ carouselVideo.scrollLeft == 0 ? "none" : "block";
+ arrowVideoIcons[1].style.display =
+ carouselVideo.scrollLeft == scrollVideoWidth ? "none" : "block";
+ };
+ arrowVideoIcons.forEach((icon) => {
+ icon.addEventListener("click", () => {
+ let firstVideoWidth = firstVideo.clientWidth +
+ 14; // getting first img width & adding 14 margin value
+ // if clicked icon is left, reduce width value from the carouselVideo scroll left else add to it
+ carouselVideo.scrollLeft +=
+ icon.id == "left-video" ? -firstVideoWidth : firstVideoWidth;
+ setTimeout(() => showHideVideoIcons(), 60); // calling showHideVideoIcons after 60ms
+ });
+ });
+ const autoVideoSlide = () => {
+ // if there is no image left to scroll then return from here
+ if (
+ carouselVideo.scrollLeft -
+ (carouselVideo.scrollVideoWidth - carouselVideo.clientWidth) >
+ -1 ||
+ carouselVideo.scrollLeft <= 0
+ )
+ return;
+ positionVideoDiff = Math.abs(positionVideoDiff); // making positionVideoDiff value to positive
+ let firstVideoWidth = firstVideo.clientWidth + 14;
+ // getting difference value that needs to add or reduce from carouselVideo left to take middle img center
+ let valVideoDiff = firstVideoWidth - positionVideoDiff;
+ if (carouselVideo.scrollLeft > prevScrollLeftVideo) {
+ // if user is scrolling to the right
+ return (carouselVideo.scrollLeft +=
+ positionVideoDiff > firstVideoWidth / 3 ?
+ valVideoDiff :
+ -positionVideoDiff);
+ }
+ // if user is scrolling to the left
+ carouselVideo.scrollLeft -=
+ positionVideoDiff > firstVideoWidth / 3 ? valVideoDiff : -positionVideoDiff;
+ };
+ const dragVideoStart = (e) => {
+ // updatating global variables value on mouse down event
+ isDragVideoStart = true;
+ prevPageVideoX = e.pageX || e.touches[0].pageX;
+ prevScrollLeftVideo = carouselVideo.scrollLeft;
+ };
+ const draggingVideo = (e) => {
+ // scrolling images/carouselVideo to left according to mouse pointer
+ if (!isDragVideoStart) return;
+ e.preventDefault();
+ isDraggingVideo = true;
+ carouselVideo.classList.add("dragging-video");
+ positionVideoDiff = (e.pageX || e.touches[0].pageX) - prevPageVideoX;
+ carouselVideo.scrollLeft = prevScrollLeftVideo - positionVideoDiff;
+ showHideVideoIcons();
+ };
+ const dragVideoStop = () => {
+ isDragVideoStart = false;
+ carouselVideo.classList.remove("dragging-video");
+ if (!isDraggingVideo) return;
+ isDraggingVideo = false;
+ autoVideoSlide();
+ };
+ carouselVideo.addEventListener("mousedown", dragVideoStart);
+ carouselVideo.addEventListener("touchstart", dragVideoStart);
+ document.addEventListener("mousemove", draggingVideo);
+ carouselVideo.addEventListener("touchmove", draggingVideo);
+ document.addEventListener("mouseup", dragVideoStop);
+ carouselVideo.addEventListener("touchend", dragVideoStop);
+ </script></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-onvos64udi"><div data-v-b0f5e792="" class="ecom__element ecom-element element__code exporting" section_id="ecom-68onbr0c9p" deep="1"> <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@2.4.21/dist/css/splide.min.css" />
+
+<style>
+ .splideTestimonials {
+ box-sizing: border-box;
+ font-family: "Epilogue", sans-serif;
+ max-width: 1024px;
+ margin: 1rem auto;
+ }
+
+ .splideTestimonials .splide__slide {
+ padding: 2rem 1rem;
+ display: flex;
+ justify-content: center;
+ background: white;
+ }
+
+ .splideTestimonials .splide__slide__container {
+ max-width: 800px;
+ text-align: center;
+ }
+
+ .splideTestimonials .slide__content {
+ margin: 1rem 0;
+ font-size: 1.3rem;
+ }
+
+ .splideTestimonials .slide-img__wrapper {
+ display: flex;
+ align-items: center;
+ }
+
+ .splideTestimonials .slide-img {
+ width: 60px;
+ height: 60px;
+ border-radius: 50%;
+ max-width: 100%;
+ max-height: 100%;
+ }
+
+ .splideTestimonials .slide-img__caption {
+ margin-left: 1rem;
+ }
+
+ .splideTestimonials .slide-img__caption span {
+ color: #ff6801;
+ font-weight: 500;
+ }
+
+ /* Adding custom styling to the pagination */
+ .splideTestimonials .splide__pagination__page.is-active {
+ /* here I have changed the scale from 1.4 to 1.5 */
+ transform: scale(1.5);
+ /* changed from default bg-color to blue */
+ background: #ff6801;
+ }
+
+ .splideTestimonials .splide__arrow {
+ background: white;
+ box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+ color: #ff6801;
+ font-size: 1rem;
+ padding: 0.5rem;
+ height: 2.5rem !important;
+ width: 2.5rem !important;
+ transition: .15s;
+ border-radius: 50% !important;
+ }
+
+ .splide__arrow:hover {
+ scale: 1.2;
+ color: white;
+ fill: white;
+ background: #ff6801;
+ }
+
+ /* Content */
+
+
+
+ .testimonial {
+ display: flex;
+ flex-direction: column;
+ }
+
+
+ .testimonial .description .stars {
+ color: #ff6801;
+ font-size: 1.5rem;
+ margin: 1rem auto 0;
+ text-align: center;
+ }
+
+ .testimonial .description {
+ font-size: 17px;
+ font-weight: 400;
+ font-style: italic;
+ color: #5c5c5c;
+ background: rgba(250, 250, 250, 0.3);
+ line-height: 30px;
+ min-height: 264px;
+ padding: 2rem;
+ position: relative;
+ text-align: left;
+ }
+
+ .testimonial .description {
+ flex: 1;
+ }
+
+ .testimonial .description:before {
+ content: "";
+ width: 95%;
+ background: #FAFAFA;
+ border-top: 2px solid #ff6801;
+ margin: 0 auto;
+ position: absolute;
+ bottom: 0;
+ left: 0;
+ right: 0;
+ }
+
+ .testimonial .description:after {
+ content: "";
+ width: 20px;
+ height: 20px;
+ background: #fff;
+ position: absolute;
+ bottom: -10px;
+ left: 50%;
+ border-bottom: 2px solid #ff6801;
+ border-right: 2px solid #ff6801;
+ transform: translateX(-50%) rotate(45deg);
+ }
+
+ .testimonial .pic {
+ width: 80px;
+ height: 80px;
+ border-radius: 50%;
+ margin: 20px auto 0.5rem;
+ overflow: hidden;
+ }
+
+ .testimonial .pic img {
+ width: 100%;
+ height: auto;
+ }
+
+ .testimonial .name {
+ display: inline-block;
+ font-size: 17px;
+ font-weight: 600;
+ color: #ff6801;
+ text-transform: capitalize;
+ margin: 0;
+ }
+
+ .testimonial .post {
+ display: inline-block;
+ color: #8c8c8c;
+ font-size: 14px;
+ }
+
+ .splideTestimonials .splide__pagination li button {
+ border-radius: 50% !important;
+ padding: 0 !important;
+ min-height: unset;
+ }
+
+ .splide__slide__container,
+ .slide__content {
+ display: flex;
+ }
+</style>
+
+<div class="splide splideTestimonials">
+ <div class="splide__track">
+ <ul class="splide__list">
+ <li class="splide__slide">
+ <div class="splide__slide__container">
+ <div class="slide__content">
+
+ <div class="testimonial">
+ <div class="description">
+ It is wonderful, we finally made it work. I have to say that Allan and Jesus are
+ wonderful.
+ <div class="stars">
+ ★★★★★
+ </div>
+ </div>
+ <div class="pic">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+ alt="">
+ </div>
+ <h3 class="name">Jocelyne,</h3>
+ <span class="post">A Happy Customer</span>
+ </div>
+
+ </div>
+ </div>
+ </li>
+ <li class="splide__slide">
+ <div class="splide__slide__container">
+ <div class="slide__content">
+
+ <div class="testimonial">
+ <div class="description">
+ The quality is very impressive! Don't over pay for other brands. Allen, Jesus and the
+ MBtek team are very helpful both before and after the sale. Thank you for the great
+ experience guys.
+ <div class="stars">
+ ★★★★★
+ </div>
+ </div>
+ <div class="pic">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+ alt="">
+ </div>
+ <h3 class="name">Todd,</h3>
+ <span class="post">A Happy Customer</span>
+ </div>
+
+
+ </div>
+ </div>
+ </li>
+ <li class="splide__slide">
+ <div class="splide__slide__container">
+ <div class="slide__content">
+
+ <div class="testimonial">
+ <div class="description">
+ Product arrived well packed, and undamaged. <br>
+ Customer service was great! Very helpful over the phone. Looking forward to doing more
+ business in the future.
+ <div class="stars">
+ ★★★★★
+ </div>
+ </div>
+ <div class="pic">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+ alt="">
+ </div>
+ <h3 class="name">Greg,</h3>
+ <span class="post">A Happy Customer</span>
+ </div>
+
+
+ </div>
+ </div>
+ </li>
+ </ul>
+ </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@2.4.21/dist/js/splide.min.js"></script>
+
+<script>
+ document.addEventListener("DOMContentLoaded", function () {
+ new Splide('.splideTestimonials', {
+ type: 'loop',
+ perPage: 3,
+ breakpoints: {
+ 1024: {
+ perPage: 3,
+
+ },
+ 767: {
+ perPage: 2,
+
+ },
+ 640: {
+ perPage: 1,
+
+ },
+ },
+ updateOnMove: true,
+ }).mount();
+ })
+</script></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-d2sxx5m6o6u"><div data-v-b0f5e792="" class="ecom__element ecom-element element__code exporting" section_id="ecom-68onbr0c9p" deep="1"> <div class="faq-container" style="max-width: 1024px;width:100%;margin:1rem auto;">
+ <h1>Frequently asked questions</h1>
+ <section class="accordion">
+ <div class="tab">
+ <input type="checkbox" name="accordion-1" id="cb1" />
+ <label for="cb1" class="tab__label">General</label>
+ <div class="tab__content">
+ <h1>Where can I find a dealer?</h1>
+ <p>
+ You can speak directly with one of our sales agents via
+ <a target="_blank" rel="nofollow" href="tel:1-888-301-0737"
+ >phone</a
+ >, <a href="mailto:info@mbtek.com">email</a> or
+ <a href="sms:1-888-301-0737">text message</a> for more
+ information.
+ </p>
+ <h1>Who will install my heat pump?</h1>
+ <p>
+ Mbtek does not complete the installation. Any HVAC professional
+ will be able to install your purchase. If you require assistance
+ finding one, we are here to help.
+ </p>
+ <a
+ href="https://www.google.com/maps/d/u/0/viewer?mid=11w8982kwIXNLi-L2iOEByzbrGD_e8Ug&ll=52.16598223525943%2C-106.38064930000004&z=3"
+ target="_blank"
+ >
+ <div class="find-installer-link">Find Installer</div>
+ </a>
+ <h1>Where can I find parts?</h1>
+ <p>
+ <a href="{{ecom_root_url}}collections/heatpump-spare-parts" target="_blank"
+ >Here</a
+ >
+ We have spare parts ready to ship the following business day.
+ </p>
+ </div>
+ </div>
+ <div class="tab">
+ <input type="checkbox" name="accordion-1" id="cb2" />
+ <label for="cb2" class="tab__label">Payment and Shipping</label>
+ <div class="tab__content">
+ <h1>When will I receive my unit?</h1>
+ <p>
+ As soon as the unit is in stock, we will book the shipment
+ following business day. The availability (or ETA) of a specific
+ unit is mentioned on the top of each product page. Depending on
+ your location, delivery can take anywhere from 3 to 12 days
+ </p>
+ <h1>
+ Do I have to pay customs fees if my unit is coming from another
+ country?
+ </h1>
+ <p>No. We take responsibility for these charges.</p>
+ <h1>Are your products shipped in the U.S. or Canada?</h1>
+ <p>
+ It varies for each product. However, we have warehouses in
+ Pennsylvania (U.S.), Alberta (CAN), and Quebec (CAN).
+ </p>
+ </div>
+ </div>
+ <div class="tab">
+ <input type="checkbox" name="accordion-1" id="cb3" />
+ <label for="cb3" class="tab__label" id="last-tab">Warranty</label>
+ <div class="tab__content">
+ <h1 class="border-h1">What is the product warranty?</h1>
+ <p>The compressor includes a 5-year warranty.</p>
+ </div>
+ </div>
+ </section>
+ </div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-xr3335eh9ul"><div data-v-b0f5e792="" class="ecom__element ecom-element element__code exporting" section_id="ecom-68onbr0c9p" deep="1"><div class="parent">
+ <div class="one">
+ <div class="one-content">
+ <h1>Need an installer?</h1>
+ <h1>We made it easy for you.</h1>
+ <button id="find-installer" class="button-composer">
+ Find an installer
+ <div class="hammer">
+ <svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1"
+ id="_x32_"
+ width="25px"
+ height="25px"
+ viewBox="0 0 512 512"
+ xml:space="preserve"
+ >
+ <g>
+ <path
+ class="st0"
+ style="fill: white"
+ d="M46.162,507.995c2.594,2.594,6.141,4.047,9.813,4s7.172-1.563,9.719-4.219l257.922-264.093l-45.969-45.969 L12.99,455.073c-2.656,2.531-4.188,6.047-4.219,9.719c-0.047,3.672,1.391,7.219,4,9.813L46.162,507.995z"
+ />
+ <path
+ class="st0"
+ style="fill: white"
+ d="M493.412,332.074c13.469-34.469,20.063-127.641-27.859-175.563c-25.438-25.438-75.844-75.828-75.844-75.828 c-13.234-13.25-26.359-0.953-36.141-10.734s0-25.422-8.813-34.219L312.475,3.449c-4.594-4.594-12.047-4.594-16.625,0 l-44.984,44.969c-4.594,4.594-4.609,12.047,0,16.641l32.281,32.281c8.797,8.813,24.438-0.984,34.219,8.797 c13.219,13.203,10.969,27.609,2.656,35.906l-16.625,16.641l-4.734,18l45.984,45.969l17.438-5.297 c14.672-14.672,31.656-16.75,40.844-7.563c57.719,59.203,58.953,103.953,67.75,125.953 C476.287,349.777,490.24,345.511,493.412,332.074z M402.834,209.699C402.771,209.621,402.74,209.589,402.834,209.699 L402.834,209.699z"
+ />
+ </g>
+ </svg>
+ </div>
+ </button>
+ <p>
+ Please note that listed installers are independent contractors and
+ not employees of MBTek.<br />
+ They are skilled professionals familiar with our products and
+ capable of efficient installation.
+ </p>
+ </div>
+ </div>
+ <div class="two">
+ <div class="two-content">
+ <h1>Any Questions?</h1>
+ <h1>Reach out to us</h1>
+ <button id="contact-boiler" class="button-composer">
+ Contact Us
+ <div class="envelope">
+ <svg
+ version="1.1"
+ id="lni_lni-envelope"
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="25px"
+ height="25px"
+ viewBox="0 0 64 64"
+ xml:space="preserve"
+ fill="#fff"
+ >
+ <path
+ d="M57,10.9H7c-3.2,0-5.8,2.6-5.8,5.8v30.7c0,3.2,2.6,5.8,5.8,5.8h50c3.2,0,5.8-2.6,5.8-5.8V16.7C62.8,13.5,60.2,10.9,57,10.9z M57,14.4c0.5,0,0.9,0.1,1.3,0.4L33.4,29.9c-0.9,0.5-1.9,0.5-2.8,0L5.7,14.8c0.4-0.2,0.8-0.4,1.3-0.4H57z M57,49.6H7c-1.2,0-2.3-1-2.3-2.3v-29l24,14.6c1,0.6,2.1,0.9,3.2,0.9c1.1,0,2.2-0.3,3.2-0.9l24-14.6v29C59.3,48.6,58.2,49.6,57,49.6z"
+ ></path>
+ </svg>
+ </div>
+ </button>
+ </div>
+ </div>
+ </div>
+
+ <script>
+ const buttonComposer = document.getElementById("contact-boiler");
+ const findInstaller = document.getElementById("find-installer");
+
+ buttonComposer.addEventListener("click", (event) => {
+ event.preventDefault();
+ window.open("https://www.mbtek.com/pages/contact", "_blank");
+ });
+ findInstaller.addEventListener("click", (event) => {
+ event.preventDefault();
+ window.open(
+ "https://www.google.com/maps/d/u/0/viewer?mid=11w8982kwIXNLi-L2iOEByzbrGD_e8Ug&ll=52.16598223525943%2C-106.38064930000004&z=3",
+ "_blank"
+ );
+ });
+</script>
+</div></div> </div></div></div></div><div id="ecom-jhtsu757ypf" class="core__group--item tab__item" data-id="ecom-jhtsu757ypf" style=""><div class="core__group--body tabs__body"><div class="core__blocks"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-nv4vvnn882"><div data-v-b0f5e792="" class="ecom__element ecom-element element__code exporting" section_id="ecom-68onbr0c9p" deep="1"><table class="specTable">
+ <tr>
+ <th class="tableHeaders">BOILER</th>
+ <th class="tableHeaders">UNIT</th>
+ <th class="tableHeaders">UNI 15</th>
+ <th class="tableHeaders">UNI 40</th>
+ <th class="tableHeaders">UNI 60</th>
+ <th class="tableHeaders">UNI 95</th>
+ <th class="tableHeaders">UNI 150</th>
+ <th class="tableHeaders">UNI 300</th>
+ <th class="tableHeaders">UNI 500</th>
+ </tr>
+ <tr>
+ <td class="tableHeaders">Heat Area</td>
+ <td>ft²</td>
+ <td>2500</td>
+ <td>4000</td>
+ <td>5000</td>
+ <td>6500</td>
+ <td>9000</td>
+ <td>15000</td>
+ <td>22000</td>
+ </tr>
+ <tr>
+ <td class="tableHeaders">Water Vol.</td>
+ <td>gal</td>
+ <td>21</td>
+ <td>30</td>
+ <td>40</td>
+ <td>48</td>
+ <td>112</td>
+ <td>315</td>
+ <td>515</td>
+ </tr>
+ <tr>
+ <td class="tableHeaders">Connection</td>
+ <td>inch</td>
+ <td>1 ½</td>
+ <td>1 ½</td>
+ <td>2</td>
+ <td>2</td>
+ <td>2</td>
+ <td>3</td>
+ <td>3</td>
+ </tr>
+ <tr>
+ <td class="tableHeaders">Chimney</td>
+ <td>inch</td>
+ <td>6</td>
+ <td>8</td>
+ <td>8</td>
+ <td>8</td>
+ <td>8</td>
+ <td>12</td>
+ <td>12</td>
+ </tr>
+ <tr>
+ <td class="tableHeaders">Firebox Size</td>
+ <td>gal</td>
+ <td>25</td>
+ <td>44</td>
+ <td>58</td>
+ <td>81</td>
+ <td>159</td>
+ <td>278</td>
+ <td>382</td>
+ </tr>
+ <tr>
+ <td class="tableHeaders">Log Length</td>
+ <td>inch</td>
+ <td>20</td>
+ <td>24</td>
+ <td>26</td>
+ <td>30</td>
+ <td>48</td>
+ <td>66</td>
+ <td>88</td>
+ </tr>
+ <tr>
+ <td class="tableHeaders">Boiler Width</td>
+ <td>inch</td>
+ <td>24</td>
+ <td>28</td>
+ <td>30</td>
+ <td>39½</td>
+ <td>39½</td>
+ <td>39½</td>
+ <td>39½</td>
+ </tr>
+ <tr>
+ <td class="tableHeaders">Boiler Depth</td>
+ <td>inch</td>
+ <td>25</td>
+ <td>34</td>
+ <td>36</td>
+ <td>50</td>
+ <td>63</td>
+ <td>81</td>
+ <td>105</td>
+ </tr>
+ <tr>
+ <td class="tableHeaders">Boiler Height</td>
+ <td>inch</td>
+ <td>55</td>
+ <td>55</td>
+ <td>65</td>
+ <td>69</td>
+ <td>69</td>
+ <td>84</td>
+ <td>84</td>
+ </tr>
+ <tr>
+ <td class="tableHeaders">Boiler Weight</td>
+ <td>lb</td>
+ <td>716</td>
+ <td>992</td>
+ <td>1224</td>
+ <td>1490</td>
+ <td>2000</td>
+ <td>6050</td>
+ <td>7800</td>
+ </tr>
+</table></div></div> </div></div></div></div><div id="ecom-1mrk7k0hpns" class="core__group--item tab__item" data-id="ecom-1mrk7k0hpns" style=""><div class="core__group--body tabs__body"><div class="core__blocks"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-yd3i61iua"><div class="ecom-element ecom-product-single ecom-product-single__review" section_id="ecom-68onbr0c9p" deep="1"><div class="ecom-product-single__review-wrapper" data-review-platform="{%- assign review_platform = shop.metafields.ecomposer.app_review.value -%}{{review_platform}}"><div class="ecom-product-single__review-container">
+ {%- if review_platform and review_platform != 'none' -%}
+ {%- if EComBuilderMode == true -%}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <div class="ecom-app-extension-info">
+ <span class="ecom-theme-app-extension-icon">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><path d="M416 176C416 78.8 322.9 0 208 0S0 78.8 0 176c0 41.48 17.07 79.54 45.44 109.6c-15.17 32.34-38.65 58.07-38.95 58.38c-6.514 6.836-8.309 16.91-4.568 25.67C5.754 378.4 14.26 384 23.66 384c54.19 0 97.76-20.73 125.9-39.17C168.1 349.4 187.7 352 208 352C322.9 352 416 273.2 416 176zM208 320c-16.96 0-34.04-2.098-50.75-6.232L143.7 310.4L132 318.1c-20.43 13.38-51.58 28.99-89.85 32.97c9.377-12.11 22.3-30.63 32.24-51.82l9.242-19.71L68.72 263.7C44.7 238.2 32 207.9 32 176C32 96.6 110.1 32 208 32S384 96.6 384 176S305 320 208 320zM606.4 435.4C627.6 407.1 640 372.9 640 336C640 238.8 554 160 448 160c-.3145 0-.6191 .041-.9336 .043C447.5 165.3 448 170.6 448 176c0 5.43-.4668 10.76-.9414 16.09C447.4 192.1 447.7 192 448 192c88.22 0 160 64.6 160 144c0 28.69-9.424 56.45-27.25 80.26l-13.08 17.47l11.49 18.55c6.568 10.61 13.18 19.74 18.61 26.74c-18.26-1.91-36.45-6.625-54.3-14.09l-12.69-5.305l-12.58 5.557C495.9 475 472.3 480 448 480c-75.05 0-137.7-46.91-154.9-109.7c-10.1 3.336-20.5 6.132-31.2 8.271C282.7 455.1 357.1 512 448 512c29.82 0 57.94-6.414 83.12-17.54C555 504.5 583.7 512 616.3 512c9.398 0 17.91-5.57 21.73-14.32c3.74-8.758 1.945-18.84-4.568-25.67C633.3 471.8 619.6 456.8 606.4 435.4z"/></svg>
+ </span>
+ <div class="ecom-theme-app-extension-content">
+ <span class="ecom-theme-app-extension-title">{{review_platform | replace: '_', ' ' | replace: '-', ' ' | capitalize}}</span>
+ <div class="ecom-placeholder-on-builder-mode" data-ecom-placeholder="The review element will display when published to Online store"></div>
+ </div>
+ </div>
+ </div>
+ {%- else -%}
+ {%- case review_platform -%}
+ {%- when 'none' -%}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <p>Please select the integrated review app platform in settings</p>
+ </div>
+ {%- when 'ali-reviews' -%}
+ <div class="alireviews-review-box"></div>
+ {%- when 'opinew-reviews' -%}
+ <div style="clear:both;"></div><div id="opinew-reviews-product-page-code" class="opw-widget-wrapper-default">
+ <span id="opinew-plugin" data-server-address="https://api.opinew.com"
+ data-opw-prodreviews="{{ product.metafields.opinew_metafields['product_plugin'] }}"
+ data-opinew-shop-id="{{ shop.id }}" data-shop-url="{{shop.domain}}"
+ data-platform-product-id="{{product.id}}">
+ <span id="opinew_product_plugin_app"></span>
+ </span>
+ </div>
+ {%- when 'judgeme' -%}
+ <div style='clear:both'></div>
+ <div id='judgeme_product_reviews' class='jdgm-widget jdgm-review-widget' data-id='{{ product.id }}'>
+ {{ product.metafields.judgeme.widget }}
+ </div>
+ {%- when 'product-reviews-addon' -%}
+ <div id="stamped-main-widget"
+ data-widget-style="standard"
+ data-product-id="{{ product.id }}"
+ data-name="{{ product.title | escape }}"
+ data-url="{{ shop.url }}{{ product.url }}"
+ data-image-url="{{ product.featured_image | product_img_url: "large" |replace: '?', '%3F' | replace: '&','%26'}}"
+ data-description="{{ product.description | escape }}"
+ data-product-sku="{{product.handle}}"
+ data-widget-language="{{ language }}">
+ </div>
+ {%- when 'areviews-aliexpress'-%}
+ <div class="page-full">{%- render 'aliexpress_reviews', product: product-%}</div>
+ {%- when 'loox'-%}
+ <div id="looxReviews" data-product-id="{{product.id}}" >{{- product.metafields.loox.reviews -}}</div>
+ {% when 'ryviu'%}
+ <div class="lt-block-reviews">
+ <ryviu-widget product_id="{{product.id}}" handle="{{product.handle}}" title_product="{{product.title}}" image_product="{{ product.featured_image.src | image_url: width: 100 }}"></ryviu-widget>
+ </div>
+ {%- when 'yotpo-social-reviews' -%}
+ <div class="yotpo yotpo-main-widget" data-product-id="{{ product.id }}" data-name="{{ product.title | escape }}" data-url="{{ shop.url }}{{ product.url }}" data-image-url="{{ product.featured_image | product_img_url: "large" |replace: '?', '%3F' | replace: '&','%26'}}" data-description="{{ product.description | escape }}"></div>
+ {%- when 'aliexpress-reviews-importer'-%}
+ <div id="shopbooster-ali" product-id="{{ product.id }}" ></div>
+ {%- when 'rivyo-product-review'-%}
+ <div id="wc_review_section" class="wc_review_main_content" data-url="{{ shop.url }}" data-handle="{{ product.handle }}" data-product_id="{{ product.id }}" data-limit="0"></div>
+ {%-when 'growave' -%}
+ {% capture the_snippet_reviews %}{% render 'socialshopwave-widget-recommends' with 1, product: product %}{% endcapture %}
+ {% unless the_snippet_reviews contains 'Liquid error' %}
+ {{ the_snippet_reviews }}
+ {% endunless %}
+ {%- when 'smart-aliexpress-reviews'-%}
+ {% render "reviews-importer" product: product%}
+ {%- when 'vital-reviews'-%}
+ <div id="bundle-product_reviews"></div>
+ {%- when 'photo-reviews' -%}
+ <div style="clear:both;"></div>
+ <div id="opinew-reviews-product-page-code" class="">
+ <span id="opinew-plugin" data-server-address="https://www.opinew.com" data-opw-prodreviews="{{ product.metafields.opinew_metafields['product_plugin'] }}" data-opinew-shop-id="{{ shop.id }}" data-shop-url="{{shop.domain}}" data-platform-product-id="{{product.id}}">
+ <span id="opinew_product_plugin_app"></span>
+ </span>
+ </div>
+ {%- when 'product-reviews' -%}
+ <div id="shopify-product-reviews" data-id="{{product.id}}">{{- product.metafields.spr.reviews -}}</div>
+ {%- when 'lai-reviews' -%}
+ {%- if EComBuilderMode -%}
+ <div class="ecom-placeholder-on-builder-mode" data-ecom-placeholder="Lai review form will display when published to Online store"></div>
+ {%- endif -%}
+ {% assign smaTemplatePageBuilderCurrent = template | split: '.' | first %}
+ {% if smaTemplatePageBuilderCurrent != 'product' %}
+ <div class="scm-container custom" style="display: none;">
+ <div id="scm-reviews-importer" class="scm-reviews-importer">
+ <iframe id="scm-reviews-importer-iframe" width="100%"></iframe>
+ </div>
+ </div>
+ {% endif %}
+ {% assign random_number = "now" | date: "%N" | modulo: 1000 | plus: 0 %}<script>var sectionConfig= (typeof sectionConfig == "undefined" || sectionConfig == null) ? {} : sectionConfig;var scmCustomData= (typeof scmCustomData == "undefined" || scmCustomData == null) ? {} : scmCustomData;var scmCustomDataWigetAll= (typeof scmCustomDataWigetAll == "undefined" || scmCustomDataWigetAll == null) ? [] : scmCustomDataWigetAll; scmCustomDataWigetAll['{{ random_number }}'] ={"id_iframe" : "{{ random_number }}","productId" : "{{ product.id }}","typePage" : 'productPage',"sectionConfig" : JSON.stringify(sectionConfig),"scmCustomData" : JSON.stringify(scmCustomData),'dataProduct' : []};sectionConfig= null;scmCustomData= null;scmCustomDataWigetAll['{{ random_number }}'].dataProduct['product']= {{ product | json }};{% for metafieldValue in product.metafields.scm_review_importer %}scmCustomDataWigetAll['{{ random_number }}'].dataProduct['{{ metafieldValue[0] }}']= `{{ metafieldValue[1] | json }}`;{% endfor %}</script>
+ <div class="scm-container" style="display: none;">
+ <div class="scm-reviews-importer" data-product-id= {{ product.id }}>
+ <iframe class="scm-reviews-importer-iframe" width="100%" title="Sma reviews section Product page" data-idIframe="{{ random_number }}"></iframe>
+ </div>
+ </div>
+ {%- when 'rivyo' -%}
+ <div id="wc_review_section" class="wc_review_main_content" data-url="{{ shop.url }}" data-handle="{{ product.handle }}" data-product_id="{{ product.id }}" data-limit="0"></div>
+ {%- when 'sealapps-product-review' -%}
+ <div class="custom-vstar-review-widget" style="width:100%"></div>
+ {%- when 'klaviyo-reviews' -%}
+ <div id="klaviyo-reviews-all" data-id="{{product.id}}"></div> 
+ {%- when 'air-reviews' -%}
+ <div class="AirReviews-Widget AirReviews-Widget--Block"></div>
+ {%- when 'ait-product-reviews' -%}
+ <div id="aio-product-detial-reviews" class="page-width" attr-value="{{ product.id }}"></div>
+ {%- when 'trustify-reviews' -%}
+ <div class="trustify-review-box"></div>
+ {% else %}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <p>The reivew platform not supported</p>
+ </div>
+ {%-endcase-%}
+ {%- endif -%}
+ {%- else -%}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <p>Please select the integrated review app platform in settings</p>
+ </div>
+ {%- endif -%}
+ </div></div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-2yd3b8p0ljb"><div data-v-b0f5e792="" class="ecom__element ecom-element element__code exporting" section_id="ecom-68onbr0c9p" deep="1"><div class="container-video">
+ <h1 class="titleSlider-video">Customer video reviews</h1>
+ <div class="wrapper-video">
+ <svg
+ id="left-video"
+ width="24px"
+ height="24px"
+ viewBox="0 0 24 24"
+ stroke-width="1.5"
+ fill="none"
+ xmlns="http://www.w3.org/2000/svg"
+ color="#000000"
+ class="arrow-left"
+ >
+ <path
+ d="M11 6L5 12L11 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ <path
+ d="M19 6L13 12L19 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ </svg>
+ <div class="carousel-video">
+ <iframe
+ class="image-item"
+ id="ecom-elements__popup-video-ecom-65hwy0rrzw8"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/avICywxA5Ws?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=avICywxA5Ws&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/avICywxA5Ws?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=avICywxA5Ws&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-2ia8gqao60x"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/ELsYjO7KzH8?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=ELsYjO7KzH8&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/ELsYjO7KzH8?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=ELsYjO7KzH8&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-urjj52c4gbo"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/1BNCRVlReyE?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=1BNCRVlReyE&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/1BNCRVlReyE?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=1BNCRVlReyE&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-qk5opyznt3m"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/hs89g6QcDCM?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=hs89g6QcDCM&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/hs89g6QcDCM?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=hs89g6QcDCM&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-gcye7a6c6th"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/eTY8w8yTCqg?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=eTY8w8yTCqg&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/eTY8w8yTCqg?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=eTY8w8yTCqg&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ </div>
+ <svg
+ id="right-video"
+ width="24px"
+ height="24px"
+ viewBox="0 0 24 24"
+ stroke-width="1.5"
+ fill="none"
+ xmlns="http://www.w3.org/2000/svg"
+ color="#000000"
+ class="arrow-right"
+ >
+ <path
+ d="M13 6L19 12L13 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ <path
+ d="M5 6L11 12L5 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ </svg>
+ </div>
+ </div>
+
+ <script>
+ const carouselVideo = document.querySelector(".carousel-video"),
+ firstVideo = carouselVideo.querySelectorAll("iframe")[0],
+ arrowVideoIcons = document.querySelectorAll(".wrapper-video svg");
+
+let isDragVideoStart = false,
+ isDraggingVideo = false,
+ prevPageVideoX,
+ prevScrollLeftVideo,
+ positionVideoDiff;
+const showHideVideoIcons = () => {
+ // showing and hiding prev/next icon according to carouselVideo scroll left value
+ let scrollVideoWidth =
+ carouselVideo.scrollWidth - carouselVideo.clientWidth; // getting max scrollable width
+ arrowVideoIcons[0].style.display =
+ carouselVideo.scrollLeft == 0 ? "none" : "block";
+ arrowVideoIcons[1].style.display =
+ carouselVideo.scrollLeft == scrollVideoWidth ? "none" : "block";
+};
+arrowVideoIcons.forEach((icon) => {
+ icon.addEventListener("click", () => {
+ let firstVideoWidth = firstVideo.clientWidth + 14; // getting first img width & adding 14 margin value
+ // if clicked icon is left, reduce width value from the carouselVideo scroll left else add to it
+ carouselVideo.scrollLeft +=
+ icon.id == "left-video" ? -firstVideoWidth : firstVideoWidth;
+ setTimeout(() => showHideVideoIcons(), 60); // calling showHideVideoIcons after 60ms
+ });
+});
+const autoVideoSlide = () => {
+ // if there is no image left to scroll then return from here
+ if (
+ carouselVideo.scrollLeft -
+ (carouselVideo.scrollVideoWidth - carouselVideo.clientWidth) >
+ -1 ||
+ carouselVideo.scrollLeft <= 0
+ )
+ return;
+ positionVideoDiff = Math.abs(positionVideoDiff); // making positionVideoDiff value to positive
+ let firstVideoWidth = firstVideo.clientWidth + 14;
+ // getting difference value that needs to add or reduce from carouselVideo left to take middle img center
+ let valVideoDiff = firstVideoWidth - positionVideoDiff;
+ if (carouselVideo.scrollLeft > prevScrollLeftVideo) {
+ // if user is scrolling to the right
+ return (carouselVideo.scrollLeft +=
+ positionVideoDiff > firstVideoWidth / 3
+ ? valVideoDiff
+ : -positionVideoDiff);
+ }
+ // if user is scrolling to the left
+ carouselVideo.scrollLeft -=
+ positionVideoDiff > firstVideoWidth / 3 ? valVideoDiff : -positionVideoDiff;
+};
+const dragVideoStart = (e) => {
+ // updatating global variables value on mouse down event
+ isDragVideoStart = true;
+ prevPageVideoX = e.pageX || e.touches[0].pageX;
+ prevScrollLeftVideo = carouselVideo.scrollLeft;
+};
+const draggingVideo = (e) => {
+ // scrolling images/carouselVideo to left according to mouse pointer
+ if (!isDragVideoStart) return;
+ e.preventDefault();
+ isDraggingVideo = true;
+ carouselVideo.classList.add("dragging-video");
+ positionVideoDiff = (e.pageX || e.touches[0].pageX) - prevPageVideoX;
+ carouselVideo.scrollLeft = prevScrollLeftVideo - positionVideoDiff;
+ showHideVideoIcons();
+};
+const dragVideoStop = () => {
+ isDragVideoStart = false;
+ carouselVideo.classList.remove("dragging-video");
+ if (!isDraggingVideo) return;
+ isDraggingVideo = false;
+ autoVideoSlide();
+};
+carouselVideo.addEventListener("mousedown", dragVideoStart);
+carouselVideo.addEventListener("touchstart", dragVideoStart);
+document.addEventListener("mousemove", draggingVideo);
+carouselVideo.addEventListener("touchmove", draggingVideo);
+document.addEventListener("mouseup", dragVideoStop);
+carouselVideo.addEventListener("touchend", dragVideoStop);
+
+
+ </script></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-wm4m2zu2g7g"><div data-v-b0f5e792="" class="ecom__element ecom-element element__code exporting" section_id="ecom-68onbr0c9p" deep="1"><div class="container">
+ <h1 class="titleSlider">Customer image reviews</h1>
+ <br />
+ <div class="wrapper">
+ <svg
+ id="left"
+ width="24px"
+ height="24px"
+ viewBox="0 0 24 24"
+ stroke-width="1.5"
+ fill="none"
+ xmlns="http://www.w3.org/2000/svg"
+ color="#000000"
+ class="arrow-left"
+ >
+ <path
+ d="M11 6L5 12L11 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ <path
+ d="M19 6L13 12L19 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ </svg>
+ <div class="carousel">
+ <img
+ class="image-item"
+ src="https://cdn.shopify.com/s/files/1/2939/8336/files/64660934_455365795306657_4766790650546129532_n.jpg?v=1659120134&amp;width=400&amp;height=300&amp;crop=center"
+ alt="img-1"
+ />
+ <img
+ class="image-item"
+ src="https://cdn.shopify.com/s/files/1/2939/8336/files/69755718_506178370207220_541148071755115942_n.jpg?v=1659120155&width=400&height=300&crop=center"
+ alt="img-2"
+ />
+ <img
+ class="image-item"
+ src="https://cdn.shopify.com/s/files/1/2939/8336/files/70640145_2332250373554114_6852050767232873372_n.jpg?v=1659120179&width=400&height=300&crop=center"
+ alt="img-3"
+ />
+ <img
+ class="image-item"
+ src="https://cdn.shopify.com/s/files/1/2939/8336/files/72591010_664486174061659_8868444066126213954_n.jpg?v=1659120333&width=400&height=300&crop=center"
+ alt="img-4"
+ />
+ <img
+ class="image-item"
+ src="https://cdn.shopify.com/s/files/1/2939/8336/files/IMG_4603.jpg?v=1659120352&width=400&height=300&crop=center"
+ alt="img-5"
+ />
+ <img
+ class="image-item"
+ src="https://cdn.shopify.com/s/files/1/2939/8336/files/IMG_4631.jpg?v=1659120375&width=400&height=300&crop=center"
+ alt="img-6"
+ />
+ <img
+ class="image-item"
+ src="https://cdn.shopify.com/s/files/1/2939/8336/files/IMG_4632.jpg?v=1659120396&width=400&height=300&crop=center"
+ alt="img-7"
+ />
+ <img
+ class="image-item"
+ src="https://cdn.shopify.com/s/files/1/2939/8336/files/IMG_5318.jpg?v=1659120423&width=400&height=300&crop=center"
+ alt="img-8"
+ />
+ </div>
+ <svg
+ id="right"
+ width="24px"
+ height="24px"
+ viewBox="0 0 24 24"
+ stroke-width="1.5"
+ fill="none"
+ xmlns="http://www.w3.org/2000/svg"
+ color="#000000"
+ class="arrow-right"
+ >
+ <path
+ d="M13 6L19 12L13 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ <path
+ d="M5 6L11 12L5 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ </svg>
+ </div>
+ </div>
+
+ <script>
+ const carousel = document.querySelector(".carousel"),
+ firstImg = carousel.querySelectorAll("img")[0],
+ arrowIcons = document.querySelectorAll(".wrapper svg");
+
+let isDragStart = false,
+ isDragging = false,
+ prevPageX,
+ prevScrollLeft,
+ positionDiff;
+const showHideIcons = () => {
+ // showing and hiding prev/next icon according to carousel scroll left value
+ let scrollWidth = carousel.scrollWidth - carousel.clientWidth; // getting max scrollable width
+ arrowIcons[0].style.display = carousel.scrollLeft == 0 ? "none" : "block";
+ arrowIcons[1].style.display =
+ carousel.scrollLeft == scrollWidth ? "none" : "block";
+};
+arrowIcons.forEach((icon) => {
+ icon.addEventListener("click", () => {
+ let firstImgWidth = firstImg.clientWidth + 14; // getting first img width & adding 14 margin value
+ // if clicked icon is left, reduce width value from the carousel scroll left else add to it
+ carousel.scrollLeft += icon.id == "left" ? -firstImgWidth : firstImgWidth;
+ setTimeout(() => showHideIcons(), 60); // calling showHideIcons after 60ms
+ });
+});
+const autoSlide = () => {
+ // if there is no image left to scroll then return from here
+ if (
+ carousel.scrollLeft - (carousel.scrollWidth - carousel.clientWidth) > -1 ||
+ carousel.scrollLeft <= 0
+ )
+ return;
+ positionDiff = Math.abs(positionDiff); // making positionDiff value to positive
+ let firstImgWidth = firstImg.clientWidth + 14;
+ // getting difference value that needs to add or reduce from carousel left to take middle img center
+ let valDifference = firstImgWidth - positionDiff;
+ if (carousel.scrollLeft > prevScrollLeft) {
+ // if user is scrolling to the right
+ return (carousel.scrollLeft +=
+ positionDiff > firstImgWidth / 3 ? valDifference : -positionDiff);
+ }
+ // if user is scrolling to the left
+ carousel.scrollLeft -=
+ positionDiff > firstImgWidth / 3 ? valDifference : -positionDiff;
+};
+const dragStart = (e) => {
+ // updatating global variables value on mouse down event
+ isDragStart = true;
+ prevPageX = e.pageX || e.touches[0].pageX;
+ prevScrollLeft = carousel.scrollLeft;
+};
+const dragging = (e) => {
+ // scrolling images/carousel to left according to mouse pointer
+ if (!isDragStart) return;
+ e.preventDefault();
+ isDragging = true;
+ carousel.classList.add("dragging");
+ positionDiff = (e.pageX || e.touches[0].pageX) - prevPageX;
+ carousel.scrollLeft = prevScrollLeft - positionDiff;
+ showHideIcons();
+};
+const dragStop = () => {
+ isDragStart = false;
+ carousel.classList.remove("dragging");
+ if (!isDragging) return;
+ isDragging = false;
+ autoSlide();
+};
+carousel.addEventListener("mousedown", dragStart);
+carousel.addEventListener("touchstart", dragStart);
+document.addEventListener("mousemove", dragging);
+carousel.addEventListener("touchmove", dragging);
+document.addEventListener("mouseup", dragStop);
+carousel.addEventListener("touchend", dragStop);
+
+ </script></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-biiyr6wqx5l"><div class="ecom-row ecom-core core__block ecom-a8ax64qk265" data-id="ecom-a8ax64qk265" style="z-index: inherit;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-j1j43ewy1s"><div class="core__column--wrapper" id="ecom-j1j43ewy1s"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-gwv7tx4x73"><div class="ecom__element element__spacer ecom-element" section_id="ecom-68onbr0c9p" deep="2"><div class="ecom__element-spacer"><div class="ecom__element-spacing"></div></div></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-uxi390qdfw"><div class="ecom-row ecom-core core__block ecom-ckssfz650zj" data-id="ecom-ckssfz650zj" style="z-index: inherit;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-eh4k3cz154u"><div class="core__column--wrapper" id="ecom-eh4k3cz154u"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks"></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div><div id="ecom-z17e7drod0o" class="core__group--item tab__item" data-id="ecom-z17e7drod0o" style=""><div class="core__group--body tabs__body"><div class="core__blocks"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-kh5he5bqwig"><div class="ecom-row ecom-core core__block ecom-ats4tzbb9zi" data-id="ecom-ats4tzbb9zi" style="z-index: inherit;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-6rm9hq2fhla"><div class="core__column--wrapper" id="ecom-6rm9hq2fhla"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-7xeowqj7dxm"><div class="ecom__element element__heading ecom-element ecom-html ecom-type-deffault" section_id="ecom-68onbr0c9p" deep="2"><h3 class="ecom__heading ecom-db">Download</h3></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-3af84jwoej2"><div class="ecom-element ecom-base-iconlist" section_id="ecom-68onbr0c9p" deep="2"><ul class="ecom-iconlist--list" data-layout="inline"><li class="ecom-iconlist--item ecom-html"><a class="ecom-iconlist--container ecom-iconlist--link" href="https://drive.google.com/file/d/12AC6Jieo8wSzrpExpQZPjCxI0iRRrLvL/view?usp=sharing" target="_blank"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M365.3 125.3l-106.5-106.5C246.7 6.742 230.5 0 213.5 0H64C28.65 0 0 28.65 0 64l.0065 384c0 35.35 28.65 64 64 64H320c35.35 0 64-28.65 64-64V170.5C384 153.5 377.3 137.3 365.3 125.3zM224 34.08c4.477 1.566 8.666 3.846 12.12 7.299l106.5 106.5C346.1 151.3 348.4 155.5 349.9 160H240C231.2 160 224 152.8 224 144V34.08zM352 448c0 17.64-14.36 32-32 32H64c-17.64 0-32-14.36-32-32V64c0-17.64 14.36-32 32-32h128v112C192 170.5 213.5 192 240 192H352V448zM208 240C208 231.2 200.8 224 192 224S176 231.2 176 240v121.4L123.3 308.7C120.2 305.6 116.1 304 112 304S103.8 305.6 100.7 308.7c-6.25 6.25-6.25 16.38 0 22.62l80 80c6.25 6.25 16.38 6.25 22.62 0l80-80c6.25-6.25 6.25-16.38 0-22.62s-16.38-6.25-22.62 0L208 361.4V240z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Quick Start Guide</p></div></a></li><li class="ecom-iconlist--item ecom-html"><a class="ecom-iconlist--container ecom-iconlist--link" href="https://drive.google.com/uc?export=download&amp;id=1zzspHaWqUTqLtdP2b63RdPwIXTYmm72y" target="_blank"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M365.3 125.3l-106.5-106.5C246.7 6.742 230.5 0 213.5 0H64C28.65 0 0 28.65 0 64l.0065 384c0 35.35 28.65 64 64 64H320c35.35 0 64-28.65 64-64V170.5C384 153.5 377.3 137.3 365.3 125.3zM224 34.08c4.477 1.566 8.666 3.846 12.12 7.299l106.5 106.5C346.1 151.3 348.4 155.5 349.9 160H240C231.2 160 224 152.8 224 144V34.08zM352 448c0 17.64-14.36 32-32 32H64c-17.64 0-32-14.36-32-32V64c0-17.64 14.36-32 32-32h128v112C192 170.5 213.5 192 240 192H352V448zM208 240C208 231.2 200.8 224 192 224S176 231.2 176 240v121.4L123.3 308.7C120.2 305.6 116.1 304 112 304S103.8 305.6 100.7 308.7c-6.25 6.25-6.25 16.38 0 22.62l80 80c6.25 6.25 16.38 6.25 22.62 0l80-80c6.25-6.25 6.25-16.38 0-22.62s-16.38-6.25-22.62 0L208 361.4V240z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">UNI Boilers Instruction Manual</p></div></a></li><li class="ecom-iconlist--item ecom-html"><a class="ecom-iconlist--container ecom-iconlist--link" href="https://drive.google.com/uc?export=download&amp;id=130OrdnJ21lCS2kuok5DBAgUpCCYLx8Jr" target="_blank"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M365.3 125.3l-106.5-106.5C246.7 6.742 230.5 0 213.5 0H64C28.65 0 0 28.65 0 64l.0065 384c0 35.35 28.65 64 64 64H320c35.35 0 64-28.65 64-64V170.5C384 153.5 377.3 137.3 365.3 125.3zM224 34.08c4.477 1.566 8.666 3.846 12.12 7.299l106.5 106.5C346.1 151.3 348.4 155.5 349.9 160H240C231.2 160 224 152.8 224 144V34.08zM352 448c0 17.64-14.36 32-32 32H64c-17.64 0-32-14.36-32-32V64c0-17.64 14.36-32 32-32h128v112C192 170.5 213.5 192 240 192H352V448zM208 240C208 231.2 200.8 224 192 224S176 231.2 176 240v121.4L123.3 308.7C120.2 305.6 116.1 304 112 304S103.8 305.6 100.7 308.7c-6.25 6.25-6.25 16.38 0 22.62l80 80c6.25 6.25 16.38 6.25 22.62 0l80-80c6.25-6.25 6.25-16.38 0-22.62s-16.38-6.25-22.62 0L208 361.4V240z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Controller Instruction Manual</p></div></a></li><li class="ecom-iconlist--item ecom-html"><a class="ecom-iconlist--container ecom-iconlist--link" href="https://drive.google.com/uc?export=download&amp;id=1HDLos73UCJSZvL0KhfgedFNfaCXF8th2" target="_blank"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M365.3 125.3l-106.5-106.5C246.7 6.742 230.5 0 213.5 0H64C28.65 0 0 28.65 0 64l.0065 384c0 35.35 28.65 64 64 64H320c35.35 0 64-28.65 64-64V170.5C384 153.5 377.3 137.3 365.3 125.3zM224 34.08c4.477 1.566 8.666 3.846 12.12 7.299l106.5 106.5C346.1 151.3 348.4 155.5 349.9 160H240C231.2 160 224 152.8 224 144V34.08zM352 448c0 17.64-14.36 32-32 32H64c-17.64 0-32-14.36-32-32V64c0-17.64 14.36-32 32-32h128v112C192 170.5 213.5 192 240 192H352V448zM208 240C208 231.2 200.8 224 192 224S176 231.2 176 240v121.4L123.3 308.7C120.2 305.6 116.1 304 112 304S103.8 305.6 100.7 308.7c-6.25 6.25-6.25 16.38 0 22.62l80 80c6.25 6.25 16.38 6.25 22.62 0l80-80c6.25-6.25 6.25-16.38 0-22.62s-16.38-6.25-22.62 0L208 361.4V240z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Controller Replacement</p></div></a></li><li class="ecom-iconlist--item ecom-html"><a class="ecom-iconlist--container ecom-iconlist--link" href="https://cdn.shopify.com/s/files/1/2939/8336/files/TIS_UNI_500_-_MBTEK_non_edit.pdf?v=1720215077" target="_blank"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M365.3 125.3l-106.5-106.5C246.7 6.742 230.5 0 213.5 0H64C28.65 0 0 28.65 0 64l.0065 384c0 35.35 28.65 64 64 64H320c35.35 0 64-28.65 64-64V170.5C384 153.5 377.3 137.3 365.3 125.3zM224 34.08c4.477 1.566 8.666 3.846 12.12 7.299l106.5 106.5C346.1 151.3 348.4 155.5 349.9 160H240C231.2 160 224 152.8 224 144V34.08zM352 448c0 17.64-14.36 32-32 32H64c-17.64 0-32-14.36-32-32V64c0-17.64 14.36-32 32-32h128v112C192 170.5 213.5 192 240 192H352V448zM208 240C208 231.2 200.8 224 192 224S176 231.2 176 240v121.4L123.3 308.7C120.2 305.6 116.1 304 112 304S103.8 305.6 100.7 308.7c-6.25 6.25-6.25 16.38 0 22.62l80 80c6.25 6.25 16.38 6.25 22.62 0l80-80c6.25-6.25 6.25-16.38 0-22.62s-16.38-6.25-22.62 0L208 361.4V240z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">TIS UNI 500- Cut Sheet</p></div></a></li></ul></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-kofo34rtca"><div data-v-b0f5e792="" class="ecom__element ecom-element element__code exporting" section_id="ecom-68onbr0c9p" deep="1"><div><center><iframe height="640" width="80%" src="https://drive.google.com/file/d/1zzspHaWqUTqLtdP2b63RdPwIXTYmm72y/preview" allow="autoplay"></iframe></center></div>
+<style>
+.button {
+ background-color: #ff5900;
+ border: none;
+ border-radius: 8px;
+ color: white;
+ padding: 15px 32px;
+ text-align: center;
+ text-decoration: none;
+ display: block;
+ margin-left: auto;
+ margin-right: auto;
+ width: 25%;
+ font-size: 16px;
+}
+</style></div></div> </div></div></div></div></div></div> </div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </section>
+ {% unless ecom_has_variant_picker %}
+ <input type="hidden" name="id" value="{{product.selected_or_first_available_variant.id}}" />
+ <script type="application/json" id="product-json-{{product.id}}-ecom-68onbr0c9p">
+ {% if product.variants_count > 250 %}
+ {% assign checkIsHighVariant = true %}
+ {% endif %}
+ {%- render "ecom_product_json", product: product, checkIsHighVariant: checkIsHighVariant-%}
+ </script>
+ {% endunless %}
+ {%- endform -%}
+ {% assign ecom_has_variant_picker = false %}
+ {%- endif -%}
+ 
+</div></div>
+{% schema %}
+{
+ "name": "Uni Boiler Test fix versi",
+ "settings": [
+ {
+ "type": "header",
+ "content": "The section was generated by [Ecomposer](https:\/\/ecomposer.io).",
+ "info": "\n EComposer is a Visual Page Builder app on Shopify AppStore.\n It provides 100+ pre-built templates in library,\n so you can build unlimited pages that you can imagine with it.\n Please don't add Shopify sections to EComposer's page in the theme customize. If you do this, Shopify sections will be deleted when you republish your page in EComposer\n "
+ },
+ {
+ "type": "header",
+ "content": "[EDIT WITH EComposer APP \u2192](https:\/\/ecomposer.app\/shop?open_builder=1&page=section&id=65fb35f0989d127fa50b2b92&utm_source=theme-customize)",
+ "info": "(*You must install the app to start editing this section [Learn more](https:\/\/help.ecomposer.io\/docs\/getting-started\/installation\/))"
+ }
+ ],
+ "locales": {},
+ "presets": [
+ {
+ "name": "Uni Boiler Test fix versi"
+ }
+ ]
+}
+{% endschema %}

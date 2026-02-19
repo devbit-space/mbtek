@@ -1,0 +1,10 @@
+{%- layout none -%}
+{% assign hidden_handles = 'architectural-service-calculated' | split: ',' %}
+{%- paginate search.results by 100 -%}
+[
+  {%- for product in search.results -%}{% comment %}start BSS Commerce Hide Price{% endcomment %}{% assign bsshp = product | default: prod | default: item | default: recommendation %}{% assign collec = 0 %}{% assign collec_id_custom = 0 %}{% if collection %}{% assign collec = collection %}{% elsif block.settings.collection %}{% assign collec = block.settings.collection %}{% else if section.settings.collection %}{% assign collec = section.settings.collection %}{% endif %}{% capture hide_product %}{% render 'bsscommerce-hide-product', product: bsshp, collection: collec, collec_id_custom: collec_id_custom %}{% endcapture %}{% if hide_product contains "true" %}{% continue %}{% endif %}{% comment %}end BSS Commerce Hide Price{% endcomment %}{% if product.object_type == 'product' and hidden_handles contains product.handle %}{% continue %}{% endif %}
+    {%- unless forloop.first -%},{%- endunless -%}
+    {"id":{{-product.id-}},"title":{{-product.title | json-}},"handle":"{{-product.handle-}}","collections":{{-product.collections | map: 'id' | json-}},"images":[{%- for image in product.images -%}{%- unless forloop.first -%},{%- endunless -%}{"id":{{-image.id-}},"src":{{-image.src | json-}}}{%- endfor -%}],"first_available_variant":{"id":{{product.selected_or_first_available_variant.id}}},"available":{{-product.available-}},"variants":[{%- for variant in product.variants -%}{%- unless forloop.first -%},{%- endunless -%}{"id":{{-variant.id-}}, "title":{{-variant.title | json}},"price":{{-variant.price-}},"available":{{-variant.available-}},"inventory_quantity":{{-variant.inventory_quantity-}}}{%- endfor -%}]}
+  {%- endfor -%}
+]
+{%- endpaginate -%}

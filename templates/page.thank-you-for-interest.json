@@ -1,0 +1,72 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "heading": {
+      "type": "pages_heading",
+      "blocks": {
+        "89b1a94e-2cf5-4075-a6af-0969fbaeae2c": {
+          "type": "1",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "89b1a94e-2cf5-4075-a6af-0969fbaeae2c"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/main-background-banner.jpg",
+        "parallax": false,
+        "color": "#000000",
+        "overlay": 54,
+        "padding": 50,
+        "paddingmb": 50,
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "bg_att": "scroll"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "custom_html_hmhwYi": {
+      "type": "custom_html",
+      "settings": {
+        "code": "<style>\n.container {\n  background-color: #fff;\n  font-family: \"Poppins\", sans-serif;\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  align-items: left;\n  padding: 30px;\n  border-radius: 5px;\n  \n  text-align: left;\n}\n.title-logo-container {\n  display: flex;\n  flex-direction: column;\n  align-items: start;\n  justify-content: space-between;\n}\n.logo-title {\n  justify-content: center;\n  width: 25%;\n}\n.thank-title {\n  color: #333;\n  font-size: 2em;\n}\n.thank-subTitle {\n  font-size: 1.5em;\n}\n.thank-p {\n  color: #666;\n  line-height: 1.5;\n  margin-bottom: 40px;\n}\n\n.container-cards {\n  display: flex;\n  flex-wrap: wrap;\n  justify-content: center;\n}\n.card {\n  background-color: #fff;\n  padding: 20px;\n  border-radius: 15px;\n  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);\n  text-align: center;\n  display: flex;\n  align-items: center;\n  justify-content: space-around;\n  flex-direction: column;\n  max-width: 300px;\n  margin: 10px;\n  flex: 1 1 200px;\n}\n\n.background {\n  display: flex;\n\n  padding: 10px;\n  height: max-content;\n  border-radius: 15px;\n}\n\n.social-media-buttons {\n  display: flex;\n  justify-content: center;\n  flex-wrap: wrap;\n  gap: 1rem;\n}\n\n.social-media-button {\n  width: 3rem;\n  height: 3rem;\n  border-radius: 50%;\n  outline: 2px solid #ff6700;\n  cursor: pointer;\n  transition: all 0.3s;\n  display: grid;\n  place-items: center;\n}\n.mb-tek-logo {\n  display: flex;\n}\n.mb-tek-logo img {\n  width: 50%;\n}\n.color-span{\n  color: #ff6700;\n}\n\n.social-media-button:hover {\n  outline-offset: 3px;\n  transition: all 0.3s;\n}\n.social-media-button:hover svg {\n  stroke: #fff;\n}\n.social-media-button:hover .facebook-svg {\n  fill: #fff;\n}\n\n.social-media-button img {\n  transition: all 0.3s;\n}\n\n.social-media-button:hover img {\n  transform: scale(1.15);\n}\n\n.social-media-buttons > a:nth-child(1) .social-media-button:hover {\n  background: radial-gradient(\n    circle at 30% 107%,\n    #fdf497 0%,\n    #fdf497 5%,\n    #fd5949 45%,\n    #d6249f 60%,\n    #285aeb 90%\n  );\n}\n\n.social-media-buttons > a:nth-child(2) .social-media-button:hover {\n  background: #0866ff;\n}\n\n.social-media-buttons > a:nth-child(3) .social-media-button:hover {\n  background: black;\n}\n\n.social-media-buttons > a:nth-child(4) .social-media-button:hover {\n  background: #0a66c2;\n}\n\n@media (max-width: 620px) {\n  .card {\n    flex: 1 1 100%;\n  }\n}\n@media (max-width: 430px) {\n  .social-media-button {\n    width: 2.2rem;\n    height: 2.2rem;\n  }\n}\n@media (max-width: 380px) {\n  .background {\n    height: 90px;\n  }\n}\n@media (max-width: 350px) {\n  .container {\n    padding: 20px;\n  }\n  .card {\n    margin: 0px;\n  }\n  .container-cards {\n    gap: 15px;\n  }\n}\n\n\n    \/*\n    ==========================\n        Hide Shopify Sections\n    ==========================\n    *\/\n\n    #nt_footer, #shopify-section-header_top, .cta_group_preview.display_desktop.vertical.position_right.medium.style2.rotate_ {\n        display: none;\n    }\n\n\n<\/style>",
+        "layout": "container",
+        "mg": ",,,,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "custom_html_T9npNt": {
+      "type": "custom_html",
+      "custom_css": [],
+      "settings": {
+        "code": "<div class=\"container\">\n    <div class=\"title-logo-container\">\n        <div class=\"logo-title\">\n            <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/2939\/8336\/files\/logo_symbol_only.webp?v=1713203482\" alt=\"MbTek-logo\">\n        <\/div>\n        <div>\n            <h1 class=\"thank-title\">Thank You for Your Interest!<\/h1>\n        <\/div>\n        <p class=\"thank-p\">\n            We've received your request and one of our product specialists will be reaching out to you shortly, with some product recommendations. We're excited to help you find the best central heating\/cooling solution for you!\n        <\/p>\n        <h2>Next Steps:<\/h2>\n    <\/div>\n    <div class=\"container-cards\">\n        <div class=\"card\">\n            <h2><strong>Check Your Phone:<\/strong><\/h2>\n            <!--?xml version=\"1.0\" encoding=\"UTF-8\"?--><svg width=\"50px\" height=\"50px\" stroke-width=\"1.5\" viewbox=\"0 0 24 24\" fill=\"none\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\" color=\"#000000\">\n                <path d=\"M7 9L12 12.5L17 9\" stroke=\"#000000\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n                <path d=\"M2 17V7C2 5.89543 2.89543 5 4 5H20C21.1046 5 22 5.89543 22 7V17C22 18.1046 21.1046 19 20 19H4C2.89543 19 2 18.1046 2 17Z\" stroke=\"#000000\" stroke-width=\"1.5\"><\/path>\n            <\/svg>\n            <p>\n                Keep an eye on your phone for a text message from one of our product specialists. All initial assessments and call bookings will be done via text.\n               \n            <\/p>\n\n            <div id=\"product-recommendations\">\n\n            <\/div>\n        <\/div>\n        <div class=\"card\">\n            <h2><strong>Follow Us on Social Media:<\/strong><\/h2>\n            <div>\n                <span class=\"background\">\n                    <span class=\"social-media-buttons\">\n                        <a href=\"https:\/\/instagram.com\/mbtekofficial\/\" target=\"_blank\">\n                            <span class=\"social-media-button\">\n                                <svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"24\" height=\"24\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"#ff6700\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"feather feather-instagram\">\n                                    <rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"5\" ry=\"5\"><\/rect>\n                                    <path d=\"M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z\"><\/path>\n                                    <line x1=\"17.5\" y1=\"6.5\" x2=\"17.51\" y2=\"6.5\"><\/line>\n                                <\/svg>\n                            <\/span>\n                        <\/a>\n                        <a href=\"https:\/\/facebook.com\/MbtekTeam\" target=\"_blank\">\n                            <span class=\"social-media-button\">\n                                <svg width=\"24px\" height=\"24px\" viewbox=\"0 0 24 24\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\" fill=\"#ff6700\" class=\"facebook-svg\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n                                    <path d=\"M17 2H14C12.6739 2 11.4021 2.52678 10.4645 3.46447C9.52678 4.40215 9 5.67392 9 7V10H6V14H9V22H13V14H16L17 10H13V7C13 6.73478 13.1054 6.48043 13.2929 6.29289C13.4804 6.10536 13.7348 6 14 6H17V2Z\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n                                <\/svg>\n                            <\/span>\n                        <\/a>\n                        <a href=\"https:\/\/www.tiktok.com\/@mbtek.official\" target=\"_blank\">\n                            <span class=\"social-media-button\">\n                                <!--?xml version=\"1.0\" encoding=\"UTF-8\"?--><svg width=\"24px\" height=\"24px\" stroke=\"#ff6700\" stroke-width=\"1.5\" viewbox=\"0 0 24 24\" fill=\"none\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\" color=\"#000000\">\n                                    <path d=\"M21 8V16C21 18.7614 18.7614 21 16 21H8C5.23858 21 3 18.7614 3 16V8C3 5.23858 5.23858 3 8 3H16C18.7614 3 21 5.23858 21 8Z\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n                                    <path d=\"M10 12C8.34315 12 7 13.3431 7 15C7 16.6569 8.34315 18 10 18C11.6569 18 13 16.6569 13 15V6C13.3333 7 14.6 9 17 9\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n                                <\/svg>\n                            <\/span>\n                        <\/a>\n\n                        <a href=\"https:\/\/www.linkedin.com\/in\/mbtek-heating-solutions-371139291\/\" target=\"_blank\">\n                            <span class=\"social-media-button\">\n                                <svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"24\" height=\"24\" viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"#ff6700\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"feather feather-linkedin\">\n                                    <path d=\"M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z\">\n                                    <\/path>\n                                    <rect x=\"2\" y=\"9\" width=\"4\" height=\"12\"><\/rect>\n                                    <circle cx=\"4\" cy=\"4\" r=\"2\"><\/circle>\n                                <\/svg>\n                            <\/span>\n                        <\/a>\n                    <\/span>\n                <\/span>\n            <\/div>\n            <p>\n                Join us on our social media channels for the latest updates, tips,\n                and special offers.\n            <\/p>\n        <\/div>\n        <div class=\"card\">\n            <h2><strong>Visit Our Website:<\/strong><\/h2>\n            <div class=\"mb-tek-logo\">\n                <a href=\"https:\/\/www.mbtek.com\/\" target=\"_blank\">\n                    <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/2939\/8336\/files\/logo_black.webp?v=1713202161\" alt=\"mb-tek\">\n                <\/a>\n            <\/div>\n            <p>\n                Explore our site to learn more about our products and services.\n                We're here to assist you every step of the way!\n            <\/p>\n        <\/div>\n    <\/div>\n\n    <p>Thanks for trusting us. We look forward to talking to you soon.<\/p>\n    <p>Best,<\/p>\n    <p>\n        The <strong><span class=\"color-span\">MB<\/span>tek<\/strong> Team\n    <\/p>\n<\/div>\n\n<script>\n    document.addEventListener(\"DOMContentLoaded\", function () {\n        function eliminarWidgetsApps() {\n            const widgets = [\n                \"#shopify-block-12120936241911852800 > section > div\",\n                \".needsclick\",\n                \"#shopify-block-10956798698494376089 > div > div.cta_group_preview.display_desktop.vertical.position_right.medium.style2.rotate_\",\n                \"body > div.doubly-float\",\n            ];\n\n            let intentos = 0; \/\/ Contador de intentos para detener si no hay elementos después de varios intentos\n            const maxIntentos = 10; \/\/ Número máximo de intentos antes de detener el intervalo\n\n            \/\/ Intentar eliminar widgets cada 500 milisegundos\n            const intervalId = setInterval(() => {\n                let found = false;\n                widgets.forEach((selector) => {\n                    const elemento = document.querySelector(selector);\n                    if (elemento) {\n                        elemento.parentNode.removeChild(elemento);\n                        console.log(`Elemento eliminado: ${selector}`);\n                        found = true;\n                    } else {\n                        console.log(`No se encontró el elemento con el selector: ${selector}`);\n                    }\n                });\n\n                \/\/ Incrementar el contador de intentos si no se encontró ningún elemento\n                if (!found) {\n                    intentos++;\n                    console.log(`Intento ${intentos}: No se encontraron elementos.`);\n                } else {\n                    \/\/ Reiniciar contador si se encontraron y eliminaron elementos\n                    intentos = 0;\n                }\n\n                \/\/ Detener el intervalo si se alcanza el máximo de intentos sin encontrar nuevos elementos\n                if (intentos >= maxIntentos) {\n                    console.log(\"Deteniendo búsqueda de widgets: no se encontraron elementos en los últimos intentos.\");\n                    clearInterval(intervalId);\n                }\n            }, 500); \/\/ Intervalo de comprobación de 500 ms\n        }\n\n        eliminarWidgetsApps();\n    });\n<\/script>",
+        "layout": "nt_full",
+        "mg": "",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "heading",
+    "main",
+    "custom_html_hmhwYi",
+    "custom_html_T9npNt"
+  ]
+}

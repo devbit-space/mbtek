@@ -1,0 +1,112 @@
+{% assign sca_product = product %}{% assign sca_product_id_text = "," | append : sca_product.id | append : "," %}{% assign sca_price = sca_product.price %}{% assign sca_price_min = sca_product.price_min %}{% assign sca_price_max = sca_product.price_max %}{% assign sca_compare_at_price = sca_product.compare_at_price %}{% assign sca_compare_at_price_min = sca_product.compare_at_price_min %}{% assign sca_compare_at_price_max = sca_product.compare_at_price_max %}{% assign sca_product_available = sca_product.available %}{% assign sca_product_variantCount = sca_product.variants.size %}{% assign sca_compare_at_price_varies = sca_product.compare_at_price_varies %}{% assign sca_price_varies = sca_product.price_varies %}{% assign sca_has_only_default_variant = false %}{% capture sca_product_variants_json %}{{sca_product.variants | json }}{% endcapture %} {% capture sca_product_json %}{ {% if sca_all_gift_products_ids == null or sca_all_gift_products_ids contains sca_product_id_text %}{% assign sca_product_available = false %}{% assign sca_product_variantCount = 0 %}{% assign sca_has_only_default_variant = true %}{% assign sca_is_first_variant = true %}{% capture sca_variants_json %} [{% for variant in sca_product.variants %}{% unless variant.metafields.secomapp.freegifts %}{% unless variant.title contains '(Freegifts)' %}{% unless variant.title contains '% Off' %}{% unless variant.metafields.shappify_qb.qb_hide == "1" %}{% unless variant.metafields.shappify_bundle.is_bundle == "true" %}{% unless variant.metafields.brodev_scn.hide == "true" %}{% unless variant.metafields.wholesaler2.wholesale %}{% unless variant.metafields.Wholesaler.level %}{% unless variant.title contains '(Wholesale' %}{% if sca_is_first_variant%} {{ variant | json }}{% assign sca_price = variant.price %} {% assign sca_price_min = variant.price %} {% assign sca_price_max = variant.price %} {% assign sca_compare_at_price = variant.compare_at_price %} {% assign sca_compare_at_price_min = variant.compare_at_price %} {% assign sca_compare_at_price_max = variant.compare_at_price %} {% assign sca_product_available = variant.available %} {% assign sca_product_variantCount = 1 %} {% assign sca_is_first_variant = false%}{% else %},{{variant | json }} {% if sca_price_min >= variant.price %} {% assign sca_price_min = variant.price %} {% assign sca_price = variant.price %}{% endif %} {% if sca_price_max <= variant.price %} {% assign sca_price_max = variant.price %} {% endif %} {% if variant.compare_at_price %} {% if sca_compare_at_price_min==null or sca_compare_at_price_min >= variant.compare_at_price %} {% assign sca_compare_at_price_min = variant.compare_at_price %} {% assign sca_compare_at_price = variant.compare_at_price %} {% endif %} {% if sca_compare_at_price_max==null or sca_compare_at_price_max < variant.compare_at_price %} {% assign sca_compare_at_price_max = variant.compare_at_price %} {% endif %} {% endif %} {% if variant.available == true %} {% assign sca_product_available = true %} {% endif %} {% assign sca_product_variantCount = sca_product_variantCount | plus: 1 %}{% endif %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{%endfor%} ]{% endcapture %}{% if sca_price_min < sca_price_max %}{% assign sca_price_varies = true %}{% else %}{% assign sca_price_varies = false %}{% endif %}{% if sca_compare_at_price_min < sca_compare_at_price_max %}{% assign sca_compare_at_price_varies = true %}{% else %}{% assign sca_compare_at_price_varies = false %}{% endif %}{% if sca_product_variantCount > 1 %}{% assign sca_has_only_default_variant = false %}{% endif %}{% if sca_product_variantCount == sca_product.variants.size %} "variants":{{ sca_product.variants }},{% else %}{%assign sca_product_variants_json = sca_variants_json %} "variants":{{ sca_variants_json }},{% endif %}{% else %} "variants":{{ sca_product_variants_json }},{% endif %} "id": {{sca_product.id}}, "title": {{sca_product.title | json}}, "handle": {{sca_product.handle | json}}, "description": {{sca_product.description | json}}, "published_at": "{{sca_product.published_at | date: "%Y-%m-%dT%H-%M-%S%:z" }}", "created_at": "{{sca_product.created_at | date: "%Y-%m-%dT%H-%M-%S%:z" }}", "vendor": {{sca_product.vendor | json}}, "type": {{sca_product.type | json}}, "tags": {{sca_product.tags | json}}, "price": {{sca_price}}, "price_min": {{sca_price_min}}, "price_max": {{sca_price_max}}, "available": {{sca_product.available}}, "price_varies": {{sca_price_varies}}, "compare_at_price": {{sca_compare_at_price}}, "compare_at_price_min": {{sca_compare_at_price_min}}, "compare_at_price_max": {{sca_compare_at_price_max}}, "compare_at_price_varies": {{sca_compare_at_price_varies}}, "images": {{sca_product.images | json}}, "featured_image": {{sca_product.featured_image | json }}, "options": {{sca_product.options | json}}, "media": {{sca_product.media | json }}, "content": {{sca_product.content | json }}} {% endcapture sca_product_json %}
+
+{%- if sca_product_variantCount > 1 -%}
+  {%- assign remove_unavailable = true -%}
+  {%- if product.available -%}{%- assign remove_soldout = settings.remove_sold_out -%}{%- else -%}{%- assign remove_soldout = false -%}{%- endif -%}
+  {%- assign pr_variants = product.variants %}{%- assign unavailable_prs = pr_variants | where: "available", false -%}{%- assign options_size = product.options.size -%}{%- assign vls0 = product.options_with_values[0].values.size | default:1 -%}{%- assign vls1 = product.options_with_values[1].values.size | default:1 -%}{%- assign vls2 = product.options_with_values[2].values.size | default:1 -%}{%- assign ntvariants_size = vls0 | times:vls1 | times:vls2 | minus:pr_variants.size -%}
+  {%- assign ntsoldout = false -%}{%- if unavailable_prs.size > 0 and product.available -%}{%- assign ntsoldout = true -%}{%- endif -%}
+  {%- assign unvariants = false -%}{%- if ntvariants_size > 0 -%}{%- assign unvariants = true -%}{%- endif -%}
+  {%- assign ck_so_un = false -%}{%- if ntsoldout or unvariants -%}{%- assign ck_so_un = true -%}{%- endif -%}
+  {%- assign available_prs = pr_variants | where: "available" -%}
+  {%- comment -%}
+   <script type="application/json" id="ProductJson-NT{{key_nt}}">
+   {%- if ck_so_un -%}{%- render 'arr_pr',remove_soldout:remove_soldout,pr_variants:pr_variants -%}{%- else -%}{}{%- endif -%}
+  </script>
+  
+  <script type="application/json" id="ProductJson-template11{{key_nt}}">
+   {%- include 'json_arr' -%}{{ json_arr | strip_newlines | remove:"  "}}
+  </script>
+  {%- endcomment -%}
+  <script type="application/json" id="ProductJson-template{{ key_nt }}">{{ product | json }}</script>
+  {%- capture NTincoming -%}
+  <script type="application/json" id="ProductJson-incoming{{ key_nt }}">
+    {%- assign ck_opv = pr_variants[0].option1 -%}
+    {%- assign ck_av = '' -%}
+    {
+      "size_avai":[
+      {%- for value in product.options_with_values[0].values -%}
+      {%- assign available_ops = available_prs | where: "option1",value -%}
+        {{available_ops.size}}{%- unless forloop.last %},{% endunless -%}
+      {%- endfor -%}
+      ],
+      "tt_size_avai": {{available_prs.size}},
+      "ck_so_un": {{ck_so_un}},
+      "ntsoldout": {{ntsoldout}},
+      "unvariants": {{unvariants}},
+      "remove_soldout": {{remove_soldout}},
+      "variants": [
+
+        {%- for variant in pr_variants -%}{%- assign ck_av = ck_av|append:variant.available -%}
+        {
+        {% if variant.option1 != ck_opv %}"ck_asdssa":"{%if ck_av contains 'true' %}true {% else %}false {% endif %}{% assign ck_av = '' %}",{% endif %}
+        "inventory_quantity": {{variant.inventory_quantity | json}},
+        "mdid": {{variant.featured_media.id | json}},
+        "incoming": {{ variant.incoming | default: false | json }},
+        "next_incoming_date": {{ variant.next_incoming_date | date: format: settings.date_in | json }}
+        }{%- unless forloop.last %},{% endunless -%}
+        {%- endfor -%}
+
+      ]
+    }
+  </script>
+  {%- endcapture -%}
+  {{ NTincoming | strip_newlines | remove: '  ' }} 
+{%- endif -%}
+
+{%- unless product == empty -%}
+ <script type="application/json" id="ModelJson-{{key_nt}}">{{ product.media | where: 'media_type', 'model' | json }}</script>
+{%- endunless -%}
+
+{%- if key_nt == '_ppr' -%}
+
+{%- comment -%}
+framerate: Framerate for the spin animation Default:60
+autoplayDirection: Control the direction of the spin depending on your assets. You can use 1 or -1 Default:1
+navigation: Set false if you don't want default navigation controls. Default:true
+dragging: Set false if you want to disable mouse and touch events on the slider.  Default:true
+disableSpin: Will disable the initial spin on load. Default:false
+{%- endcomment -%}
+{%- assign images_alt = product.images | map: 'alt' -%}
+{%- capture NTsettingspr -%}
+<script type="application/json" id="NTsettingspr_{{key_nt}}">
+{
+     "related_id":{%- if settings.related_products_use == 'id' -%}true{%- else -%}false{%- endif -%},
+     "recently_viewed":{%- if settings.show_recently_products -%}true{%- else -%}false{%- endif -%},
+     "ProductID":{{product.id | json}},
+     "PrHandle":{{product.handle | json}},
+     "cat_handle":{%- if collection -%}{{ '+' |append: collection.handle | json}}{%- else -%}null{%- endif -%},
+     "scrolltop":{{settings.scrolltop | json}},
+     {%- if images_alt contains 't4_360' -%}
+      {%- assign check_360 = false -%}
+      {%- capture _array_view_360 -%}
+         {%- for image in product.images -%}
+             {%- if check_360 -%}
+               {{image.src | img_url: "master" }}{%- if forloop.last == false -%},{%- endif -%}
+            {%- elsif image.alt contains 't4_360' -%}
+               {%- assign image_first = image -%}
+               {{image.src | img_url: "master" }}{%- if forloop.last == false -%},{%- endif -%}
+               {%- assign check_360 = true -%}
+            {%- endif -%}
+         {%- endfor -%}
+      {%- endcapture -%}
+      {%- assign array_view_360 = _array_view_360 | replace: ' ,', ',' | replace: ', ', ',' | split: ',' -%}
+     "ThreeSixty":true,
+     "imgArray": {{array_view_360 | json}},
+     "framerate": 60,
+     "autoplayDirection": 1,
+     "totalFrames": {{array_view_360.size | json }},
+     "endFrame": {{array_view_360.size | json }},
+     "height": 1000,
+     "width": 1000,
+     {%- else -%}
+     "ThreeSixty":false,
+     {%- endif -%}
+     "hashtag":{%- if product.metafields.meta.hashtag != blank -%}{{product.metafields.meta.hashtag | json}}{%- else -%}"none"{%- endif -%},
+     "access_token":{%- if product.metafields.meta.access_token != blank -%}{{product.metafields.meta.access_token | json}}{%- else -%}"none"{%- endif -%},
+     "username":{%- if product.metafields.meta.username != blank -%}{{product.metafields.meta.username | json}}{%- else -%}"none"{%- endif -%}
+}
+</script>
+ {%- endcapture -%}
+{{ NTsettingspr | strip_newlines | remove: '  ' }}
+{%- if images_alt contains 't4_360' -%}<style>{% if image_first.width < 800 %}.pr_360_wrapper {max-width: {{image_first.width}}px;}{% endif %}.threed_id_{{product.id}} {padding-bottom: {{ 1 | divided_by: image_first.aspect_ratio | times: 100}}%}</style>{%- endif -%}
+{%- endif -%}

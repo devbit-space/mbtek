@@ -1,0 +1,268 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "cat_heading": {
+      "type": "cat_heading",
+      "blocks": {
+        "cc30e06b-26b5-4d95-8a6d-a3c0ba6bb5b1": {
+          "type": "1",
+          "settings": {}
+        },
+        "b9fa77af-4041-42da-b41c-1df6ade5dbbd": {
+          "type": "2",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "cc30e06b-26b5-4d95-8a6d-a3c0ba6bb5b1",
+        "b9fa77af-4041-42da-b41c-1df6ade5dbbd"
+      ],
+      "disabled": true,
+      "settings": {
+        "shown": true,
+        "image": "shopify:\/\/shop_images\/1800_x_600.gif",
+        "use_specify_image": false,
+        "parallax": false,
+        "color": "#000000",
+        "overlay": 54,
+        "padding": 50,
+        "paddingmb": 50,
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "bg_att": "scroll"
+      }
+    },
+    "730c1868-b643-4e28-a8cb-4cb26c5dcf92": {
+      "type": "slideshow",
+      "blocks": {
+        "template--16301193527473__730c1868-b643-4e28-a8cb-4cb26c5dcf92-img-1": {
+          "type": "img",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Dos_tarjetas_1.jpg",
+            "pos_img": "center center",
+            "cl_img": "",
+            "link_img1": "",
+            "open_link": "_blank",
+            "caption_w": "2",
+            "cap_v_pos": 50,
+            "cap_h_pos": 39,
+            "txt_align": "tl_md",
+            "cap_v_pos_mb": 50,
+            "cap_h_pos_mb": 39,
+            "txt_align_mb": "tl",
+            "cl_overlay": "#000000",
+            "cl_opacity": 0,
+            "ani_img": "none",
+            "ani_txt": "none",
+            "bg_content_bl": false,
+            "bg_content_cl": "#ffffff",
+            "bg_content_op": 50,
+            "content_pd": "40px 80px",
+            "content_pd_mb": "10px 20px",
+            "border_bl": false,
+            "br_color": "#222222",
+            "br_style": "solid",
+            "br_pd": 20,
+            "br_pd_mb": 10
+          }
+        }
+      },
+      "block_order": [
+        "template--16301193527473__730c1868-b643-4e28-a8cb-4cb26c5dcf92-img-1"
+      ],
+      "settings": {
+        "se_height": "adapt",
+        "use_custom_h": "1",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "350px",
+        "effect": "1",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "layout": "nt_full",
+        "cl_bg": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "4a58da81-19f4-44f6-912f-3b3545285186": {
+      "type": "ecom-breadpay-category-banner-section",
+      "disabled": true,
+      "settings": {}
+    },
+    "cat_shop": {
+      "type": "cat_shop",
+      "blocks": {
+        "ec8ac2ec-5a96-4087-b574-67a3cf258d14": {
+          "type": "cat",
+          "settings": {
+            "collection": "black-friday-boilers",
+            "icon": ""
+          }
+        },
+        "f716f3b6-92e6-4798-9385-72a9a20e58b3": {
+          "type": "cat",
+          "settings": {
+            "collection": "black-friday-heat-pumps",
+            "icon": ""
+          }
+        },
+        "fcc787ac-2bfa-49e8-886f-9fa206fd607b": {
+          "type": "cat",
+          "settings": {
+            "collection": "black-friday-accessories",
+            "icon": ""
+          }
+        },
+        "bc52a8e4-99a5-41cd-9f3c-07e2e1361382": {
+          "type": "cat",
+          "settings": {
+            "collection": "giftcards",
+            "icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "ec8ac2ec-5a96-4087-b574-67a3cf258d14",
+        "f716f3b6-92e6-4798-9385-72a9a20e58b3",
+        "fcc787ac-2bfa-49e8-886f-9fa206fd607b",
+        "bc52a8e4-99a5-41cd-9f3c-07e2e1361382"
+      ],
+      "settings": {
+        "shown": true,
+        "source": "2",
+        "sort": "alphabetical"
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "shop_layout": "default",
+        "shop_des": "default",
+        "limit": 48,
+        "space": 50,
+        "use_pagination": "default",
+        "use_bar_lm": true,
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_contain",
+        "image_position": "8",
+        "isitd": "no"
+      }
+    },
+    "des": {
+      "type": "main-des-collection",
+      "settings": {
+        "show_des": true
+      }
+    },
+    "sub": {
+      "type": "sub-collections",
+      "disabled": true,
+      "settings": {
+        "show_sub": false,
+        "layout": "default",
+        "cat_design": "5",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "3",
+        "col_mb": "6",
+        "pr_txt": "products",
+        "use_eq_height": true,
+        "image_ratio": "ratio1_1"
+      }
+    },
+    "16542785507e775f51": {
+      "type": "collection-list_manual",
+      "blocks": {
+        "057519d7-1c16-4243-9491-aa51dbb37d5b": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "black-friday",
+            "img_align": "center",
+            "title": "",
+            "url": "",
+            "col": "3",
+            "col_md": "3",
+            "col_mb": "6"
+          }
+        }
+      },
+      "block_order": [
+        "057519d7-1c16-4243-9491-aa51dbb37d5b"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_layout": "3",
+        "hoverz": false,
+        "cat_design": "2",
+        "cat_space": "30",
+        "pr_txt": "products",
+        "loop": false,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": false,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": false,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "cp_code": false,
+        "layout": "wrap",
+        "cl_bg": "",
+        "hide_bgimg": false,
+        "mg": "0,0,0,0",
+        "pd": "0,0,0,0",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "cat_heading",
+    "730c1868-b643-4e28-a8cb-4cb26c5dcf92",
+    "4a58da81-19f4-44f6-912f-3b3545285186",
+    "cat_shop",
+    "main",
+    "des",
+    "sub",
+    "16542785507e775f51"
+  ]
+}

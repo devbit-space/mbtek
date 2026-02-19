@@ -1,0 +1,30 @@
+{%- liquid
+	layout none
+	assign limit = 6
+	assign results_count = search.results_count
+	assign only_search_prs = settings.only_search_prs
+	assign hidden_handles = 'architectural-service-calculated' | split: ','
+   if search.terms contains 'product_type:'
+    assign arr_terms = search.terms |remove:'product_type:' | replace_first: ' ', 'ntt4s' |split:'ntt4s'
+    assign search_terms = arr_terms[1] | strip |remove:'*'
+    assign product_type = arr_terms[0] | strip
+   endif
+   unless search_terms != blank 
+    assign search_terms = search.terms
+   endunless 
+   assign on_sale_txt = 'products.product.on_sale' | t
+   assign save_js = 'products.product.save_js' | t: saved_amount:'saved_amount'
+   assign limit_modulo = results_count | modulo:2 -%}
+ 
+{%- if results_count > 0 %}{% if results_count > 1 %}.h_results{% else %}.h_result{% endif %}||
+{%- paginate search.results by limit -%}
+    <div class="row no-gutters product_list_widget{% if limit_modulo != 0 and results_count < 6 %} sug_last_col{% endif %}">
+       {%- for item in search.results %}{% comment %}start BSS Commerce Hide Price{% endcomment %}{% assign bsshp = product | default: prod | default: item | default: recommendation %}{% assign collec = 0 %}{% assign collec_id_custom = 0 %}{% if collection %}{% assign collec = collection %}{% elsif block.settings.collection %}{% assign collec = block.settings.collection %}{% else if section.settings.collection %}{% assign collec = section.settings.collection %}{% endif %}{% capture hide_product %}{% render 'bsscommerce-hide-product', product: bsshp, collection: collec, collec_id_custom: collec_id_custom %}{% endcapture %}{% if hide_product contains "true" %}{% continue %}{% endif %}{% comment %}end BSS Commerce Hide Price{% endcomment %}{% if item.object_type == 'product' and hidden_handles contains item.handle %}{% continue %}{% endif %}
+       <div class="col-12 col-md-6 col_last_{{forloop.last}}">{%- render 'pr_group_loop',product:item,on_sale_txt:on_sale_txt,save_js:save_js -%}</div>
+       {%- endfor -%}
+       {%- if paginate.pages > 1 -%}<div class="col-12 tc tu col_a_link"><a href="{{ paginate.next.url | replace: '&page=2', '' | replace: '&view=jsSe', '' | replace: '&view=jsse', '' }}" class="btn fwsb detail_link db">{{ 'general.search.view_all' | t }}({{results_count}}) <i class="las la-arrow-right fs__18"></i></a></div>{%- endif -%}
+    </div>
+{%- endpaginate -%}
+{%- else -%}
+.h_result||<span class="db pt__20 pl__20 pb__20 pr__20">{{ 'general.search.no_prs_results' | t }}</span>
+{%- endif -%}

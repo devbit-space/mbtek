@@ -1,0 +1,1001 @@
+{% comment %}
+ EComposer (https://ecomposer.io)
+ You SHOULD NOT modify source code in this page because
+ It is automatically generated from EComposer
+ At 2025-04-07 17:23:15
+ {% endcomment %} 
+ 
+ {% assign ecom_root_url = routes.root_url %}
+ {% if ecom_root_url != '/'%}
+ {% assign ecom_root_url = routes.root_url | append: '/' %}
+ {% endif %}
+ <link rel="stylesheet" media="print" onload="this.media='all'" id="ecom-vendors-modal_css" href="https://cdn.ecomposer.app/vendors/css/ecom_modal.css" /><link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.7" /><noscript><link rel="stylesheet" media="all" onload="this.media='all'" id="ecom-vendors-modal_css" href="https://cdn.ecomposer.app/vendors/css/ecom_modal.css" /><link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.7" /></noscript><script type="text/javascript" asyc="async" id="ecom-vendors-modal_js" src="https://cdn.ecomposer.app/vendors/js/ecom_modal.js" ></script>
+{%capture section_id %}ecom-apollo-manifold-actuator-section{% endcapture%}{% if section and section_id == section.id and headless == true %}
+{{ content_for_header }}
+{% render 'ecom_header', ECOM_THEME: true %}{% endif %}<link href="https://fonts.googleapis.com/css?family=Jost:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Epilogue:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/>
+{{'ecom-662a19c580bc642f670cbffd.css' | asset_url | stylesheet_tag }}
+<script src="{{'ecom-662a19c580bc642f670cbffd.js' | asset_url }}" defer="defer"></script>
+<script type="text/javascript" class="ecom-page-info">
+ window.EComposer = window.EComposer || {};
+ window.EComposer.TEMPLATE_ID="662a19c580bc642f670cbffd";
+ window.EComposer.SECTION = {"template_id":"662a19c580bc642f670cbffd","title":"Apollo Manifold Actuator","type":"section","slug":"ecom-apollo-manifold-actuator","plan_id":5};
+ </script>
+<div class="ecom-builder" id="ecom-apollo-manifold-actuator"><div class="ecom-sections" data-section-id="{{section.id}}">
+ {% comment %}
+ // Reactive
+ * this.data.settings.product
+ {% endcomment %}
+ {% liquid
+ unless recommendations.performed
+ if request.page_type != 'product' or product == blank
+ assign selected_product = 'apollo-manifold-actuator-24vac'
+ if selected_product == blank or selected_product == '' or all_products[selected_product] == blank
+ assign product = collections['all'].products.first
+ else
+ assign product = all_products[selected_product]
+ if product.id == blank
+ assign product = collections['all'].products.last
+ endif
+ endif
+ endif
+ endunless
+ %}
+ {%- if product != blank -%}
+ {%- capture ec_form_id -%}product_form_{{ product.id }}_ecom-f5lb1vytk85{%- endcapture -%}
+ {%- form 'product', product, id: ec_form_id, class: "ecom-product-form ecom-product-form--single ecom-click", product_id: product.id, data-product_id: product.id,data-product-id: product.id, data-handle: product.handle-%}
+ <section class="ecom-row ecom-core ecom-section ecom-f5lb1vytk85" data-id="ecom-f5lb1vytk85" style="z-index: inherit;"><div data-deep="1" class="core__row--columns"><div class="ecom-column ecom-core ecom-23y2sjjxo93"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-sxsfojunhpj" data-core-is="group"><div class="ecom-core ecom-group core__block ecom-x3fpull3r8"> <div class="core__group--wrapper tabs__wrapper ecom__element ecom__tabs tabs__wrapper--horizontal" data-r="" style=""><div class="tabs__navs tabs__navs--horizontal"><div class="tabs__navs--items"><div class="ecom-items tabs__nav ecom-item-active" data-target=""><div class="tabs_nav--content_right"><div class="tabs_nav--content"><h3 class="tabs_nav--text ecom-items--text">Features</h3></div><div class="tabs_nav--sub-text"></div></div></div><div class="ecom-items tabs__nav" data-target=""><div class="tabs_nav--content_right"><div class="tabs_nav--content"><h3 class="tabs_nav--text ecom-items--text">Reviews/Q&amp;A</h3></div><div class="tabs_nav--sub-text"></div></div></div></div></div><div class="core__group--items"><div id="ecom-k94s9bn3o1s" class="core__group--item tab__item ecom-item-active ecom-item-group-init" data-id="ecom-k94s9bn3o1s"><div class="core__group--body tabs__body"><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-bgx268lyr7p" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-j06ow3b5lo" data-id="ecom-j06ow3b5lo" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core ecom-lxaihfz91wi"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-4lk12xttjw8" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="2"><h3 class="ecom__heading ecom-db"><font color="#FF6801"></font><div><font color="#972b1c"></font><font color="#FF6801">APOLLO&nbsp;</font>Manifold Actuator</div></h3></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-k75d0d7uca7" data-core-is="block"><div class="ecom-row ecom-core core__block ecom-x2ovqldkxrf" data-id="ecom-x2ovqldkxrf" style="z-index: inherit;"><div data-deep="3" class="core__row--columns"><div class="ecom-column ecom-core ecom-5ocri7xgzoo"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-s640z2oh9ta" data-core-is="block"><div class="ecom-element ecom-base-iconlist" deep="3"><ul class="ecom-iconlist--list" data-layout="default"><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM320 352h-48V144c0-5.906-3.25-11.31-8.453-14.09c-5.172-2.812-11.5-2.5-16.42 .7813l-48 32C191.8 167.6 189.8 177.5 194.7 184.9c4.875 7.344 14.8 9.312 22.19 4.438L240 173.9V352H192c-8.844 0-16 7.156-16 16S183.2 384 192 384h128c8.844 0 16-7.156 16-16S328.8 352 320 352z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Easy Zone Control</p><div class="ecom-iconlist--des">Effortlessly manage heating zones for personalized comfort.<br></div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM336 352H218.5l87.27-76.5c34.63-30.38 38.64-81.88 9.172-117.2c-14.66-17.56-35.28-28.22-58.08-30c-22.95-2-44.84 5.5-62.02 20.56L177.6 163.9C170.1 169.8 170.3 179.8 176.1 186.5C181.9 193.2 192 193.8 198.7 188l17.27-15.09C226.6 163.6 240.2 159.3 254.4 160.2c14.12 1.125 26.91 7.719 36 18.62c18.27 21.91 15.77 53.81-5.688 72.66l-119.3 104.5c-5.016 4.406-6.781 11.44-4.422 17.66C163.4 379.9 169.3 384 176 384h160c8.844 0 16-7.156 16-16S344.8 352 336 352z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Corrosion-Resistant</p><div class="ecom-iconlist--des"><div>Built with corrosion-resistant brass for long-lasting reliability.</div></div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM272 224H251.3l79.16-67.84c5.094-4.375 6.922-11.44 4.594-17.72C332.7 132.2 326.7 128 320 128H176C167.2 128 160 135.2 160 144S167.2 160 176 160h100.8L197.6 227.8C192.5 232.2 190.7 239.3 193 245.6C195.3 251.8 201.3 256 208 256h64C298.5 256 320 277.5 320 304S298.5 352 272 352H217.5c-11.97 0-22.55-7.625-26.33-19c-2.797-8.344-11.8-12.94-20.25-10.12c-8.375 2.812-12.91 11.88-10.12 20.25C168.1 367.6 191.8 384 217.5 384H272c44.11 0 80-35.88 80-80S316.1 224 272 224z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Low Consumption</p><div class="ecom-iconlist--des">Requires only 24VAC/DC power input for operation.</div></div></div></li></ul></div></div> </div></div></div></div> <div class="ecom-column ecom-core ecom-e51atpjdt9o"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-wfv2iki2ea" data-core-is="block"><div class="ecom-element ecom-base-iconlist" deep="3"><ul class="ecom-iconlist--list" data-layout="default"><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM336 288H320V208C320 199.2 312.8 192 304 192S288 199.2 288 208V288H183.6l55.23-138.1c3.281-8.188-.7187-17.5-8.922-20.78C221.8 125.9 212.4 129.8 209.1 138.1l-64 160C143.2 303 143.8 308.6 146.8 312.1C149.7 317.4 154.7 320 160 320h128v48c0 8.844 7.156 16 16 16s16-7.156 16-16V320h16c8.844 0 16-7.156 16-16S344.8 288 336 288z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Glycol Compatibility</p><div class="ecom-iconlist--des">All glycol types used in radiant heating and cooling systems.<br></div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM285.9 233.5L204 223.6L220.4 160H320c8.844 0 16-7.156 16-16S328.8 128 320 128H208C200.7 128 194.3 132.9 192.5 140l-24 93.31C167.4 237.8 168.2 242.6 170.8 246.4C173.4 250.2 177.5 252.7 182.1 253.2l99.86 12C303.6 268 320 286.6 320 308.4C320 332.5 300.5 352 276.4 352H218.4c-12.36 0-23.28-7.875-27.2-19.59C188.4 324 179.3 319.4 170.9 322.3c-8.391 2.812-12.91 11.88-10.11 20.25C169.1 367.3 192.2 384 218.4 384h58.06C318.1 384 352 350.1 352 308.4C352 270.5 323.6 238.3 285.9 233.5z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Pressure-Resistant</p><div class="ecom-iconlist--des">Operates efficiently at a maximum pressure of 100 PSI.</div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 464c-114.7 0-208-93.31-208-208S141.3 48 256 48s208 93.31 208 208S370.7 464 256 464zM282 196l29.76-25.94c9.969-8.719 11.03-23.88 2.312-33.88C309.3 130.8 302.7 128 296 128c-5.594 0-11.22 1.938-15.78 5.906L200.3 203.6C187.5 214.7 160 246.7 160 288c0 52.94 43.06 96 96 96s96-43.06 96-96C352 244.1 322.3 207.5 282 196zM256 336c-26.47 0-48-21.53-48-48c0-4.719 .6562-9.312 1.969-13.72C216 254.1 234.9 240 256 240c26.47 0 48 21.53 48 48S282.5 336 256 336z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">German Engineering</p><div class="ecom-iconlist--des">Solid engineering principles and top-notch build quality.</div></div></div></li></ul></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div> <div class="ecom-column ecom-core ecom-28k62tw314r"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-md5aeda7syi" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="2"><style>
+ .made-in-badge {
+ display: inline-flex;
+ align-items: center;
+ justify-content: space-around;
+ font-family: "Epilogue", sans-serif;
+ min-width: 164px;
+ font-weight: 600;
+ border-radius: 9999px;
+ color: white;
+ padding: 8px 20px 8px 6px;
+ font-size: 16px;
+ line-height: 18px;
+ text-transform: uppercase;
+ }
+
+ .made-in-badge .germany {
+ font-size: 17px;
+ font-weight: 700;
+ }
+
+ .made-in-badge svg {
+ border-radius: 50%;
+ margin-right: .5rem;
+ border: 3px solid white;
+ width: 44px;
+ height: 44px;
+ }
+
+ .mi-de {
+ background-color: rgb(51, 51, 51);
+ }
+</style>
+
+<div style="text-align: right;text-align: end;padding-right:2rem;">
+ <div class="made-in-badge mi-de">
+
+ <svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 64 64">
+ <path fill="#3e4347" d="M31.9 2C18.8 2 7.7 10.4 3.6 22h56.6C56.1 10.4 45 2 31.9 2" />
+ <path fill="#ffe62e" d="M31.9 62c13.1 0 24.2-8.3 28.3-20H3.6c4.1 11.7 15.2 20 28.3 20" />
+ <path fill="#ed4c5c"
+ d="M3.6 22c-1.1 3.1-1.7 6.5-1.7 10s.6 6.9 1.7 10h56.6c1.1-3.1 1.7-6.5 1.7-10s-.6-6.9-1.7-10z" />
+ </svg>
+
+ <div>
+ Designed in<br>
+ <span class="germany">
+ Germany
+ </span>
+ </div>
+
+ </div>
+</div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-sp1rsvome1" data-core-is="block"><div class="ecom-element ecom-base-image" deep="2"><figure><div class="ecom-container-image ecom-image-align" data-stopdrag=""><div data-stopdrag="" class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay" style=""><picture class="ecom-image-picture"><img loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/Artboard-detailed.png?v=1727288667" alt="Artboard-detailed" width="720" height="720" style=""></picture></div></div></figure></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-4usoee3llzd" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="1">
+
+<div
+ style="display: flex; align-items: center; background-color: #fafafa; padding: 1rem;border: 1px solid #ededed;">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/mbtek_warning.png?v=1712824848" alt="Warning" width="48"
+ style="width:32px;height:auto;margin-right: 1rem;">
+ <p style="color: #4a4a4a; font-family: 'Nunito Sans', sans-serif; margin-bottom: 0;">
+ <b>IMPORTANT:</b>
+ <i>*This is a Spare Part.* </i>
+ Compatible with
+
+ <span style="color: #FF6801;"><strong><a
+ href="https://www.mbtek.com/collections/control-thermostat/products/wifi-fan-coil-thermostat"
+ style="color: #FF6801;">APOLLO Thermostat 24VAC</a></strong></span>,&nbsp;<span
+ style="color: #FF6801;"><strong><a
+ href="https://www.mbtek.com/collections/air-to-water/products/apollo-control-box"
+ style="color: #FF6801;">APOLLO Control Box</a>,</strong></span> and <span
+ style="color: #FF6801;"><strong><a
+ href="https://www.mbtek.com/collections/air-to-water/products/manifold-6-loop"
+ style="color: #FF6801;">APOLLO PEX Manifold 6 Loop</a></strong></span>
+
+ </p>
+</div>
+
+</div></div> <div class="ecom-block ecom-core core__block elmspace ecom-261im566o3l" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-dn5jhfb1hxp" data-id="ecom-dn5jhfb1hxp" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core ecom-5d00gw1nk0i"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-v2jo0r0fmeb" data-core-is="block"><div class="ecom-row ecom-core core__block ecom-7pgigyo43mh hide-on-screen hide-on-desktop hide-on-tablet hide-on-mobile" data-id="ecom-7pgigyo43mh" style="z-index: inherit;"><div data-deep="3" class="core__row--columns core__row--full"><div class="ecom-column ecom-core ecom-bt1hcmg2iwv"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"></div></div></div> <div class="ecom-column ecom-core ecom-vax4eo9beol"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block ecom-vrn5zl9mxtp" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="3"><h3 class="ecom__heading ecom-db">For DIY Enthusiasts and Long-Term Thinkers Alike<br></h3></div></div> <div class="ecom-block ecom-core core__block ecom-4k4ttz66zq4" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="3"><h3 class="ecom__heading ecom-db">Heating Control That Lasts<br></h3></div></div> <div class="ecom-block ecom-core core__block ecom-2wkz8kk6dk8" data-core-is="block"><div class="ecom__element ecom-element element__divi" deep="3"><div class="ecom__element-divi" style="--divi-line-height: 2px;"><div class="divi-line divi-style" style="display: block;"></div><div class="divi-cont" style="--flex-desktop: none; --flex-tablet: none; --flex-mobile: none; --divider-width: 20px; --divider-width-tablet: 20px; --divider-width-mobile: 20px; display: none;"><div class="divi-cont-before divi-style" style="display: block;"></div><div class="divi-cont-after divi-style" style="display: block;"></div></div></div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-xfj79qc8g4c" data-core-is="block"><div class="ecom__element ecom-element element__text" data-stopdrag="" deep="3"><div class="text-content ecom-html has-drop-cap-view-framed">We're committed to building long-term solutions for our customers, and spàre parts are integral to our vision. The <em><strong>Apollo Manifold Actuator </strong></em>boasts German engineering, corrosion-resistant brass construction, individual valves for each zone, high pressure resistance, and low power consumption.<br></div></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-vye8tf1sux" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="2"><div class="title-features">
+ <h1>Main Features</h1>
+</div>
+<div class="container">
+ <div class="flip-card grid-a">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div class="front-container">
+ <h2>Lasting Reliability</h2>
+ <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 24 24">
+ <path fill="black"
+ d="M12 15.5A3.5 3.5 0 0 1 8.5 12A3.5 3.5 0 0 1 12 8.5a3.5 3.5 0 0 1 3.5 3.5a3.5 3.5 0 0 1-3.5 3.5m7.43-2.53c.04-.32.07-.64.07-.97s-.03-.66-.07-1l2.11-1.63c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.31-.61-.22l-2.49 1c-.52-.39-1.06-.73-1.69-.98l-.37-2.65A.506.506 0 0 0 14 2h-4c-.25 0-.46.18-.5.42l-.37 2.65c-.63.25-1.17.59-1.69.98l-2.49-1c-.22-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64L4.57 11c-.04.34-.07.67-.07 1s.03.65.07.97l-2.11 1.66c-.19.15-.25.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1.01c.52.4 1.06.74 1.69.99l.37 2.65c.04.24.25.42.5.42h4c.25 0 .46-.18.5-.42l.37-2.65c.63-.26 1.17-.59 1.69-.99l2.49 1.01c.22.08.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64z" />
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ The APOLLO Manifold Actuator features German engineering and corrosion-resistant brass construction,
+ ensuring lasting reliability in radiant heating and cooling systems.
+ </p>
+ </div>
+ </div>
+ </div>
+
+ <div class="flip-card grid-b">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div class="front-container">
+ <h2>Precise Zone Control</h2>
+ <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 24 24">
+ <path fill="black"
+ d="M11 8V5H7V3h10v2h-4v3zM4 21v-8h2v1h3v-3H8V9h8v2h-1v3h3v-1h2v8h-2v-1H6v1z" />
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ With individual valves for each zone, the APOLLO Manifold Actuator allows for easy flow calibration,
+ ensuring precise control and efficient operation.
+ </p>
+ </div>
+ </div>
+ </div>
+ <div class="flip-card grid-d">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div>
+ <h2>High Pressure Resistance</h2>
+ <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 24 24">
+ <path fill="black"
+ d="M12 22q-3.475-.875-5.738-3.988T4 11.1V5l8-3l8 3v6.1q0 3.8-2.262 6.913T12 22" />
+ </svg>
+
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ Operating at a maximum pressure of 100 PSI, the APOLLO Manifold Actuator is built to withstand
+ diverse environments, providing reliable performance under pressure.
+ </p>
+ </div>
+ </div>
+ </div>
+
+ <div class="flip-card grid-e">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div>
+ <h2>Efficient Power Consumption</h2>
+ <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 24 24">
+ <path fill="black" d="M11 15H6l7-14v8h5l-7 14z" />
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ With low power consumption, the APOLLO Manifold Actuator offers energy-efficient operation, aligning
+ with our commitment to sustainable solutions for our customers.
+ </p>
+ </div>
+ </div>
+ </div>
+
+
+
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/Actuator_poster.png?v=1715159435" alt="" class="item7"
+ style="padding:0;background: url('') no-repeat scroll center center/cover;">
+
+</div>
+
+<script>
+
+ const flipCards = document.querySelectorAll(".flip-card");
+
+ flipCards.forEach((card) => {
+ card.addEventListener("click", () => {
+ card.classList.toggle("flipped");
+ });
+ });
+</script></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-9pjzietry1i" data-core-is="block"><div class="ecom-row ecom-core core__block ecom-xedh9gw91or" data-id="ecom-xedh9gw91or" style="z-index: inherit;"><div data-deep="3" class="core__row--columns core__row--full"><div class="ecom-column ecom-core ecom-4bbiwy9zkc5"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-8yeqma8qe4e" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="3"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@2.4.21/dist/css/splide.min.css" />
+
+<style>
+ .splideTestimonials {
+ box-sizing: border-box;
+ font-family: "Epilogue", sans-serif;
+ max-width: 1024px;
+ margin: 1rem auto;
+ }
+
+ .splideTestimonials .splide__slide {
+ padding: 1rem 1rem;
+ display: flex;
+ justify-content: center;
+ background: white;
+ }
+
+ .splideTestimonials .splide__slide__container {
+ max-width: 800px;
+ text-align: center;
+ }
+
+ .splideTestimonials .slide__content {
+ margin: 1rem 0;
+ font-size: 1.3rem;
+ }
+
+ .splideTestimonials .slide-img__wrapper {
+ display: flex;
+ align-items: center;
+ }
+
+ .splideTestimonials .slide-img {
+ width: 60px;
+ height: 60px;
+ border-radius: 50%;
+ max-width: 100%;
+ max-height: 100%;
+ }
+
+ .splideTestimonials .slide-img__caption {
+ margin-left: 1rem;
+ }
+
+ .splideTestimonials .slide-img__caption span {
+ color: #ff6801;
+ font-weight: 500;
+ }
+
+ /* Adding custom styling to the pagination */
+ .splideTestimonials .splide__pagination__page.is-active {
+ /* here I have changed the scale from 1.4 to 1.5 */
+ transform: scale(1.5);
+ /* changed from default bg-color to blue */
+ background: #ff6801;
+ }
+
+ .splideTestimonials .splide__arrow {
+ background: white;
+ box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+ color: #ff6801;
+ font-size: 1rem;
+ padding: 0.5rem;
+ height: 2.5rem !important;
+ width: 2.5rem !important;
+ transition: .15s;
+ border-radius: 50% !important;
+ }
+
+ .splide__arrow:hover {
+ scale: 1.2;
+ color: white;
+ fill: white;
+ background: #ff6801;
+ }
+
+ /* Content */
+
+
+
+ .testimonial {
+ display: flex;
+ flex-direction: column;
+ }
+
+
+ .testimonial .description .stars {
+ color: #ff6801;
+ font-size: 1.5rem;
+ margin: 1rem auto 0;
+ text-align: center;
+ }
+
+ .testimonial .description {
+ font-size: 17px;
+ font-weight: 400;
+ font-style: italic;
+ color: #5c5c5c;
+ background: rgba(250, 250, 250, 0.3);
+ line-height: 30px;
+ min-height: 264px;
+ padding: 2rem;
+ position: relative;
+ text-align: left;
+ }
+
+ .testimonial .description {
+ flex: 1;
+ }
+
+ .testimonial .description:before {
+ content: "";
+ width: 95%;
+ background: #FAFAFA;
+ border-top: 2px solid #ff6801;
+ margin: 0 auto;
+ position: absolute;
+ bottom: 0;
+ left: 0;
+ right: 0;
+ }
+
+ .testimonial .description:after {
+ content: "";
+ width: 20px;
+ height: 20px;
+ background: #fff;
+ position: absolute;
+ bottom: -10px;
+ left: 50%;
+ border-bottom: 2px solid #ff6801;
+ border-right: 2px solid #ff6801;
+ transform: translateX(-50%) rotate(45deg);
+ }
+
+ .testimonial .pic {
+ width: 80px;
+ height: 80px;
+ border-radius: 50%;
+ margin: 20px auto 0.5rem;
+ overflow: hidden;
+ }
+
+ .testimonial .pic img {
+ width: 100%;
+ height: auto;
+ }
+
+ .testimonial .name {
+ display: inline-block;
+ font-size: 17px;
+ font-weight: 600;
+ color: #ff6801;
+ text-transform: capitalize;
+ margin: 0;
+ }
+
+ .testimonial .post {
+ display: inline-block;
+ color: #8c8c8c;
+ font-size: 14px;
+ }
+
+ .splideTestimonials .splide__pagination li button {
+ border-radius: 50% !important;
+ padding: 0 !important;
+ min-height: unset;
+ }
+
+ .splide__slide__container,
+ .slide__content {
+ display: flex;
+ }
+</style>
+
+<div class="splide splideTestimonials">
+ <div class="splide__track">
+ <ul class="splide__list">
+ <li class="splide__slide">
+ <div class="splide__slide__container">
+ <div class="slide__content">
+
+ <div class="testimonial">
+ <div class="description">
+ Was WAY less expensive from MTek and it works as expected on both manifolds I have.
+ <div class="stars">
+ ★★★★★
+ </div>
+ </div>
+ <div class="pic">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+ alt="">
+ </div>
+ <h3 class="name">Phil,</h3>
+ <span class="post">A Happy Customer</span>
+ </div>
+
+ </div>
+ </div>
+ </li>
+ <li class="splide__slide">
+ <div class="splide__slide__container">
+ <div class="slide__content">
+
+ <div class="testimonial">
+ <div class="description">
+ Received units in good condition (...), hooked them up to a 24v supply but it didn't move as actuator should, called tech support and after a few minutes it was found that they are thermostatically actuated.
+
+ <div class="stars">
+ ★★★★★
+ </div>
+ </div>
+ <div class="pic">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+ alt="">
+ </div>
+ <h3 class="name">James,</h3>
+ <span class="post">A Happy Customer</span>
+ </div>
+
+
+ </div>
+ </div>
+ </li>
+ 
+ </ul>
+ </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@2.4.21/dist/js/splide.min.js"></script>
+
+<script>
+ document.addEventListener("DOMContentLoaded", function () {
+ new Splide('.splideTestimonials', {
+ type: 'loop',
+ perPage: 2,
+ breakpoints: {
+ 1024: {
+ perPage: 2,
+
+ },
+ 767: {
+ perPage: 2,
+
+ },
+ 640: {
+ perPage: 1,
+
+ },
+ },
+ updateOnMove: true,
+ }).mount();
+ })
+</script></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-rnaq4wbka9 hide-on-desktop hide-on-tablet hide-on-mobile" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="3">
+
+<div class="container-video">
+ <h1 class="titleSlider-video">Customer video reviews</h1>
+ <div class="wrapper-video">
+ <svg
+ id="left-video"
+ width="24px"
+ height="24px"
+ viewBox="0 0 24 24"
+ stroke-width="1.5"
+ fill="none"
+ xmlns="http://www.w3.org/2000/svg"
+ color="#000000"
+ class="arrow-left"
+ >
+ <path
+ d="M11 6L5 12L11 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ <path
+ d="M19 6L13 12L19 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ </svg>
+ <div class="carousel-video">
+ <iframe
+ class="image-item"
+ id="ecom-elements__popup-video-ecom-65hwy0rrzw8"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/avICywxA5Ws?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=avICywxA5Ws&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/avICywxA5Ws?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=avICywxA5Ws&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-2ia8gqao60x"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/ELsYjO7KzH8?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=ELsYjO7KzH8&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/ELsYjO7KzH8?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=ELsYjO7KzH8&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-urjj52c4gbo"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/1BNCRVlReyE?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=1BNCRVlReyE&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/1BNCRVlReyE?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=1BNCRVlReyE&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-qk5opyznt3m"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/hs89g6QcDCM?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=hs89g6QcDCM&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/hs89g6QcDCM?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=hs89g6QcDCM&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-gcye7a6c6th"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/eTY8w8yTCqg?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=eTY8w8yTCqg&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/eTY8w8yTCqg?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=eTY8w8yTCqg&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ </div>
+ <svg
+ id="right-video"
+ width="24px"
+ height="24px"
+ viewBox="0 0 24 24"
+ stroke-width="1.5"
+ fill="none"
+ xmlns="http://www.w3.org/2000/svg"
+ color="#000000"
+ class="arrow-right"
+ >
+ <path
+ d="M13 6L19 12L13 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ <path
+ d="M5 6L11 12L5 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ </svg>
+ </div>
+ </div>
+
+ <script>
+ const carouselVideo = document.querySelector(".carousel-video"),
+firstVideo = carouselVideo.querySelectorAll("iframe")[0],
+arrowVideoIcons = document.querySelectorAll(".wrapper-video svg");
+
+let isDragVideoStart = false,
+isDraggingVideo = false,
+prevPageVideoX,
+prevScrollLeftVideo,
+positionVideoDiff;
+const showHideVideoIcons = () => {
+// showing and hiding prev/next icon according to carouselVideo scroll left value
+let scrollVideoWidth =
+ carouselVideo.scrollWidth - carouselVideo.clientWidth; // getting max scrollable width
+arrowVideoIcons[0].style.display =
+ carouselVideo.scrollLeft == 0 ? "none" : "block";
+arrowVideoIcons[1].style.display =
+ carouselVideo.scrollLeft == scrollVideoWidth ? "none" : "block";
+};
+arrowVideoIcons.forEach((icon) => {
+icon.addEventListener("click", () => {
+ let firstVideoWidth = firstVideo.clientWidth + 14; // getting first img width & adding 14 margin value
+ // if clicked icon is left, reduce width value from the carouselVideo scroll left else add to it
+ carouselVideo.scrollLeft +=
+ icon.id == "left-video" ? -firstVideoWidth : firstVideoWidth;
+ setTimeout(() => showHideVideoIcons(), 60); // calling showHideVideoIcons after 60ms
+});
+});
+const autoVideoSlide = () => {
+// if there is no image left to scroll then return from here
+if (
+ carouselVideo.scrollLeft -
+ (carouselVideo.scrollVideoWidth - carouselVideo.clientWidth) >
+ -1 ||
+ carouselVideo.scrollLeft <= 0
+)
+ return;
+positionVideoDiff = Math.abs(positionVideoDiff); // making positionVideoDiff value to positive
+let firstVideoWidth = firstVideo.clientWidth + 14;
+// getting difference value that needs to add or reduce from carouselVideo left to take middle img center
+let valVideoDiff = firstVideoWidth - positionVideoDiff;
+if (carouselVideo.scrollLeft > prevScrollLeftVideo) {
+ // if user is scrolling to the right
+ return (carouselVideo.scrollLeft +=
+ positionVideoDiff > firstVideoWidth / 3
+ ? valVideoDiff
+ : -positionVideoDiff);
+}
+// if user is scrolling to the left
+carouselVideo.scrollLeft -=
+ positionVideoDiff > firstVideoWidth / 3 ? valVideoDiff : -positionVideoDiff;
+};
+const dragVideoStart = (e) => {
+// updatating global variables value on mouse down event
+isDragVideoStart = true;
+prevPageVideoX = e.pageX || e.touches[0].pageX;
+prevScrollLeftVideo = carouselVideo.scrollLeft;
+};
+const draggingVideo = (e) => {
+// scrolling images/carouselVideo to left according to mouse pointer
+if (!isDragVideoStart) return;
+e.preventDefault();
+isDraggingVideo = true;
+carouselVideo.classList.add("dragging-video");
+positionVideoDiff = (e.pageX || e.touches[0].pageX) - prevPageVideoX;
+carouselVideo.scrollLeft = prevScrollLeftVideo - positionVideoDiff;
+showHideVideoIcons();
+};
+const dragVideoStop = () => {
+isDragVideoStart = false;
+carouselVideo.classList.remove("dragging-video");
+if (!isDraggingVideo) return;
+isDraggingVideo = false;
+autoVideoSlide();
+};
+carouselVideo.addEventListener("mousedown", dragVideoStart);
+carouselVideo.addEventListener("touchstart", dragVideoStart);
+document.addEventListener("mousemove", draggingVideo);
+carouselVideo.addEventListener("touchmove", draggingVideo);
+document.addEventListener("mouseup", dragVideoStop);
+carouselVideo.addEventListener("touchend", dragVideoStop);
+
+
+</script></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-k2rn5f8kdr9" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="3"><div class="faq-container" style="max-width: 1024px;width:100%;margin:1rem auto;">
+ <h1>Frequently asked questions</h1>
+ <section class="accordion">
+ <div class="tab">
+ <input type="checkbox" name="accordion-1" id="cb1" />
+ <label for="cb1" class="tab__label">General</label>
+ <div class="tab__content">
+ <h1>Where can I find a dealer?</h1>
+ <p>
+ You can speak directly with one of our sales agents via
+ <a target="_blank" rel="nofollow" href="tel:1-888-301-0737">phone</a>, <a
+ href="mailto:info@mbtek.com">email</a> or
+ <a href="sms:1-888-301-0737">text message</a> for more
+ information.
+ </p>
+ <h1>Who will install my heat pump?</h1>
+ <p>
+ Mbtek does not complete the installation. Any HVAC professional
+ will be able to install your purchase. If you require assistance
+ finding one, we are here to help.
+ </p>
+ <a href="https://www.google.com/maps/d/u/0/viewer?mid=11w8982kwIXNLi-L2iOEByzbrGD_e8Ug&ll=52.16598223525943%2C-106.38064930000004&z=3"
+ target="_blank">
+ <div class="find-installer-link">Find Installer</div>
+ </a>
+ <h1>Where can I find parts?</h1>
+ <p>
+ <a href="{{ecom_root_url}}collections/heatpump-spare-parts" target="_blank">Here</a>
+ We have spare parts ready to ship the following business day.
+ </p>
+ </div>
+ </div>
+ <div class="tab">
+ <input type="checkbox" name="accordion-1" id="cb2" />
+ <label for="cb2" class="tab__label">Payment and Shipping</label>
+ <div class="tab__content">
+ <h1>When will I receive my unit?</h1>
+ <p>
+ As soon as the unit is in stock, we will book the shipment
+ following business day. The availability (or ETA) of a specific
+ unit is mentioned on the top of each product page. Depending on
+ your location, delivery can take anywhere from 3 to 12 days
+ </p>
+ <h1>
+ Do I have to pay customs fees if my unit is coming from another
+ country?
+ </h1>
+ <p>No. We take responsibility for these charges.</p>
+ <h1>Are your products shipped in the U.S. or Canada?</h1>
+ <p>
+ It varies for each product. However, we have warehouses in
+ Pennsylvania (U.S.), Alberta (CAN), and Quebec (CAN).
+ </p>
+ </div>
+ </div>
+ <div class="tab">
+ <input type="checkbox" name="accordion-1" id="cb3" />
+ <label for="cb3" class="tab__label" id="last-tab">Warranty</label>
+ <div class="tab__content">
+ <h1 class="border-h1">What is the product warranty?</h1>
+ <p>The compressor includes a 5-year warranty.</p>
+ </div>
+ </div>
+ </section>
+</div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-61uxltc4bwf" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="3"><div class="parent">
+ <div class="one">
+ <div class="one-content">
+ <h1>Need an installer?</h1>
+ <h1>We made it easy for you.</h1>
+ <button id="find-installer" class="button-composer">
+ Find an installer
+ <div class="hammer">
+ <svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1"
+ id="_x32_"
+ width="25px"
+ height="25px"
+ viewBox="0 0 512 512"
+ xml:space="preserve"
+ >
+ <g>
+ <path
+ class="st0"
+ style="fill: white"
+ d="M46.162,507.995c2.594,2.594,6.141,4.047,9.813,4s7.172-1.563,9.719-4.219l257.922-264.093l-45.969-45.969 L12.99,455.073c-2.656,2.531-4.188,6.047-4.219,9.719c-0.047,3.672,1.391,7.219,4,9.813L46.162,507.995z"
+ />
+ <path
+ class="st0"
+ style="fill: white"
+ d="M493.412,332.074c13.469-34.469,20.063-127.641-27.859-175.563c-25.438-25.438-75.844-75.828-75.844-75.828 c-13.234-13.25-26.359-0.953-36.141-10.734s0-25.422-8.813-34.219L312.475,3.449c-4.594-4.594-12.047-4.594-16.625,0 l-44.984,44.969c-4.594,4.594-4.609,12.047,0,16.641l32.281,32.281c8.797,8.813,24.438-0.984,34.219,8.797 c13.219,13.203,10.969,27.609,2.656,35.906l-16.625,16.641l-4.734,18l45.984,45.969l17.438-5.297 c14.672-14.672,31.656-16.75,40.844-7.563c57.719,59.203,58.953,103.953,67.75,125.953 C476.287,349.777,490.24,345.511,493.412,332.074z M402.834,209.699C402.771,209.621,402.74,209.589,402.834,209.699 L402.834,209.699z"
+ />
+ </g>
+ </svg>
+ </div>
+ </button>
+ <p>
+ Please note that listed installers are independent contractors and
+ not employees of MBTek.<br />
+ They are skilled professionals familiar with our products and
+ capable of efficient installation.
+ </p>
+ </div>
+ </div>
+ <div class="two">
+ <div class="two-content">
+ <h1>Any Questions?</h1>
+ <h1>Reach out to us</h1>
+ <button id="contact-boiler" class="button-composer">
+ Contact Us
+ <div class="envelope">
+ <svg
+ version="1.1"
+ id="lni_lni-envelope"
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="25px"
+ height="25px"
+ viewBox="0 0 64 64"
+ xml:space="preserve"
+ fill="#fff"
+ >
+ <path
+ d="M57,10.9H7c-3.2,0-5.8,2.6-5.8,5.8v30.7c0,3.2,2.6,5.8,5.8,5.8h50c3.2,0,5.8-2.6,5.8-5.8V16.7C62.8,13.5,60.2,10.9,57,10.9z M57,14.4c0.5,0,0.9,0.1,1.3,0.4L33.4,29.9c-0.9,0.5-1.9,0.5-2.8,0L5.7,14.8c0.4-0.2,0.8-0.4,1.3-0.4H57z M57,49.6H7c-1.2,0-2.3-1-2.3-2.3v-29l24,14.6c1,0.6,2.1,0.9,3.2,0.9c1.1,0,2.2-0.3,3.2-0.9l24-14.6v29C59.3,48.6,58.2,49.6,57,49.6z"
+ ></path>
+ </svg>
+ </div>
+ </button>
+ </div>
+ </div>
+ </div>
+
+ <script>
+ const buttonComposer = document.getElementById("contact-boiler");
+ const findInstaller = document.getElementById("find-installer");
+
+ buttonComposer.addEventListener("click", (event) => {
+ event.preventDefault();
+ window.open("https://www.mbtek.com/pages/contact", "_blank");
+ });
+ findInstaller.addEventListener("click", (event) => {
+ event.preventDefault();
+ window.open(
+ "https://www.google.com/maps/d/u/0/viewer?mid=11w8982kwIXNLi-L2iOEByzbrGD_e8Ug&ll=52.16598223525943%2C-106.38064930000004&z=3",
+ "_blank"
+ );
+ });
+</script>
+</div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div><div id="ecom-31lnzwhjhsh" class="core__group--item tab__item" data-id="ecom-31lnzwhjhsh"><div class="core__group--body tabs__body"><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-n3c1jskcvp" data-core-is="block"><div class="ecom-element ecom-product-single ecom-product-single__review" deep="1"><div class="ecom-product-single__review-wrapper" data-review-platform="{%- assign review_platform = shop.metafields.ecomposer.app_review.value -%}{{review_platform}}"><div class="ecom-product-single__review-container">
+ {%- if review_platform and review_platform != 'none' -%}
+ {%- if EComBuilderMode == true -%}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <div class="ecom-app-extension-info">
+ <span class="ecom-theme-app-extension-icon">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><path d="M416 176C416 78.8 322.9 0 208 0S0 78.8 0 176c0 41.48 17.07 79.54 45.44 109.6c-15.17 32.34-38.65 58.07-38.95 58.38c-6.514 6.836-8.309 16.91-4.568 25.67C5.754 378.4 14.26 384 23.66 384c54.19 0 97.76-20.73 125.9-39.17C168.1 349.4 187.7 352 208 352C322.9 352 416 273.2 416 176zM208 320c-16.96 0-34.04-2.098-50.75-6.232L143.7 310.4L132 318.1c-20.43 13.38-51.58 28.99-89.85 32.97c9.377-12.11 22.3-30.63 32.24-51.82l9.242-19.71L68.72 263.7C44.7 238.2 32 207.9 32 176C32 96.6 110.1 32 208 32S384 96.6 384 176S305 320 208 320zM606.4 435.4C627.6 407.1 640 372.9 640 336C640 238.8 554 160 448 160c-.3145 0-.6191 .041-.9336 .043C447.5 165.3 448 170.6 448 176c0 5.43-.4668 10.76-.9414 16.09C447.4 192.1 447.7 192 448 192c88.22 0 160 64.6 160 144c0 28.69-9.424 56.45-27.25 80.26l-13.08 17.47l11.49 18.55c6.568 10.61 13.18 19.74 18.61 26.74c-18.26-1.91-36.45-6.625-54.3-14.09l-12.69-5.305l-12.58 5.557C495.9 475 472.3 480 448 480c-75.05 0-137.7-46.91-154.9-109.7c-10.1 3.336-20.5 6.132-31.2 8.271C282.7 455.1 357.1 512 448 512c29.82 0 57.94-6.414 83.12-17.54C555 504.5 583.7 512 616.3 512c9.398 0 17.91-5.57 21.73-14.32c3.74-8.758 1.945-18.84-4.568-25.67C633.3 471.8 619.6 456.8 606.4 435.4z"/></svg>
+ </span>
+ <div class="ecom-theme-app-extension-content">
+ <span class="ecom-theme-app-extension-title">{{review_platform | replace: '_', ' ' | replace: '-', ' ' | capitalize}}</span>
+ <div class="ecom-placeholder-on-builder-mode" data-ecom-placeholder="The review element will display when published to Online store"></div>
+ </div>
+ </div>
+ </div>
+ {%- else -%}
+ {%- case review_platform -%}
+ {%- when 'none' -%}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <p>Please select the integrated review app platform in settings</p>
+ </div>
+ {%- when 'ali-reviews' -%}
+ <div class="alireviews-review-box"></div>
+ {%- when 'opinew-reviews' -%}
+ <div style="clear:both;"></div><div id="opinew-reviews-product-page-code" class="opw-widget-wrapper-default">
+ <span id="opinew-plugin" data-server-address="https://api.opinew.com"
+ data-opw-prodreviews="{{ product.metafields.opinew_metafields['product_plugin'] }}"
+ data-opinew-shop-id="{{ shop.id }}" data-shop-url="{{shop.domain}}"
+ data-platform-product-id="{{product.id}}">
+ <span id="opinew_product_plugin_app"></span>
+ </span>
+ </div>
+ {%- when 'judgeme' -%}
+ <div style='clear:both'></div>
+ <div id='judgeme_product_reviews' class='jdgm-widget jdgm-review-widget' data-id='{{ product.id }}'>
+ {{ product.metafields.judgeme.widget }}
+ </div>
+ {%- when 'product-reviews-addon' -%}
+ <div id="stamped-main-widget"
+ data-widget-style="standard"
+ data-product-id="{{ product.id }}"
+ data-name="{{ product.title | escape }}"
+ data-url="{{ shop.url }}{{ product.url }}"
+ data-image-url="{{ product.featured_image | product_img_url: "large" |replace: '?', '%3F' | replace: '&','%26'}}"
+ data-description="{{ product.description | escape }}"
+ data-product-sku="{{product.handle}}"
+ data-widget-language="{{ language }}">
+ </div>
+ {%- when 'areviews-aliexpress'-%}
+ <div class="page-full">{%- render 'aliexpress_reviews', product: product-%}</div>
+ {%- when 'loox'-%}
+ <div id="looxReviews" data-product-id="{{product.id}}" >{{- product.metafields.loox.reviews -}}</div>
+ {% when 'ryviu'%}
+ <div class="lt-block-reviews">
+ <ryviu-widget product_id="{{product.id}}" handle="{{product.handle}}" title_product="{{product.title}}" image_product="{{ product.featured_image.src | img_url: '100x' }}"></ryviu-widget>
+ </div>
+ {%- when 'yotpo-social-reviews' -%}
+ <div class="yotpo yotpo-main-widget" data-product-id="{{ product.id }}" data-name="{{ product.title | escape }}" data-url="{{ shop.url }}{{ product.url }}" data-image-url="{{ product.featured_image | product_img_url: "large" |replace: '?', '%3F' | replace: '&','%26'}}" data-description="{{ product.description | escape }}"></div>
+ {%- when 'aliexpress-reviews-importer'-%}
+ <div id="shopbooster-ali" product-id="{{ product.id }}" ></div>
+ {%- when 'rivyo-product-review'-%}
+ <div id="wc_review_section" class="wc_review_main_content" data-url="{{ shop.url }}" data-handle="{{ product.handle }}" data-product_id="{{ product.id }}" data-limit="0"></div>
+ {%-when 'growave' -%}
+ {% capture the_snippet_reviews %}{% render 'socialshopwave-widget-recommends' with 1, product: product %}{% endcapture %}
+ {% unless the_snippet_reviews contains 'Liquid error' %}
+ {{ the_snippet_reviews }}
+ {% endunless %}
+ {%- when 'smart-aliexpress-reviews'-%}
+ {% render "reviews-importer" product: product%}
+ {%- when 'vital-reviews'-%}
+ <div id="bundle-product_reviews"></div>
+ {%- when 'photo-reviews' -%}
+ <div style="clear:both;"></div>
+ <div id="opinew-reviews-product-page-code" class="">
+ <span id="opinew-plugin" data-server-address="https://www.opinew.com" data-opw-prodreviews="{{ product.metafields.opinew_metafields['product_plugin'] }}" data-opinew-shop-id="{{ shop.id }}" data-shop-url="{{shop.domain}}" data-platform-product-id="{{product.id}}">
+ <span id="opinew_product_plugin_app"></span>
+ </span>
+ </div>
+ {%- when 'product-reviews' -%}
+ <div id="shopify-product-reviews" data-id="{{product.id}}">{{- product.metafields.spr.reviews -}}</div>
+ {%- when 'lai-reviews' -%}
+ {%- if EComBuilderMode -%}
+ <div class="ecom-placeholder-on-builder-mode" data-ecom-placeholder="Lai review form will display when published to Online store"></div>
+ {%- endif -%}
+ {% assign smaTemplatePageBuilderCurrent = template | split: '.' | first %}
+ {% if smaTemplatePageBuilderCurrent != 'product' %}
+ <div class="scm-container custom" style="display: none;">
+ <div id="scm-reviews-importer" class="scm-reviews-importer">
+ <iframe id="scm-reviews-importer-iframe" width="100%"></iframe>
+ </div>
+ </div>
+ {% endif %}
+ {% assign random_number = "now" | date: "%N" | modulo: 1000 | plus: 0 %}<script>var sectionConfig= (typeof sectionConfig == "undefined" || sectionConfig == null) ? {} : sectionConfig;var scmCustomData= (typeof scmCustomData == "undefined" || scmCustomData == null) ? {} : scmCustomData;var scmCustomDataWigetAll= (typeof scmCustomDataWigetAll == "undefined" || scmCustomDataWigetAll == null) ? [] : scmCustomDataWigetAll; scmCustomDataWigetAll['{{ random_number }}'] ={"id_iframe" : "{{ random_number }}","productId" : "{{ product.id }}","typePage" : 'productPage',"sectionConfig" : JSON.stringify(sectionConfig),"scmCustomData" : JSON.stringify(scmCustomData),'dataProduct' : []};sectionConfig= null;scmCustomData= null;scmCustomDataWigetAll['{{ random_number }}'].dataProduct['product']= {{ product | json }};{% for metafieldValue in product.metafields.scm_review_importer %}scmCustomDataWigetAll['{{ random_number }}'].dataProduct['{{ metafieldValue[0] }}']= `{{ metafieldValue[1] | json }}`;{% endfor %}</script>
+ <div class="scm-container" style="display: none;">
+ <div class="scm-reviews-importer" data-product-id= {{ product.id }}>
+ <iframe class="scm-reviews-importer-iframe" width="100%" title="Sma reviews section Product page" data-idIframe="{{ random_number }}"></iframe>
+ </div>
+ </div>
+ {%- when 'rivyo' -%}
+ <div id="wc_review_section" class="wc_review_main_content" data-url="{{ shop.url }}" data-handle="{{ product.handle }}" data-product_id="{{ product.id }}" data-limit="0"></div>
+ {%- when 'sealapps-product-review' -%}
+ <div class="custom-vstar-review-widget" style="width:100%"></div>
+ {%- when 'klaviyo-reviews' -%}
+ <div id="klaviyo-reviews-all" data-id="{{product.id}}"></div> 
+ {%- when 'air-reviews' -%}
+ <div class="AirReviews-Widget AirReviews-Widget--Block"></div>
+ {%- when 'ait-product-reviews' -%}
+ <div id="aio-product-detial-reviews" class="page-width" attr-value="{{ product.id }}"></div>
+ {%- when 'trustify-reviews' -%}
+ <div class="trustify-review-box"></div>
+ {% else %}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <p>The reivew platform not supported</p>
+ </div>
+ {%-endcase-%}
+ {%- endif -%}
+ {%- else -%}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <p>Please select the integrated review app platform in settings</p>
+ </div>
+ {%- endif -%}
+ </div></div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-ygpovaamsv" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-56asg8ln2dr" data-id="ecom-56asg8ln2dr" style="z-index: inherit;"><div data-deep="2" class="core__row--columns core__row--full"><div class="ecom-column ecom-core ecom-5z8u5scctue"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-g1ql7t5ms89" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-clbd8vmg6wu" data-id="ecom-clbd8vmg6wu" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core ecom-j2yerxadod"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-q3k0jmsfm1" data-core-is="block"><div class="ecom__element element__spacer ecom-element" deep="2"><div class="ecom__element-spacer"><div class="ecom__element-spacing"></div></div></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-1m2msorw7nl" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-bn70l3qukim" data-id="ecom-bn70l3qukim" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core ecom-ae9an4v1bei"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div></div></div> </div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </section>
+ {% unless ecom_has_variant_picker %}
+ <input type="hidden" name="id" value="{{product.selected_or_first_available_variant.id}}" />
+ <script type="application/json" id="product-json-{{product.id}}-ecom-f5lb1vytk85">
+ {%- render "ecom_product_json", product: product -%}
+ </script>
+ {% endunless %}
+ {%- endform -%}
+ {% assign ecom_has_variant_picker = false %}
+ {%- endif -%}
+ 
+</div></div>
+{% schema %}
+{
+ "name": "Apollo Manifold Actuator",
+ "locales": {},
+ "settings": [
+ {
+ "type": "header",
+ "content": "The section was generated by [Ecomposer](https:\/\/ecomposer.io).",
+ "info": "\n EComposer is a Visual Page Builder app on Shopify AppStore.\n It provides 100+ pre-built templates in library,\n so you can build unlimited pages that you can imagine with it.\n Please don't add Shopify sections to EComposer's page in the theme customize. If you do this, Shopify sections will be deleted when you republish your page in EComposer\n "
+ },
+ {
+ "type": "header",
+ "content": "[EDIT WITH EComposer APP \u2192](https:\/\/ecomposer.app\/shop?open_builder=1&page=section&id=662a19c580bc642f670cbffd&utm_source=theme-customize)",
+ "info": "(*You must install the app to start editing this section [Learn more](https:\/\/help.ecomposer.io\/docs\/getting-started\/installation\/))"
+ }
+ ],
+ "presets": [
+ {
+ "name": "Apollo Manifold Actuator"
+ }
+ ]
+}
+{% endschema %}

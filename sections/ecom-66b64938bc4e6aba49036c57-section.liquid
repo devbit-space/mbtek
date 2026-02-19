@@ -1,0 +1,805 @@
+{% comment %}
+ EComposer (https://ecomposer.io)
+ You SHOULD NOT modify source code in this page because
+ It is automatically generated from EComposer
+ At 2024-08-15 10:10:29
+ {% endcomment %} 
+ 
+ {% assign ecom_root_url = routes.root_url %}
+ {% if ecom_root_url != '/'%}
+ {% assign ecom_root_url = routes.root_url | append: '/' %}
+ {% endif %}
+ <link rel="stylesheet" media="print" onload="this.media='all'" id="ecom-vendors-modal_css" href="https://cdn.ecomposer.app/vendors/css/ecom_modal.css" /><link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.6" /><noscript><link rel="stylesheet" media="all" onload="this.media='all'" id="ecom-vendors-modal_css" href="https://cdn.ecomposer.app/vendors/css/ecom_modal.css" /><link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.6" /></noscript><script type="text/javascript" asyc="async" id="ecom-vendors-modal_js" src="https://cdn.ecomposer.app/vendors/js/ecom_modal.js" ></script>
+{%capture section_id %}ecom-66b64938bc4e6aba49036c57-section{% endcapture%}{% if section and section_id == section.id and headless == true %}
+{{ content_for_header }}
+{% render 'ecom_header', ECOM_THEME: true %}{% endif %}<link href="https://fonts.googleapis.com/css?family=Jost:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Open+Sans:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Epilogue:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Nunito+Sans:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/>
+{{'ecom-66b64938bc4e6aba49036c57.css' | asset_url | stylesheet_tag }}
+<script src="{{'ecom-66b64938bc4e6aba49036c57.js' | asset_url }}" defer="defer"></script>
+<script type="text/javascript" class="ecom-page-info">
+ window.EComposer = window.EComposer || {};
+ window.EComposer.TEMPLATE_ID="66b64938bc4e6aba49036c57";
+ window.EComposer.SECTION = {"template_id":"66b64938bc4e6aba49036c57","title":"Concealed FCU ","type":"section","slug":"ecom-66b64938bc4e6aba49036c57","plan_id":5};
+ </script>
+<div class="ecom-builder" id="ecom-66b64938bc4e6aba49036c57"><div class="ecom-sections" data-section-id="{{section.id}}">
+ {% comment %}
+ // Reactive
+ * this.data.settings.product
+ {% endcomment %}
+ {% liquid
+ if request.page_type != 'product' or product == blank
+ assign selected_product = 'apollo-concealed-fcu'
+ if selected_product == blank or selected_product == '' or all_products[selected_product] == blank
+ assign product = collections['all'].products.first
+ else
+ assign product = all_products[selected_product]
+ if product.id == blank
+ assign product = collections['all'].products.last
+ endif
+ endif
+ endif
+ %}
+ {%- if product != blank -%}
+ {%- capture ec_form_id -%}product_form_{{ product.id }}_ecom-2v8kqhzm18u{%- endcapture -%}
+ {%- form 'product', product, id: ec_form_id, class: "ecom-product-form ecom-product-form--single ecom-click", product_id: product.id, data-product_id: product.id,data-product-id: product.id, data-handle: product.handle-%}
+ <section class="ecom-row ecom-core ecom-section ecom-2v8kqhzm18u" data-id="ecom-2v8kqhzm18u" style="z-index: inherit;"><div data-deep="1" class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-ajjx1rp8eyl"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-k8a8melp22" data-core-is="group"><div class="ecom-core ecom-group core__block ecom-a54rve4iamr"> <div class="core__group--wrapper tabs__wrapper ecom__element ecom__tabs tabs__wrapper--horizontal" data-r="" style=""><div class="tabs__navs tabs__navs--horizontal"><div class="tabs__navs--items"><div class="ecom-items tabs__nav ecom-item-active" data-target=""><div class="tabs_nav--content_right"><div class="tabs_nav--content"><h3 class="tabs_nav--text ecom-items--text">Features</h3></div><div class="tabs_nav--sub-text"></div></div></div><div class="ecom-items tabs__nav" data-target=""><div class="tabs_nav--content_right"><div class="tabs_nav--content"><h3 class="tabs_nav--text ecom-items--text">Specs</h3></div><div class="tabs_nav--sub-text"></div></div></div><div class="ecom-items tabs__nav" data-target=""><div class="tabs_nav--content_right"><div class="tabs_nav--content"><h3 class="tabs_nav--text ecom-items--text">Reviews/Q&amp;A</h3></div><div class="tabs_nav--sub-text"></div></div></div><div class="ecom-items tabs__nav" data-target=""><div class="tabs_nav--content_right"><div class="tabs_nav--content"><div class="tabs_nav--text ecom-items--text">Manual</div></div><div class="tabs_nav--sub-text"></div></div></div></div></div><div class="core__group--items"><div id="ecom-n16sfanrzyn" class="core__group--item tab__item ecom-item-active" data-id="ecom-n16sfanrzyn"><div class="core__group--body tabs__body"><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-sgkvgvqizuk" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="1"><div
+ style="display: flex; align-items: center; background-color: #fafafa; padding: 0.5rem 1rem;border-top: 1px solid #ededed; border-bottom: 1px solid #ededed;">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/USA_480x480.png?v=1621902004" alt="USA Flag" width="78"
+ height="48" style="margin-right: 10px;">
+ <p style="margin: 0; font-weight: bold; color: #4a4a4a; font-family: 'Nunito Sans', sans-serif; font-size: 18px;">
+ Simply the best all-in-one solution on the market.<br> Designed in the USA.</p>
+</div></div></div> <div class="ecom-block ecom-core core__block ecom-bp8eer2bhec" data-core-is="block"><div class="ecom__element ecom-element__banner" deep="1"><div class="ecom-banner__hzoom ecom-masonry__nt_promotion ecom-image-default"><div class="ecom-banner__overlay ecom-overlay"></div><picture class="ecom-banner__image-picture"><img loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/concealed-fcu-1.jpg?v=1723137871" name="concealed-fcu-1" ext="jpg" alt="ecom-edit-image-0KDUdXDZa4Thermostat.png" width="1600" height="640" top="37.610125893520404" left="51.27596181580258" thumbnail="https://cdn.shopify.com/s/files/1/2939/8336/files/concealed-fcu-1.jpg?v=1723137871" id="aajNHdQ9" style="object-position:51.27596181580258% 37.610125893520404%;"></picture><div class="ecom-masonry__nt_promotion_html ecom-t__0 ecom-l__0 ecom-r__0 ecom-b__0 ecom-flex ecom-w__100" style="align-items: center;"><div class="ecom-banner_wrap_html_block ecom-flex ecom-column" style="margin: 0px auto;"><h3 class="ecom-banner__heading"> Perfect for Homes, Offices, and Garages</h3><h3 class="ecom-banner__subheading"><div>Control Your Climate with Precision<br></div></h3><div class="ecom-banner__content">The Ultimate Fan Coil Unit for Seamless Heating and Cooling.&nbsp;<div><br></div><div>Upgrade Your Space with the APOLLO Concealed FCU: Efficient, Quiet, and Easy to Install — Thermostat Sold Separately.<br></div></div></div></div></div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-r1clw6efqaq" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-jgboivtjtkm" data-id="ecom-jgboivtjtkm" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core core__column--first ecom-jjcgu4xeyn8"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-c5ofr0v0k4q" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="2"><h3 class="ecom__heading ecom-db"><div>APOLLO Concealed FCU</div><div><font color="#ff2f00">Main Features</font></div></h3></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-4b2rg0uqkz6" data-core-is="block"><div class="ecom-row ecom-core core__block ecom-972kcxga0z" data-id="ecom-972kcxga0z" style="z-index: inherit;"><div data-deep="3" class="core__row--columns"><div class="ecom-column ecom-core core__column--first ecom-lzqpnqva3ye"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-wiofgekra1n" data-core-is="block"><div class="ecom-element ecom-base-iconlist" deep="3"><ul class="ecom-iconlist--list" data-layout="default"><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 464c-114.7 0-208-93.31-208-208S141.3 48 256 48s208 93.31 208 208S370.7 464 256 464zM320 336h-40V152c0-8.844-4.875-16.97-12.67-21.16c-7.781-4.188-17.25-3.75-24.64 1.188l-52 34.66C179.7 174 176.7 188.9 184 199.1c7.328 11 22.23 13.97 33.28 6.656L232 196.8V336H192c-13.25 0-24 10.75-24 24S178.8 384 192 384h128c13.25 0 24-10.75 24-24S333.3 336 320 336z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Efficient Heating &amp; Cooling</p><div class="ecom-iconlist--des">3-speed fan for consistent, quiet heating and cooling.</div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 464c-114.7 0-208-93.31-208-208S141.3 48 256 48s208 93.31 208 208S370.7 464 256 464zM328 336H246.2l63.06-57.19c17-16.69 26.38-38.91 26.38-62.56s-9.375-45.88-26.38-62.56c-34.8-34.19-91.45-34.19-126.3 0L172 164.5C162.5 173.7 162.4 188.9 171.7 198.4c9.312 9.469 24.48 9.656 33.94 .3125L216.6 187.9c16.27-15.94 42.78-15.94 59.02 0c7.734 7.594 12 17.66 12 28.31s-4.266 20.72-11.31 27.66l-108.4 98.31c-7.344 6.656-9.844 17.16-6.266 26.41C165.2 377.9 174.1 384 184 384h144c13.25 0 24-10.75 24-24S341.3 336 328 336z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Quick Installation</p><div class="ecom-iconlist--des">Simple 2-pipe setup with pre-drilled mounting holes.</div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 464c-114.7 0-208-93.31-208-208S141.3 48 256 48s208 93.31 208 208S370.7 464 256 464zM277.2 216.5l51.06-46.81c7.297-6.688 9.734-17.16 6.156-26.38C330.8 134.1 321.9 128 312 128h-128C170.8 128 160 138.8 160 152S170.8 176 184 176h66.3L199.8 222.3C192.5 229 190 239.5 193.6 248.7C197.2 257.9 206.1 264 216 264h52c19.84 0 36 16.16 36 36S287.8 336 268 336H223.4c-7.547 0-14.2-4.812-16.59-11.97C202.6 311.5 189 304.8 176.4 308.8c-12.58 4.188-19.38 17.78-15.19 30.38C170.2 366 195.1 384 223.4 384H268C314.3 384 352 346.3 352 300C352 256.8 319.2 221.1 277.2 216.5z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Space-Saving Design</p><div class="ecom-iconlist--des">Ceiling-mounted, preserving your living area.</div></div></div></li></ul></div></div> </div></div></div></div> <div class="ecom-column ecom-core core__column--last ecom-o5lfaxs9i9f"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-1pyrx7ixsvv" data-core-is="block"><div class="ecom-element ecom-base-iconlist" deep="3"><ul class="ecom-iconlist--list" data-layout="default"><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 464c-114.7 0-208-93.31-208-208S141.3 48 256 48s208 93.31 208 208S370.7 464 256 464zM328 272H320V221.3c0-13.25-10.75-24-24-24s-24 10.75-24 24V272H206.5l47.58-110.5c5.234-12.19-.375-26.31-12.56-31.53C229.3 124.7 215.2 130.3 209.1 142.5l-62 144c-3.188 7.438-2.438 15.94 2 22.69S161.9 320 169.1 320H272v40c0 13.25 10.75 24 24 24S320 373.3 320 360V320h8C341.3 320 352 309.3 352 296S341.3 272 328 272z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Durable Construction</p><div class="ecom-iconlist--des">Galvanized steel frame with copper-aluminum coil.</div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 464c-114.7 0-208-93.31-208-208S141.3 48 256 48s208 93.31 208 208S370.7 464 256 464zM282.2 226.4L220.4 219.2L228.6 176H312c13.25 0 24-10.75 24-24S325.3 128 312 128H208.7C197.2 128 187.3 136.2 185.2 147.5l-16.73 88C167.2 242.1 168.7 248.8 172.6 254.2c3.953 5.375 9.938 8.875 16.56 9.656l87.39 10.28C292.2 275.9 304 289.2 304 304.9C304 322.1 290.1 336 272.1 336H223.4c-7.547 0-14.2-4.812-16.59-11.97C202.6 311.5 188.1 304.8 176.4 308.8c-12.58 4.188-19.38 17.78-15.19 30.38C170.2 366 195.1 384 223.4 384h49.59C316.5 384 352 348.5 352 304.9C352 264.8 321.1 231.1 282.2 226.4z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Quiet Performance</p><div class="ecom-iconlist--des">Whisper-quiet operation for any space.<div><br></div></div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 464c-114.7 0-208-93.31-208-208S141.3 48 256 48s208 93.31 208 208S370.7 464 256 464zM282 196l29.76-25.94c9.969-8.719 11.03-23.88 2.312-33.88C309.3 130.8 302.7 128 296 128c-5.594 0-11.22 1.938-15.78 5.906L200.3 203.6C187.5 214.7 160 246.7 160 288c0 52.94 43.06 96 96 96s96-43.06 96-96C352 244.1 322.3 207.5 282 196zM256 336c-26.47 0-48-21.53-48-48c0-4.719 .6562-9.312 1.969-13.72C216 254.1 234.9 240 256 240c26.47 0 48 21.53 48 48S282.5 336 256 336z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Condensate Management</p><div class="ecom-iconlist--des">Built-in drain pan with 7ft flex tubing.<br></div></div></div></li></ul></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div> <div class="ecom-column ecom-core core__column--last ecom-504u4frzl9u"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-id96452qqus" data-core-is="block"><div class="ecom-element ecom-base-image" deep="2"><figure><div class="ecom-container-image ecom-image-align" data-stopdrag=""><div data-stopdrag="" class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay" style=""><picture class="ecom-image-picture"><img loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/FCU_Concealed_1_2aab39d3-fade-440f-885d-cf5c9dcfb93d.png?v=1723223667" alt="FCU_Concealed_1_2aab39d3-fade-440f-885d-cf5c9dcfb93d" width="679" height="159" style=""></picture></div></div></figure></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-9l2l0br38di" data-core-is="block"><div class="ecom-element ecom-base-image" deep="2"><figure><div class="ecom-container-image ecom-image-align" data-stopdrag=""><div data-stopdrag="" class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay" style=""><picture class="ecom-image-picture"><img loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/7_f7dccc06-7433-420e-9446-79c63886da42.jpg?v=1723223670" alt="7_f7dccc06-7433-420e-9446-79c63886da42" width="790" height="621" style=""></picture></div></div></figure></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-qfe3j1s3x8b" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-5g65du2p4v5" data-id="ecom-5g65du2p4v5" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-o7tmh5gs52"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-m8oetzldyz" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="2"><div class="title-features">
+ <h1>Main Features</h1>
+</div>
+<div class="container">
+ <div class="flip-card grid-a">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div class="front-container">
+ <h2>Quick Installation</h2>
+
+ <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 512 512">
+ <path fill="currentColor"
+ d="M501.1 395.7L384 278.6c-23.1-23.1-57.6-27.6-85.4-13.9L192 158.1V96L64 0L0 64l96 128h62.1l106.6 106.6c-13.6 27.8-9.2 62.3 13.9 85.4l117.1 117.1c14.6 14.6 38.2 14.6 52.7 0l52.7-52.7c14.5-14.6 14.5-38.2 0-52.7M331.7 225c28.3 0 54.9 11 74.9 31l19.4 19.4c15.8-6.9 30.8-16.5 43.8-29.5c37.1-37.1 49.7-89.3 37.9-136.7c-2.2-9-13.5-12.1-20.1-5.5l-74.4 74.4l-67.9-11.3L334 98.9l74.4-74.4c6.6-6.6 3.4-17.9-5.7-20.2c-47.4-11.7-99.6.9-136.6 37.9c-28.5 28.5-41.9 66.1-41.2 103.6l82.1 82.1c8.1-1.9 16.5-2.9 24.7-2.9m-103.9 82l-56.7-56.7L18.7 402.8c-25 25-25 65.5 0 90.5s65.5 25 90.5 0l123.6-123.6c-7.6-19.9-9.9-41.6-5-62.7M64 472c-13.2 0-24-10.8-24-24c0-13.3 10.7-24 24-24s24 10.7 24 24c0 13.2-10.7 24-24 24" />
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ Easy 2-pipe connections with pre-drilled holes. Get your system up and running fast.
+ </p>
+ </div>
+ </div>
+ </div>
+
+ <div class="flip-card grid-b">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div class="front-container">
+ <h2>Space-Saving Design</h2>
+
+ <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256">
+ <path fill="currentColor"
+ d="m222.14 105.85l-80-80a20 20 0 0 0-28.28 0l-80 80A19.86 19.86 0 0 0 28 120v96a12 12 0 0 0 12 12h64a12 12 0 0 0 12-12v-52h24v52a12 12 0 0 0 12 12h64a12 12 0 0 0 12-12v-96a19.86 19.86 0 0 0-5.86-14.15M204 204h-40v-52a12 12 0 0 0-12-12h-48a12 12 0 0 0-12 12v52H52v-82.35l76-76l76 76Z" />
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ Experience intelligent automation with advanced GEO-fence technology. The Apollo Wi-Fi Thermostat
+ adjusts settings based on your location, optimizing comfort and energy savings effortlessly.
+ </p>
+ </div>
+ </div>
+ </div>
+ <div class="flip-card grid-d">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div>
+ <h2>
+ Efficient Climate Control
+ </h2>
+ <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24">
+ <g fill="none" fill-rule="evenodd">
+ <path
+ d="M24 0v24H0V0zM12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036c-.01-.003-.019 0-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427c-.002-.01-.009-.017-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092c.012.004.023 0 .029-.008l.004-.014l-.034-.614c-.003-.012-.01-.02-.02-.022m-.715.002a.023.023 0 0 0-.027.006l-.006.014l-.034.614c0 .012.007.02.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+ <path fill="currentColor"
+ d="M9 2a3 3 0 0 1 3 3v7.956l.01.021a.34.34 0 0 0 .087.097a5 5 0 1 1-6.193 0a.385.385 0 0 0 .068-.069l.028-.05V5a3 3 0 0 1 3-3m3 15H6a3 3 0 0 0 5.995.176zm5-11a1 1 0 0 1 .993.883L18 7v1.268l1.098-.634a1 1 0 0 1 1.098 1.668l-.098.064L19 10l1.098.634a1 1 0 0 1-.896 1.784l-.104-.052L18 11.732V13a1 1 0 0 1-1.993.117L16 13v-1.268l-1.098.634a1 1 0 0 1-1.098-1.668l.098-.064L15 10l-1.098-.634a1 1 0 0 1 .896-1.785l.104.053L16 8.268V7a1 1 0 0 1 1-1" />
+ </g>
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ 3-speed fan ensures quiet, efficient heating and cooling. Ideal for homes, offices, and garages.
+ </p>
+ </div>
+ </div>
+ </div>
+
+ <div class="flip-card grid-e">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div>
+ <h2>Condensate Management</h2>
+
+ <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256">
+ <path fill="currentColor"
+ d="M174 47.75a254.2 254.2 0 0 0-41.45-38.3a8 8 0 0 0-9.18 0A254.2 254.2 0 0 0 82 47.75C54.51 79.32 40 112.6 40 144a88 88 0 0 0 176 0c0-31.4-14.51-64.68-42-96.25m9.85 105.59a57.6 57.6 0 0 1-46.56 46.55a9 9 0 0 1-1.29.11a8 8 0 0 1-1.32-15.89c16.57-2.79 30.63-16.85 33.44-33.45a8 8 0 0 1 15.78 2.68Z" />
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ Built-in drain pan and 7ft flex tubing effectively manage condensate, keeping your system dry.
+ </p>
+ </div>
+ </div>
+ </div>
+
+
+ <div class="item7"
+ style="height: 500px;max-heigth:90vh;background: url('https://cdn.shopify.com/s/files/1/2939/8336/files/concealed-fcu-1.jpg?v=1723137871') no-repeat scroll center center/cover;">
+ <div>
+ <h1></h1>
+ </div>
+
+ </div>
+</div>
+
+<script>
+
+ const flipCards = document.querySelectorAll(".flip-card");
+
+ flipCards.forEach((card) => {
+ card.addEventListener("click", () => {
+ card.classList.toggle("flipped");
+ });
+ });
+</script></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-wugpqj7o4v" data-core-is="block"><div class="ecom-row ecom-core core__block ecom-4t1t60v2e6o" data-id="ecom-4t1t60v2e6o" style="z-index: inherit;"><div data-deep="3" class="core__row--columns core__row--full"><div class="ecom-column ecom-core core__column--first core__column--last ecom-8vn50wmmgcl"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-xoodlas2d6q" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="3"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@2.4.21/dist/css/splide.min.css" />
+
+<style>
+ .splideTestimonials {
+ box-sizing: border-box;
+ font-family: "Epilogue", sans-serif;
+ max-width: 1024px;
+ margin: 1rem auto;
+ }
+
+ .splideTestimonials .splide__slide {
+ padding: 2rem 1rem;
+ display: flex;
+ justify-content: center;
+ background: white;
+ }
+
+ .splideTestimonials .splide__slide__container {
+ max-width: 800px;
+ text-align: center;
+ }
+
+ .splideTestimonials .slide__content {
+ margin: 1rem 0;
+ font-size: 1.3rem;
+ }
+
+ .splideTestimonials .slide-img__wrapper {
+ display: flex;
+ align-items: center;
+ }
+
+ .splideTestimonials .slide-img {
+ width: 60px;
+ height: 60px;
+ border-radius: 50%;
+ max-width: 100%;
+ max-height: 100%;
+ }
+
+ .splideTestimonials .slide-img__caption {
+ margin-left: 1rem;
+ }
+
+ .splideTestimonials .slide-img__caption span {
+ color: #ff6801;
+ font-weight: 500;
+ }
+
+ /* Adding custom styling to the pagination */
+ .splideTestimonials .splide__pagination__page.is-active {
+ /* here I have changed the scale from 1.4 to 1.5 */
+ transform: scale(1.5);
+ /* changed from default bg-color to blue */
+ background: #ff6801;
+ }
+
+ .splideTestimonials .splide__arrow {
+ background: white;
+ box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+ color: #ff6801;
+ font-size: 1rem;
+ padding: 0.5rem;
+ height: 2.5rem !important;
+ width: 2.5rem !important;
+ transition: .15s;
+ border-radius: 50% !important;
+ }
+
+ .splide__arrow:hover {
+ scale: 1.2;
+ color: white;
+ fill: white;
+ background: #ff6801;
+ }
+
+ /* Content */
+
+
+
+ .testimonial {
+ display: flex;
+ flex-direction: column;
+ }
+
+
+ .testimonial .description .stars {
+ color: #ff6801;
+ font-size: 1.5rem;
+ margin: 1rem auto 0;
+ text-align: center;
+ }
+
+ .testimonial .description {
+ font-size: 17px;
+ font-weight: 400;
+ font-style: italic;
+ color: #5c5c5c;
+ background: rgba(250, 250, 250, 0.3);
+ line-height: 30px;
+ min-height: 264px;
+ padding: 2rem;
+ position: relative;
+ text-align: left;
+ }
+
+ .testimonial .description {
+ flex: 1;
+ }
+
+ .testimonial .description:before {
+ content: "";
+ width: 95%;
+ background: #FAFAFA;
+ border-top: 2px solid #ff6801;
+ margin: 0 auto;
+ position: absolute;
+ bottom: 0;
+ left: 0;
+ right: 0;
+ }
+
+ .testimonial .description:after {
+ content: "";
+ width: 20px;
+ height: 20px;
+ background: #fff;
+ position: absolute;
+ bottom: -10px;
+ left: 50%;
+ border-bottom: 2px solid #ff6801;
+ border-right: 2px solid #ff6801;
+ transform: translateX(-50%) rotate(45deg);
+ }
+
+ .testimonial .pic {
+ width: 80px;
+ height: 80px;
+ border-radius: 50%;
+ margin: 20px auto 0.5rem;
+ overflow: hidden;
+ }
+
+ .testimonial .pic img {
+ width: 100%;
+ height: auto;
+ }
+
+ .testimonial .name {
+ display: inline-block;
+ font-size: 17px;
+ font-weight: 600;
+ color: #ff6801;
+ text-transform: capitalize;
+ margin: 0;
+ }
+
+ .testimonial .post {
+ display: inline-block;
+ color: #8c8c8c;
+ font-size: 14px;
+ }
+
+ .splideTestimonials .splide__pagination li button {
+ border-radius: 50% !important;
+ padding: 0 !important;
+ min-height: unset;
+ }
+
+ .splide__slide__container,
+ .slide__content {
+ display: flex;
+ }
+</style>
+
+<div class="splide splideTestimonials">
+ <div class="splide__track">
+ <ul class="splide__list">
+ <li class="splide__slide">
+ <div class="splide__slide__container">
+ <div class="slide__content">
+
+ <div class="testimonial">
+ <div class="description">
+ It is wonderful, we finally made it work. I have to say that Allan and Jesus are
+ wonderful.
+ <div class="stars">
+ ★★★★★
+ </div>
+ </div>
+ <div class="pic">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+ alt="">
+ </div>
+ <h3 class="name">Jocelyne,</h3>
+ <span class="post">A Happy Customer</span>
+ </div>
+
+ </div>
+ </div>
+ </li>
+ <li class="splide__slide">
+ <div class="splide__slide__container">
+ <div class="slide__content">
+
+ <div class="testimonial">
+ <div class="description">
+ The quality is very impressive! Don't over pay for other brands. Allen, Jesus and the
+ MBtek team are very helpful both before and after the sale. Thank you for the great
+ experience guys.
+ <div class="stars">
+ ★★★★★
+ </div>
+ </div>
+ <div class="pic">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+ alt="">
+ </div>
+ <h3 class="name">Todd,</h3>
+ <span class="post">A Happy Customer</span>
+ </div>
+
+
+ </div>
+ </div>
+ </li>
+ <li class="splide__slide">
+ <div class="splide__slide__container">
+ <div class="slide__content">
+
+ <div class="testimonial">
+ <div class="description">
+ Product arrived well packed, and undamaged. <br>
+ Customer service was great! Very helpful over the phone. Looking forward to doing more
+ business in the future.
+ <div class="stars">
+ ★★★★★
+ </div>
+ </div>
+ <div class="pic">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+ alt="">
+ </div>
+ <h3 class="name">Greg,</h3>
+ <span class="post">A Happy Customer</span>
+ </div>
+
+
+ </div>
+ </div>
+ </li>
+ </ul>
+ </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@2.4.21/dist/js/splide.min.js"></script>
+
+<script>
+ document.addEventListener("DOMContentLoaded", function () {
+ new Splide('.splideTestimonials', {
+ type: 'loop',
+ perPage: 3,
+ breakpoints: {
+ 1024: {
+ perPage: 3,
+
+ },
+ 767: {
+ perPage: 2,
+
+ },
+ 640: {
+ perPage: 1,
+
+ },
+ },
+ updateOnMove: true,
+ }).mount();
+ })
+</script></div></div> <div class="ecom-block ecom-core core__block ecom-tzqmx953x8n" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="3"><div class="faq-container" style="max-width: 1024px;width:100%;margin:1rem auto;">
+ <h1>Frequently asked questions</h1>
+ <section class="accordion">
+ <div class="tab">
+ <input type="checkbox" name="accordion-1" id="cb1" />
+ <label for="cb1" class="tab__label">General</label>
+ <div class="tab__content">
+ <h1>Where can I find a dealer?</h1>
+ <p>
+ You can speak directly with one of our sales agents via
+ <a target="_blank" rel="nofollow" href="tel:1-888-301-0737">phone</a>, <a
+ href="mailto:info@mbtek.com">email</a> or
+ <a href="sms:1-888-301-0737">text message</a> for more
+ information.
+ </p>
+ <h1>Who will install up my FCU?</h1>
+ <p>
+ Mbtek does not complete the installation. Any professional technician
+ will be able to install your purchase. If you require assistance
+ finding one, we are here to help.
+ </p>
+ <a href="https://www.google.com/maps/d/u/0/viewer?mid=11w8982kwIXNLi-L2iOEByzbrGD_e8Ug&ll=52.16598223525943%2C-106.38064930000004&z=3"
+ target="_blank">
+ <div class="find-installer-link">Find Installer</div>
+ </a>
+ <h1>What if my thermostat arrives broken?</h1>
+ <p>
+ We offer a 30-day return policy. If your thermostat arrives broken,
+ we will replace it at no cost to you.
+ </p>
+ </div>
+ </div>
+ <div class="tab">
+ <input type="checkbox" name="accordion-1" id="cb2" />
+ <label for="cb2" class="tab__label">Payment and Shipping</label>
+ <div class="tab__content">
+ <h1>When will I receive my unit?</h1>
+ <p>
+ As soon as the unit is in stock, we will book the shipment
+ following business day. The availability (or ETA) of a specific
+ unit is mentioned on the top of each product page. Depending on
+ your location, delivery can take anywhere from 3 to 12 days
+ </p>
+ <h1>
+ Do I have to pay customs fees if my unit is coming from another
+ country?
+ </h1>
+ <p>No. We take responsibility for these charges.</p>
+ <h1>Are your products shipped in the U.S. or Canada?</h1>
+ <p>
+ It varies for each product. However, we have warehouses in
+ Pennsylvania (U.S.), Alberta (CAN), and Quebec (CAN).
+ </p>
+ </div>
+ </div>
+ <div class="tab">
+ <input type="checkbox" name="accordion-1" id="cb3" />
+ <label for="cb3" class="tab__label" id="last-tab">Warranty</label>
+ <div class="tab__content">
+ <h1 class="border-h1">What is the product warranty?</h1>
+ <p>The FCU includes a 3-year warranty.</p>
+ </div>
+ </div>
+ </section>
+</div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-kz83obt16w" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="3"><div class="parent">
+ <div class="one">
+ <div class="one-content">
+ <h1>Need an installer?</h1>
+ <h1>We made it easy for you.</h1>
+ <button id="find-installer" class="button-composer">
+ Find an installer
+ <div class="hammer">
+ <svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1"
+ id="_x32_"
+ width="25px"
+ height="25px"
+ viewBox="0 0 512 512"
+ xml:space="preserve"
+ >
+ <g>
+ <path
+ class="st0"
+ style="fill: white"
+ d="M46.162,507.995c2.594,2.594,6.141,4.047,9.813,4s7.172-1.563,9.719-4.219l257.922-264.093l-45.969-45.969 L12.99,455.073c-2.656,2.531-4.188,6.047-4.219,9.719c-0.047,3.672,1.391,7.219,4,9.813L46.162,507.995z"
+ />
+ <path
+ class="st0"
+ style="fill: white"
+ d="M493.412,332.074c13.469-34.469,20.063-127.641-27.859-175.563c-25.438-25.438-75.844-75.828-75.844-75.828 c-13.234-13.25-26.359-0.953-36.141-10.734s0-25.422-8.813-34.219L312.475,3.449c-4.594-4.594-12.047-4.594-16.625,0 l-44.984,44.969c-4.594,4.594-4.609,12.047,0,16.641l32.281,32.281c8.797,8.813,24.438-0.984,34.219,8.797 c13.219,13.203,10.969,27.609,2.656,35.906l-16.625,16.641l-4.734,18l45.984,45.969l17.438-5.297 c14.672-14.672,31.656-16.75,40.844-7.563c57.719,59.203,58.953,103.953,67.75,125.953 C476.287,349.777,490.24,345.511,493.412,332.074z M402.834,209.699C402.771,209.621,402.74,209.589,402.834,209.699 L402.834,209.699z"
+ />
+ </g>
+ </svg>
+ </div>
+ </button>
+ <p>
+ Please note that listed installers are independent contractors and
+ not employees of MBTek.<br />
+ They are skilled professionals familiar with our products and
+ capable of efficient installation.
+ </p>
+ </div>
+ </div>
+ <div class="two">
+ <div class="two-content">
+ <h1>Any Questions?</h1>
+ <h1>Reach out to us</h1>
+ <button id="contact-boiler" class="button-composer">
+ Contact Us
+ <div class="envelope">
+ <svg
+ version="1.1"
+ id="lni_lni-envelope"
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="25px"
+ height="25px"
+ viewBox="0 0 64 64"
+ xml:space="preserve"
+ fill="#fff"
+ >
+ <path
+ d="M57,10.9H7c-3.2,0-5.8,2.6-5.8,5.8v30.7c0,3.2,2.6,5.8,5.8,5.8h50c3.2,0,5.8-2.6,5.8-5.8V16.7C62.8,13.5,60.2,10.9,57,10.9z M57,14.4c0.5,0,0.9,0.1,1.3,0.4L33.4,29.9c-0.9,0.5-1.9,0.5-2.8,0L5.7,14.8c0.4-0.2,0.8-0.4,1.3-0.4H57z M57,49.6H7c-1.2,0-2.3-1-2.3-2.3v-29l24,14.6c1,0.6,2.1,0.9,3.2,0.9c1.1,0,2.2-0.3,3.2-0.9l24-14.6v29C59.3,48.6,58.2,49.6,57,49.6z"
+ ></path>
+ </svg>
+ </div>
+ </button>
+ </div>
+ </div>
+ </div>
+
+ <script>
+ const buttonComposer = document.getElementById("contact-boiler");
+ const findInstaller = document.getElementById("find-installer");
+
+ buttonComposer.addEventListener("click", (event) => {
+ event.preventDefault();
+ window.open("https://www.mbtek.com/pages/contact", "_blank");
+ });
+ findInstaller.addEventListener("click", (event) => {
+ event.preventDefault();
+ window.open(
+ "https://www.google.com/maps/d/u/0/viewer?mid=11w8982kwIXNLi-L2iOEByzbrGD_e8Ug&ll=52.16598223525943%2C-106.38064930000004&z=3",
+ "_blank"
+ );
+ });
+</script>
+</div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div><div id="ecom-wssh3ywch2" class="core__group--item tab__item" data-id="ecom-wssh3ywch2"><div class="core__group--body tabs__body"><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block ecom-mwg4e0xngo" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="1"><h3 class="ecom__heading ecom-db">Technical&nbsp;<font color="#ff2a00">Specifications</font></h3></div></div> <div class="ecom-block ecom-core core__block ecom-v5ni06qmzzi" data-core-is="block"><div class="ecom__element ecom-element element__text" data-stopdrag="" deep="1"><div class="text-content ecom-html has-drop-cap-view-framed">This documentation covers many of the topics of interest to end-users and maintenance staff. For any additional inquiries, <a href="{{ecom_root_url}}pages/contact-us" target="_blank">contact us</a>.</div></div></div> <div class="ecom-block ecom-core core__block ecom-5i9aaq6hnh5" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="1"><h3 class="ecom__heading ecom-db"><font color="#FF6801">Basic </font>Information:</h3></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-5g48w1u5c5r" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-ejngmvxntdj" data-id="ecom-ejngmvxntdj" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core core__column--first ecom-t0e5spio28f"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-unghb2jalie" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="2"><table class="specTable">
+ <tr>
+ <td class="tableHeaders">Model</td>
+ <td class="tableHeaders">Power Usage</td>
+ <td class="tableHeaders">Airflow</td>
+ <td class="tableHeaders">Noise</td>
+ <td class="tableHeaders">Cooling</td>
+ <td class="tableHeaders">Heating</td>
+ <td class="tableHeaders">Weight</td>
+ <td class="tableHeaders">Flow rate</td>
+ <td class="tableHeaders">Area</td>
+ </tr>
+ <tr>
+ <td>AP-CONC-FCU-1.5T</td>
+ <td>12W</td>
+ <td>370 CFM</td>
+ <td>36 db</td>
+ <td>12 KBTU</td>
+ <td>18 KBTU</td>
+ <td>35 lb</td>
+ <td>2.25 GPM (8.5 l/min)</td>
+ <td>400 ft² - 900 ft²</td>
+ </tr>
+ <tr>
+ <td>AP-CONC-FCU-3T</td>
+ <td>25W</td>
+ <td>515 CFM</td>
+ <td>40 db</td>
+ <td>15 KBTU</td>
+ <td>24 KBTU</td>
+ <td>44 lb</td>
+ <td>4.14 GPM (15.7 l/min)</td>
+ <td>800 ft² - 1300 ft²</td>
+ </tr>
+</table>
+</div></div> </div></div></div></div> <div class="ecom-column ecom-core core__column--last ecom-j81duibu8hr"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-mquh44f2jg" data-core-is="block"><div class="ecom-element ecom-base-image" deep="2"><figure><div class="ecom-container-image ecom-image-align" data-stopdrag=""><div data-stopdrag="" class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay" style=""><picture class="ecom-image-picture"><img loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/7_f7dccc06-7433-420e-9446-79c63886da42.jpg?v=1723223670" alt="7_f7dccc06-7433-420e-9446-79c63886da42" width="790" height="621" style=""></picture></div></div></figure></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block ecom-2jaygs20jvr" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="1"><h3 class="ecom__heading ecom-db"><font color="#000000">Core <font color="#ff2a00">Components</font>:</font></h3></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-j35600q380a" data-core-is="block"><div class="ecom-element ecom-base-image" deep="1"><figure><div class="ecom-container-image ecom-image-align"><div class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay"><a ecom-modal="image" ecom-modal-source="https://cdn.shopify.com/s/files/1/2939/8336/files/3_6c023588-200a-43da-933c-e89bc96c7716.jpg?v=1723224808" href="https://cdn.shopify.com/s/files/1/2939/8336/files/3_6c023588-200a-43da-933c-e89bc96c7716.jpg?v=1723224808" class="ecom-image-picture-link ecom-element-overlay ecom-base-image-container-overlay ecom-flex"><div class="ecom-base-image ecom-overlay"></div><div class="ecom-image-pictures-wrapper"><picture class="ecom-image-picture"><img loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/3_6c023588-200a-43da-933c-e89bc96c7716.jpg?v=1723224808" alt="3_6c023588-200a-43da-933c-e89bc96c7716"></picture></div></a></div><figcaption class="ecom-image__caption">Basic Airflow</figcaption></div></figure></div></div> <div class="ecom-block ecom-core core__block ecom-ar4bk7kcv3a" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="1"><h3 class="ecom__heading ecom-db"><font color="#FF6801">Diagrams</font>:</h3></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-zb8loeu0s8o" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-csokv053en" data-id="ecom-csokv053en" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core core__column--first ecom-dwltxys9uz"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-vgw0zd14dk8" data-core-is="block"><div class="ecom-element ecom-base-image" deep="2"><figure><div class="ecom-container-image ecom-image-align"><div class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay"><a ecom-modal="image" ecom-modal-source="https://cdn.shopify.com/s/files/1/2939/8336/files/concealed-fcu-2.jpg?v=1723137897" href="https://cdn.shopify.com/s/files/1/2939/8336/files/concealed-fcu-2.jpg?v=1723137897" class="ecom-image-picture-link ecom-element-overlay ecom-base-image-container-overlay ecom-flex"><div class="ecom-base-image ecom-overlay"></div><div class="ecom-image-pictures-wrapper"><picture class="ecom-image-picture"><img loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/concealed-fcu-2.jpg?v=1723137897" alt="concealed-fcu-2"></picture></div></a></div><figcaption class="ecom-image__caption">Demonstration</figcaption></div></figure></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-nu0hldgj68" data-core-is="block"><div class="ecom-element ecom-base-image" deep="2"><figure><div class="ecom-container-image ecom-image-align"><div class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay"><a ecom-modal="image" ecom-modal-source="https://cdn.shopify.com/s/files/1/2939/8336/files/8_c5544da0-58b1-4544-8d30-1663a80c8a80.jpg?v=1718919513" href="https://cdn.shopify.com/s/files/1/2939/8336/files/8_c5544da0-58b1-4544-8d30-1663a80c8a80.jpg?v=1718919513" class="ecom-image-picture-link ecom-element-overlay ecom-base-image-container-overlay ecom-flex"><div class="ecom-base-image ecom-overlay"></div><div class="ecom-image-pictures-wrapper"><picture class="ecom-image-picture"><img loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/8_c5544da0-58b1-4544-8d30-1663a80c8a80.jpg?v=1718919513" alt="8_c5544da0-58b1-4544-8d30-1663a80c8a80"></picture></div></a></div><figcaption class="ecom-image__caption">Perks Flyer</figcaption></div></figure></div></div> </div></div></div></div> <div class="ecom-column ecom-core core__column--last ecom-fmni69rrt0e"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-kb5hpphwtb" data-core-is="block"><div class="ecom-element ecom-base-image" deep="2"><figure><div class="ecom-container-image ecom-image-align"><div class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay"><a ecom-modal="image" ecom-modal-source="https://cdn.shopify.com/s/files/1/2939/8336/files/4_c8dce730-08a9-439e-8f09-88dfe73056e5.jpg?v=1718919513" href="https://cdn.shopify.com/s/files/1/2939/8336/files/4_c8dce730-08a9-439e-8f09-88dfe73056e5.jpg?v=1718919513" class="ecom-image-picture-link ecom-element-overlay ecom-base-image-container-overlay ecom-flex"><div class="ecom-base-image ecom-overlay"></div><div class="ecom-image-pictures-wrapper"><picture class="ecom-image-picture"><img loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/4_c8dce730-08a9-439e-8f09-88dfe73056e5.jpg?v=1718919513" alt="4_c8dce730-08a9-439e-8f09-88dfe73056e5"></picture></div></a></div><figcaption class="ecom-image__caption">Basic Airflow</figcaption></div></figure></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div><div id="ecom-5ekoi4iyg4a" class="core__group--item tab__item" data-id="ecom-5ekoi4iyg4a"><div class="core__group--body tabs__body"><div class="core__blocks" index="2"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-ha6m5cxbl9s" data-core-is="block"><div class="ecom-element ecom-product-single ecom-product-single__review" deep="1"><div class="ecom-product-single__review-wrapper" data-review-platform="{%- assign review_platform = shop.metafields.ecomposer.app_review.value -%}{{review_platform}}"><div class="ecom-product-single__review-container">
+ {%- if review_platform and review_platform != 'none' -%}
+ {%- if EComBuilderMode == true -%}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <div class="ecom-app-extension-info">
+ <span class="ecom-theme-app-extension-icon">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><path d="M416 176C416 78.8 322.9 0 208 0S0 78.8 0 176c0 41.48 17.07 79.54 45.44 109.6c-15.17 32.34-38.65 58.07-38.95 58.38c-6.514 6.836-8.309 16.91-4.568 25.67C5.754 378.4 14.26 384 23.66 384c54.19 0 97.76-20.73 125.9-39.17C168.1 349.4 187.7 352 208 352C322.9 352 416 273.2 416 176zM208 320c-16.96 0-34.04-2.098-50.75-6.232L143.7 310.4L132 318.1c-20.43 13.38-51.58 28.99-89.85 32.97c9.377-12.11 22.3-30.63 32.24-51.82l9.242-19.71L68.72 263.7C44.7 238.2 32 207.9 32 176C32 96.6 110.1 32 208 32S384 96.6 384 176S305 320 208 320zM606.4 435.4C627.6 407.1 640 372.9 640 336C640 238.8 554 160 448 160c-.3145 0-.6191 .041-.9336 .043C447.5 165.3 448 170.6 448 176c0 5.43-.4668 10.76-.9414 16.09C447.4 192.1 447.7 192 448 192c88.22 0 160 64.6 160 144c0 28.69-9.424 56.45-27.25 80.26l-13.08 17.47l11.49 18.55c6.568 10.61 13.18 19.74 18.61 26.74c-18.26-1.91-36.45-6.625-54.3-14.09l-12.69-5.305l-12.58 5.557C495.9 475 472.3 480 448 480c-75.05 0-137.7-46.91-154.9-109.7c-10.1 3.336-20.5 6.132-31.2 8.271C282.7 455.1 357.1 512 448 512c29.82 0 57.94-6.414 83.12-17.54C555 504.5 583.7 512 616.3 512c9.398 0 17.91-5.57 21.73-14.32c3.74-8.758 1.945-18.84-4.568-25.67C633.3 471.8 619.6 456.8 606.4 435.4z"/></svg>
+ </span>
+ <div class="ecom-theme-app-extension-content">
+ <span class="ecom-theme-app-extension-title">{{review_platform | replace: '_', ' ' | replace: '-', ' ' | capitalize}}</span>
+ <div class="ecom-placeholder-on-builder-mode" data-ecom-placeholder="The review element will display when published to Online store"></div>
+ </div>
+ </div>
+ </div>
+ {%- else -%}
+ {%- case review_platform -%}
+ {%- when 'none' -%}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <p>Please select the integrated review app platform in settings</p>
+ </div>
+ {%- when 'ali-reviews' -%}
+ <div class="alireviews-review-box"></div>
+ {%- when 'opinew-reviews' -%}
+ <div style="clear:both;"></div><div id="opinew-reviews-product-page-code" class="opw-widget-wrapper-default">
+ <span id="opinew-plugin" data-server-address="https://api.opinew.com"
+ data-opw-prodreviews="{{ product.metafields.opinew_metafields['product_plugin'] }}"
+ data-opinew-shop-id="{{ shop.id }}" data-shop-url="{{shop.domain}}"
+ data-platform-product-id="{{product.id}}">
+ <span id="opinew_product_plugin_app"></span>
+ </span>
+ </div>
+ {%- when 'judgeme' -%}
+ <div style='clear:both'></div>
+ <div id='judgeme_product_reviews' class='jdgm-widget jdgm-review-widget' data-id='{{ product.id }}'>
+ {{ product.metafields.judgeme.widget }}
+ </div>
+ {%- when 'product-reviews-addon' -%}
+ <div id="stamped-main-widget"
+ data-widget-style="standard"
+ data-product-id="{{ product.id }}"
+ data-name="{{ product.title | escape }}"
+ data-url="{{ shop.url }}{{ product.url }}"
+ data-image-url="{{ product.featured_image | product_img_url: "large" |replace: '?', '%3F' | replace: '&','%26'}}"
+ data-description="{{ product.description | escape }}"
+ data-product-sku="{{product.handle}}"
+ data-widget-language="{{ language }}">
+ </div>
+ {%- when 'areviews-aliexpress'-%}
+ <div class="page-full">{%- render 'aliexpress_reviews', product: product-%}</div>
+ {%- when 'loox'-%}
+ <div id="looxReviews" data-product-id="{{product.id}}" >{{- product.metafields.loox.reviews -}}</div>
+ {% when 'ryviu'%}
+ <div class="lt-block-reviews">
+ <ryviu-widget product_id="{{product.id}}" handle="{{product.handle}}" title_product="{{product.title}}" image_product="{{ product.featured_image.src | img_url: '100x' }}"></ryviu-widget>
+ </div>
+ {%- when 'yotpo-social-reviews' -%}
+ <div class="yotpo yotpo-main-widget" data-product-id="{{ product.id }}" data-name="{{ product.title | escape }}" data-url="{{ shop.url }}{{ product.url }}" data-image-url="{{ product.featured_image | product_img_url: "large" |replace: '?', '%3F' | replace: '&','%26'}}" data-description="{{ product.description | escape }}"></div>
+ {%- when 'aliexpress-reviews-importer'-%}
+ <div id="shopbooster-ali" product-id="{{ product.id }}" ></div>
+ {%- when 'rivyo-product-review'-%}
+ <div id="wc_review_section" class="wc_review_main_content" data-url="{{ shop.url }}" data-handle="{{ product.handle }}" data-product_id="{{ product.id }}" data-limit="0"></div>
+ {%-when 'growave' -%}
+ {% capture the_snippet_reviews %}{% render 'socialshopwave-widget-recommends' with 1, product: product %}{% endcapture %}
+ {% unless the_snippet_reviews contains 'Liquid error' %}
+ {{ the_snippet_reviews }}
+ {% endunless %}
+ {%- when 'smart-aliexpress-reviews'-%}
+ {% render "reviews-importer" product: product%}
+ {%- when 'vital-reviews'-%}
+ <div id="bundle-product_reviews"></div>
+ {%- when 'photo-reviews' -%}
+ <div style="clear:both;"></div>
+ <div id="opinew-reviews-product-page-code" class="">
+ <span id="opinew-plugin" data-server-address="https://www.opinew.com" data-opw-prodreviews="{{ product.metafields.opinew_metafields['product_plugin'] }}" data-opinew-shop-id="{{ shop.id }}" data-shop-url="{{shop.domain}}" data-platform-product-id="{{product.id}}">
+ <span id="opinew_product_plugin_app"></span>
+ </span>
+ </div>
+ {%- when 'product-reviews' -%}
+ <div id="shopify-product-reviews" data-id="{{product.id}}">{{- product.metafields.spr.reviews -}}</div>
+ {%- when 'lai-reviews' -%}
+ {%- if EComBuilderMode -%}
+ <div class="ecom-placeholder-on-builder-mode" data-ecom-placeholder="Lai review form will display when published to Online store"></div>
+ {%- endif -%}
+ {% assign smaTemplatePageBuilderCurrent = template | split: '.' | first %}
+ {% if smaTemplatePageBuilderCurrent != 'product' %}
+ <div class="scm-container custom" style="display: none;">
+ <div id="scm-reviews-importer" class="scm-reviews-importer">
+ <iframe id="scm-reviews-importer-iframe" width="100%"></iframe>
+ </div>
+ </div>
+ {% endif %}
+ {% assign random_number = "now" | date: "%N" | modulo: 1000 | plus: 0 %}<script>var sectionConfig= (typeof sectionConfig == "undefined" || sectionConfig == null) ? {} : sectionConfig;var scmCustomData= (typeof scmCustomData == "undefined" || scmCustomData == null) ? {} : scmCustomData;var scmCustomDataWigetAll= (typeof scmCustomDataWigetAll == "undefined" || scmCustomDataWigetAll == null) ? [] : scmCustomDataWigetAll; scmCustomDataWigetAll['{{ random_number }}'] ={"id_iframe" : "{{ random_number }}","productId" : "{{ product.id }}","typePage" : 'productPage',"sectionConfig" : JSON.stringify(sectionConfig),"scmCustomData" : JSON.stringify(scmCustomData),'dataProduct' : []};sectionConfig= null;scmCustomData= null;scmCustomDataWigetAll['{{ random_number }}'].dataProduct['product']= {{ product | json }};{% for metafieldValue in product.metafields.scm_review_importer %}scmCustomDataWigetAll['{{ random_number }}'].dataProduct['{{ metafieldValue[0] }}']= `{{ metafieldValue[1] | json }}`;{% endfor %}</script>
+ <div class="scm-container" style="display: none;">
+ <div class="scm-reviews-importer" data-product-id= {{ product.id }}>
+ <iframe class="scm-reviews-importer-iframe" width="100%" title="Sma reviews section Product page" data-idIframe="{{ random_number }}"></iframe>
+ </div>
+ </div>
+ {%- when 'rivyo' -%}
+ <div id="wc_review_section" class="wc_review_main_content" data-url="{{ shop.url }}" data-handle="{{ product.handle }}" data-product_id="{{ product.id }}" data-limit="0"></div>
+ {%- when 'sealapps-product-review' -%}
+ <div class="custom-vstar-review-widget" style="width:100%"></div>
+ {%- when 'klaviyo-reviews' -%}
+ <div id="klaviyo-reviews-all" data-id="{{product.id}}"></div> 
+ {%- when 'air-reviews' -%}
+ <div class="AirReviews-Widget AirReviews-Widget--Block"></div>
+ {%- when 'ait-product-reviews' -%}
+ <div id="aio-product-detial-reviews" class="page-width" attr-value="{{ product.id }}"></div>
+ {%- when 'trustify-reviews' -%}
+ <div class="trustify-review-box"></div>
+ {% else %}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <p>The reivew platform not supported</p>
+ </div>
+ {%-endcase-%}
+ {%- endif -%}
+ {%- else -%}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <p>Please select the integrated review app platform in settings</p>
+ </div>
+ {%- endif -%}
+ </div></div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-zcyzi9hcyj" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-dge5nfimi1" data-id="ecom-dge5nfimi1" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-cnrn2qtarrv"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div><div id="ecom-1ov0cy9o58l" class="core__group--item tab__item" data-id="ecom-1ov0cy9o58l"><div class="core__group--body tabs__body"><div class="core__blocks" index="3"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-tooioge9fn" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-j1eish21jpg" data-id="ecom-j1eish21jpg" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-e6k38s3on9w"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block ecom-m0df2fizbw7" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="2"><h3 class="ecom__heading ecom-db">Technical &amp; User <font color="#ff2a00">Manuals</font></h3></div></div> <div class="ecom-block ecom-core core__block ecom-joc6hlb4w8" data-core-is="block"><div class="ecom__element ecom-element element__text" data-stopdrag="" deep="2"><div class="text-content ecom-html has-drop-cap-view-framed">This documentation covers many of the topics of interest to end-users and maintenance staff. For any additional inquiries, <a href="{{ecom_root_url}}pages/contact-us" target="_blank">contact us</a>.</div></div></div> <div class="ecom-block ecom-core core__block ecom-owwx6b5f2rk" data-core-is="block"><div class="ecom-element ecom-base-iconlist" deep="2"><ul class="ecom-iconlist--list" data-layout="inline"><li class="ecom-iconlist--item ecom-html"><a class="ecom-iconlist--container ecom-iconlist--link" href="https://cdn.shopify.com/s/files/1/2939/8336/files/INCOMPLETE_Horizontal_Concealed_FCU.pdf?v=1723226023" target="_blank"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M365.3 125.3l-106.5-106.5C246.7 6.742 230.5 0 213.5 0H64C28.65 0 0 28.65 0 64l.0065 384c0 35.35 28.65 64 64 64H320c35.35 0 64-28.65 64-64V170.5C384 153.5 377.3 137.3 365.3 125.3zM224 34.08c4.477 1.566 8.666 3.846 12.12 7.299l106.5 106.5C346.1 151.3 348.4 155.5 349.9 160H240C231.2 160 224 152.8 224 144V34.08zM352 448c0 17.64-14.36 32-32 32H64c-17.64 0-32-14.36-32-32V64c0-17.64 14.36-32 32-32h128v112C192 170.5 213.5 192 240 192H352V448zM208 240C208 231.2 200.8 224 192 224S176 231.2 176 240v121.4L123.3 308.7C120.2 305.6 116.1 304 112 304S103.8 305.6 100.7 308.7c-6.25 6.25-6.25 16.38 0 22.62l80 80c6.25 6.25 16.38 6.25 22.62 0l80-80c6.25-6.25 6.25-16.38 0-22.62s-16.38-6.25-22.62 0L208 361.4V240z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">APOLLO Concealed FCU</p></div></a></li></ul></div></div> <div class="ecom-block ecom-core core__block ecom-835peaqlkps" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="2"><div><center><iframe height="640" width="80%" src="https://cdn.shopify.com/s/files/1/2939/8336/files/INCOMPLETE_Horizontal_Concealed_FCU.pdf?v=1723226023" allow="autoplay"></iframe></center></div>
+<style></style></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div></div></div> </div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </section>
+ {% unless ecom_has_variant_picker %}
+ <input type="hidden" name="id" value="{{product.selected_or_first_available_variant.id}}" />
+ <script type="application/json" id="product-json-{{product.id}}-ecom-2v8kqhzm18u">
+ {%- render "ecom_product_json", product: product -%}
+ </script>
+ {% endunless %}
+ {%- endform -%}
+ {% assign ecom_has_variant_picker = false %}
+ {%- endif -%}
+ 
+</div></div>
+{% schema %}
+{
+ "name": "Concealed FCU ",
+ "locales": {},
+ "settings": [
+ {
+ "type": "header",
+ "content": "The section was generated by [Ecomposer](https:\/\/ecomposer.io).",
+ "info": "\n EComposer is a Visual Page Builder app on Shopify AppStore.\n It provides 100+ pre-built templates in library,\n so you can build unlimited pages that you can imagine with it.\n Please don't add Shopify sections to EComposer's page in the theme customize. If you do this, Shopify sections will be deleted when you republish your page in EComposer\n "
+ },
+ {
+ "type": "header",
+ "content": "[EDIT WITH EComposer APP \u2192](https:\/\/ecomposer.app\/shop?open_builder=1&page=section&id=66b64938bc4e6aba49036c57&utm_source=theme-customize)",
+ "info": "(*You must install the app to start editing this section [Learn more](https:\/\/help.ecomposer.io\/docs\/getting-started\/installation\/))"
+ }
+ ],
+ "presets": [
+ {
+ "name": "Concealed FCU "
+ }
+ ]
+}
+{% endschema %}

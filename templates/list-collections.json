@@ -1,0 +1,171 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "list_cat_heading": {
+      "type": "list_cat_heading",
+      "settings": {
+        "shown": false,
+        "parallax": false,
+        "color": "#000000",
+        "overlay": 54,
+        "padding": 50,
+        "paddingmb": 50,
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "bg_att": "scroll"
+      }
+    },
+    "main": {
+      "type": "list-collections-template",
+      "disabled": true,
+      "settings": {
+        "layout": "default",
+        "hoverz": false,
+        "cat_design": "8",
+        "cat_space": "30",
+        "display_type": "selected",
+        "sort": "alphabetical",
+        "col": "15",
+        "col_md": "3",
+        "col_mb": "6",
+        "pr_txt": "products",
+        "use_eq_height": true,
+        "image_ratio": "ratio1_1"
+      }
+    },
+    "165444195497152a12": {
+      "type": "collection-list",
+      "blocks": {
+        "165444195457432602-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "solid-fuel-boilers",
+            "image": "shopify://shop_images/pellet.jpg",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        },
+        "collection_9XWhdp": {
+          "type": "collection",
+          "settings": {
+            "collection": "heat-pumps-air-to-water",
+            "image": "shopify://shop_images/Copy_of_5T170.png",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        },
+        "collection_XRPQX8": {
+          "type": "collection",
+          "settings": {
+            "collection": "geothermal-heat-pump",
+            "image": "shopify://shop_images/Geothermalfront.png",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        },
+        "collection_rGff8P": {
+          "type": "collection",
+          "settings": {
+            "collection": "fan-coil-hp",
+            "image": "shopify://shop_images/main_wall_floor_fcu_600x600_d075c99c-8d70-4e53-b467-b19c9c1a1354.png",
+            "img_align": "center",
+            "title": "Fan Coil Units",
+            "url": ""
+          }
+        },
+        "165444195457432602-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "stainless-water-tank-hp",
+            "image": "shopify://shop_images/main_hotwatertank_600x600_9342e8c9-8b25-497b-8808-be5b764f4291.png",
+            "img_align": "center",
+            "title": "Stainless Water Tanks",
+            "url": ""
+          }
+        },
+        "collection_bXTXq3": {
+          "type": "collection",
+          "settings": {
+            "collection": "air-quality",
+            "image": "shopify://shop_images/Diseno_sin_titulo.png",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        },
+        "d0afb72a-9a9d-4ad0-938f-295b381dd27f": {
+          "type": "collection",
+          "settings": {
+            "collection": "control-thermostats",
+            "image": "shopify://shop_images/Main_categories_accessories.jpg",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "165444195457432602-0",
+        "collection_9XWhdp",
+        "collection_XRPQX8",
+        "collection_rGff8P",
+        "165444195457432602-2",
+        "collection_bXTXq3",
+        "d0afb72a-9a9d-4ad0-938f-295b381dd27f"
+      ],
+      "settings": {
+        "title": "Main Categories",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_3",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_layout": "2",
+        "hoverz": false,
+        "cat_design": "5",
+        "cat_space": "10",
+        "image_ratio": "ratio1_1",
+        "col": "2",
+        "col_md": "3",
+        "col_mb": "6",
+        "pr_txt": "",
+        "loop": true,
+        "autoplay": true,
+        "au_time": 5,
+        "au_hover": false,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "cp_code": false,
+        "layout": "wrap",
+        "cl_bg": "",
+        "hide_bgimg": false,
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "list_cat_heading",
+    "main",
+    "165444195497152a12"
+  ]
+}

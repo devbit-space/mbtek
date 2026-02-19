@@ -1,0 +1,33 @@
+{%- liquid
+	layout none
+	assign limit = 5
+	assign results_count = search.results_count
+	assign hidden_handles = 'architectural-service-calculated' | split: ','
+   if search.terms contains 'product_type:'
+    assign arr_terms = search.terms |remove:'product_type:' | replace_first: ' ', 'ntt4s' |split:'ntt4s'
+    assign search_terms = arr_terms[1] | strip |remove:'*'
+   endif
+   unless search_terms != blank 
+    assign search_terms = search.terms
+   endunless   -%}
+
+{%- if results_count > 0 %}
+{%- paginate search.results by 100 -%}
+   <h4>{{ 'general.search.results_blog_page' | t: terms: search_terms, count: results_count }}</h4>
+   <ul class="ul_none">{%- for item in search.results %}{% comment %}start BSS Commerce Hide Price{% endcomment %}{% assign bsshp = product | default: prod | default: item | default: recommendation %}{% assign collec = 0 %}{% assign collec_id_custom = 0 %}{% if collection %}{% assign collec = collection %}{% elsif block.settings.collection %}{% assign collec = block.settings.collection %}{% else if section.settings.collection %}{% assign collec = section.settings.collection %}{% endif %}{% capture hide_product %}{% render 'bsscommerce-hide-product', product: bsshp, collection: collec, collec_id_custom: collec_id_custom %}{% endcapture %}{% if hide_product contains "true" %}{% continue %}{% endif %}{% comment %}end BSS Commerce Hide Price{% endcomment %}{% if item.object_type == 'product' and hidden_handles contains item.handle %}{% continue %}{% endif %}<li><a class="db" href="{{item.url}}">{% if item.object_type == 'page' %}<i class="las la-file"></i>{% else %}<i class="las la-newspaper"></i>{% endif %} {{item.title | highlight:search_terms}}</a></li>{% endfor -%}</ul>
+{%- endpaginate -%}
+{% endif %}
+<style>
+@media (min-width: 768px){
+	.container_cat .results_article_blog ul {
+		display: -ms-flexbox;display: flex;-ms-flex-wrap: wrap;flex-wrap: wrap;margin-top: 10px;
+   } 
+   .container_cat .results_article_blog ul>li {
+	  -ms-flex: 0 0 50%;flex: 0 0 50%;max-width: 50%;width: 100%;
+   }
+   .results_article_blog a {
+	   border: 0;box-shadow: inset -1px -1px rgba(119,119,119,0.15), -1px -1px rgba(119,119,119,0.15);
+	}
+  .IsNoTypeProduct h4 {display: none}
+}
+</style>

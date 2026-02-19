@@ -1,0 +1,1398 @@
+{% assign sca_product = product -%}
+{%- assign sca_product_id_text = ',' | append: sca_product.id | append: ',' -%}
+{%- assign sca_price = sca_product.price -%}
+{%- assign sca_price_min = sca_product.price_min -%}
+{%- assign sca_price_max = sca_product.price_max -%}
+{%- assign sca_compare_at_price = sca_product.compare_at_price -%}
+{%- assign sca_compare_at_price_min = sca_product.compare_at_price_min -%}
+{%- assign sca_compare_at_price_max = sca_product.compare_at_price_max -%}
+{%- assign sca_product_available = sca_product.available -%}
+{%- assign sca_product_variantCount = sca_product.variants.size -%}
+{%- assign sca_compare_at_price_varies = sca_product.compare_at_price_varies -%}
+{%- assign sca_price_varies = sca_product.price_varies -%}
+{%- assign sca_has_only_default_variant = false -%}
+{%- capture sca_product_variants_json %}{{sca_product.variants | json }}{% endcapture %}
+{% capture sca_product_json %}{ {% if sca_all_gift_products_ids == null or sca_all_gift_products_ids contains sca_product_id_text %}{% assign sca_product_available = false %}{% assign sca_product_variantCount = 0 %}{% assign sca_has_only_default_variant = true %}{% assign sca_is_first_variant = true %}{% capture sca_variants_json %} [{% for variant in sca_product.variants %}{% unless variant.metafields.secomapp.freegifts %}{% unless variant.title contains '(Freegifts)' %}{% unless variant.title contains '% Off' %}{% unless variant.metafields.shappify_qb.qb_hide == "1" %}{% unless variant.metafields.shappify_bundle.is_bundle == "true" %}{% unless variant.metafields.brodev_scn.hide == "true" %}{% unless variant.metafields.wholesaler2.wholesale %}{% unless variant.metafields.Wholesaler.level %}{% unless variant.title contains '(Wholesale' %}{% if sca_is_first_variant%} {{ variant | json }}{% assign sca_price = variant.price %} {% assign sca_price_min = variant.price %} {% assign sca_price_max = variant.price %} {% assign sca_compare_at_price = variant.compare_at_price %} {% assign sca_compare_at_price_min = variant.compare_at_price %} {% assign sca_compare_at_price_max = variant.compare_at_price %} {% assign sca_product_available = variant.available %} {% assign sca_product_variantCount = 1 %} {% assign sca_is_first_variant = false%}{% else %},{{variant | json }} {% if sca_price_min >= variant.price %} {% assign sca_price_min = variant.price %} {% assign sca_price = variant.price %}{% endif %} {% if sca_price_max <= variant.price %} {% assign sca_price_max = variant.price %} {% endif %} {% if variant.compare_at_price %} {% if sca_compare_at_price_min==null or sca_compare_at_price_min >= variant.compare_at_price %} {% assign sca_compare_at_price_min = variant.compare_at_price %} {% assign sca_compare_at_price = variant.compare_at_price %} {% endif %} {% if sca_compare_at_price_max==null or sca_compare_at_price_max < variant.compare_at_price %} {% assign sca_compare_at_price_max = variant.compare_at_price %} {% endif %} {% endif %} {% if variant.available == true %} {% assign sca_product_available = true %} {% endif %} {% assign sca_product_variantCount = sca_product_variantCount | plus: 1 %}{% endif %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{%endfor%} ]{% endcapture %}{% if sca_price_min < sca_price_max %}{% assign sca_price_varies = true %}{% else %}{% assign sca_price_varies = false %}{% endif %}{% if sca_compare_at_price_min < sca_compare_at_price_max %}{% assign sca_compare_at_price_varies = true %}{% else %}{% assign sca_compare_at_price_varies = false %}{% endif %}{% if sca_product_variantCount > 1 %}{% assign sca_has_only_default_variant = false %}{% endif %}{% if sca_product_variantCount == sca_product.variants.size %} "variants":{{ sca_product.variants }},{% else %}{%assign sca_product_variants_json = sca_variants_json %} "variants":{{ sca_variants_json }},{% endif %}{% else %} "variants":{{ sca_product_variants_json }},{% endif %} "id": {{sca_product.id}}, "title": {{sca_product.title | json}}, "handle": {{sca_product.handle | json}}, "description": {{sca_product.description | json}}, "published_at": "{{sca_product.published_at | date: "%Y-%m-%dT%H-%M-%S%:z" }}", "created_at": "{{sca_product.created_at | date: "%Y-%m-%dT%H-%M-%S%:z" }}", "vendor": {{sca_product.vendor | json}}, "type": {{sca_product.type | json}}, "tags": {{sca_product.tags | json}}, "price": {{sca_price}}, "price_min": {{sca_price_min}}, "price_max": {{sca_price_max}}, "available": {{sca_product.available}}, "price_varies": {{sca_price_varies}}, "compare_at_price": {{sca_compare_at_price}}, "compare_at_price_min": {{sca_compare_at_price_min}}, "compare_at_price_max": {{sca_compare_at_price_max}}, "compare_at_price_varies": {{sca_compare_at_price_varies}}, "images": {{sca_product.images | json}}, "featured_image": {{sca_product.featured_image | json }}, "options": {{sca_product.options | json}}, "media": {{sca_product.media | json }}, "content": {{sca_product.content | json }}} {% endcapture %}
+
+{%- liquid
+  assign no_sold_out = product.available
+  if no_sold_out
+    assign remove_soldout = settings.remove_sold_out
+  else
+    assign remove_soldout = false
+  endif
+  assign pr_variants = product.variants
+  assign variants_size = pr_variants.size
+  assign selected_variant = product.selected_variant
+  assign pr_curent = settings.pr_curent
+  if pr_curent == '2'
+    assign current_variant = selected_variant | default: pr_variants.first
+    if remove_soldout and current_variant.available == false and no_sold_out
+      assign current_variant = product.first_available_variant
+    endif
+  else
+    assign current_variant = product.selected_or_first_available_variant
+  endif
+  assign default = product.has_only_default_variant
+  assign on_sale = false
+  if current_variant.compare_at_price > current_variant.price
+    assign on_sale = true
+  endif
+  assign ck_external = false
+  assign pr_metafields = product.metafields
+  assign pr_metafields_meta = pr_metafields.meta
+  assign external = pr_metafields.external
+  if external.title_is != blank or external.link_is != blank
+    assign ck_external = true
+    assign title = external.title_is
+    assign link = external.link_is
+  endif
+  assign ck_inventory = settings.ck_inventory
+  if section.id == 'main-qv'
+    assign call_cl = '_qv'
+    assign Isquickview = true
+  else
+    assign call_cl = '_ppr'
+    assign Isquickview = false
+  endif
+  assign des_pr_layout = '1'
+  assign pr_incoming_mess = settings.pr_incoming_mess
+  assign pid = product.id
+  assign hd_up = 'group-' | append: pid
+  assign nav_up = linklists[hd_up].links | where: 'type', 'product_link'
+  assign nav_up_size = nav_up.size
+  assign links_vendor = linklists['image-vendor-the4'].links
+  assign pr_vendor = product.vendor
+  assign price_varies = sca_price_varies | default: sca_compare_at_price_varies
+  assign pr_tags = product.tags
+  assign style_tag_arr = pr_tags | where: 'stylet4_'
+  assign style_tag = style_tag_arr | first | remove: 'stylet4_'
+  assign nav_style = linklists[style_tag].links | where: 'type', 'product_link'
+  assign nav_style_size = nav_style.size
+
+  assign inventory_quantity = current_variant.inventory_quantity
+  assign inventory_management = current_variant.inventory_management
+  if inventory_quantity <= 0 and inventory_management == 'shopify'
+    assign classdn1 = 'dn'
+    assign classdn2 = ''
+    assign ck_preoder = true
+  else
+    assign classdn1 = ''
+    assign classdn2 = 'dn'
+    assign ck_preoder = false
+  endif
+  assign PR_no_pick = false
+  if pr_curent == '1' and variants_size > 1 and selected_variant == blank
+    assign PR_no_pick = true
+  endif
+  assign locale_url = product.url | split: '/products/' | first
+  assign Block_sizeg = section.blocks | where: 'type', 'size' | first
+  assign bk_stts = Block_sizeg.settings
+  assign pos_sizeg = bk_stts.pos_sizeg | default: '1'
+  assign ck_sizeg = false
+  assign pr_tags_str = pr_tags | join: 'ntt4'
+  if pos_sizeg == '2'
+    assign size_ck = bk_stts.size_ck | append: ',size,sizes,Größe'
+    assign get_size = size_ck | downcase | replace: ' ,', ',' | replace: ', ', ',' | split: ',' | uniq
+    for option in product.options_with_values
+      assign name = option.name | downcase
+      if get_size contains name
+        assign ck_sizeg = true
+        assign name_sizeg = name
+        break
+      endif
+    endfor
+  endif
+  assign ck_tab = section.settings.auto
+-%}
+
+{%- capture html_sizeg -%}
+  {%- if ck_sizeg -%}
+    {%- liquid
+      assign sc_type = bk_stts.sc_type
+      if pr_tags_str contains 'sizechart_t4s_'
+         assign sizechart_tag = pr_tags | where:'sizechart_t4s_' | first | remove:'sizechart_t4s_'
+         assign handle_size = pr_metafields_meta.page_size_chart | default:sizechart_tag
+         assign img_meta = pr_metafields_meta.img_size_chart | default:sizechart_tag
+      else
+         assign handle_size = pr_metafields_meta.page_size_chart
+         assign img_meta = pr_metafields_meta.img_size_chart
+      endif
+      assign page_size = pages[handle_size] | default:pages[bk_stts.page]
+      assign image = images[img_meta] | default:bk_stts.image -%}
+   
+    {%- if sc_type == '1' and page_size != blank -%}
+      <a class="cd chp ajax_pp_js mr__20" href="#" data-no-instant rel="nofollow" data-id='ps_ajax_pp_js' data-url="{{page_size.url}}/?view=AjaxPopup">{{ 'products.product.product_size_guide' | t }}</a>
+    {%- elsif sc_type == '2' and image != blank -%}
+      <a class="cd chp btn_size_guide mr__20" href="#" data-no-instant rel="nofollow" data-src="{{ image | img_url: 'master' }}" data-width="{{ image.width }}" data-height="{{ image.height }}">{{ 'products.product.product_size_guide' | t }}</a>
+    {%- endif -%}
+
+  {%- endif -%}
+{%- endcapture -%}
+
+<div id="shopify-section-pr_summary" class="shopify-section summary entry-summary mt__30 sp-tabs">
+  {%- for block in section.blocks -%}
+    {%- assign bk_stts = block.settings -%}
+    {%- case block.type -%}
+      {%- when 'vendor_img' -%}
+        {%- if pr_vendor == blank or links_vendor.size == 0 %}{% continue %}{% endif -%}
+        {%- assign img_vendor = links_vendor | where: 'title', pr_vendor | first -%}
+        {%- assign name_img_vendor = img_vendor.url | split: '?' | first | split: '/' | last -%}
+        {%- assign image = images[name_img_vendor] -%}
+        {%- if image != blank -%}
+          <div class="t4s-pr-vendor">
+            <a href="{{ pr_vendor | url_for_vendor }}">
+              <img
+                width="{{image.width}}"
+                height="{{image.height}}"
+                src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20{{image.width}}%20{{image.height}}%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E"
+                data-src="{{ image | img_url: '1x1' }}"
+                data-widths="[60, 90, 180, 320, 640]"
+                data-sizes="auto"
+                class="w__100 lazyloadt4s lz_op_ef"
+                alt="{{ pr_vendor | escape }}"
+
+              ><span class="visually-hidden">{{ pr_vendor | escape }}</span>
+            </a>
+          </div>
+        {%- endif -%}
+
+      {%- when '@app' -%}
+        {% render block %}
+      {%- when 'custom_liquid' -%}
+        <div class="pr_custom_liquid" {{ block.shopify_attributes }}>{{ bk_stts.custom_liquid }}</div>
+
+      {%- when 'title' -%}
+        {%- unless Isquickview -%}
+          <h1 class="product_title entry-title" style="font-size: {{bk_stts.size}}px" {{ block.shopify_attributes }}>
+            {{ product.title }}
+          </h1>
+
+        {%- else -%}
+          <h1 class="product_title entry-title" style="font-size: {{bk_stts.size}}px" {{ block.shopify_attributes }}>
+            <a href="{{product.url | within: collection}}">{{ product.title }}</a>
+          </h1>
+        {%- endunless -%}
+      {%- when 'pricereview' -%}
+        {%- liquid
+          if pr_tags contains 't4_hide_price'
+            continue
+          endif
+          if price_varies
+            assign price_varies_html = '<span class="price_varies dib">|</span>' | split: '|'
+          else
+            assign price_varies_html = '' | split: '|'
+          endif
+          assign bl_saletxt = false
+          assign txt_sale = bk_stts.txt_sale
+          if txt_sale != '0' and on_sale
+            assign bl_saletxt = true
+            if txt_sale == '1'
+              assign save = current_variant.compare_at_price | minus: current_variant.price | times: 100.0 | divided_by: current_variant.compare_at_price | round
+              assign save_js = 'products.product.save_js_html' | t: saved_amount: save
+            else
+              assign save = current_variant.compare_at_price | minus: current_variant.price
+              assign save = save | money
+              assign save_js = 'products.product.save2_js_html' | t: saved_amount: save
+            endif
+            assign txt_save_html = '<span class="txt_sale">' | append: save_js | append: '</span>'
+          endif
+        -%}
+
+        {% comment %}Start automatically added Judge.me widget{% endcomment %}
+        {% render 'judgeme_widgets', widget_type: 'judgeme_preview_badge', concierge_install: true, product: product %}
+        {% comment %}End automatically added Judge.me widget{% endcomment %}
+        <div class="flex wrap fl_between al_center price-review" {{ block.shopify_attributes }}>
+          {% comment %} {% if customer != null or customer == null and product.selected_or_first_available_variant.price <= 500000 %} {% endcomment %}
+          <p class="price_range" id="price{{call_cl}}" data-txtsale="{{txt_sale}}" data-product-price>
+            {%- assign ck_price_varies = false -%}
+            {%- if sca_price_varies == false or bk_stts.price == '0' %}{% assign ck_price_varies = true %}{% endif -%}
+
+            {%- if nav_up_size == 0 and current_variant.unit_price_measurement and ck_price_varies -%}
+              {{- price_varies_html[0] -}}
+              {%- if on_sale -%}
+                <del>{{ current_variant.compare_at_price | money }}</del><ins>{{ current_variant.price | money }}</ins>
+              {%- else -%}
+                {{ current_variant.price | money }}
+              {%- endif -%}
+              {{- price_varies_html[1] -}}
+              {{- txt_save_html- }}
+              {%- capture unit_price_base_unit -%}
+                <span class="unit_base">
+                  {%- if current_variant.unit_price_measurement -%}
+                    {%- if current_variant.unit_price_measurement.reference_value != 1 -%}
+                      {{- current_variant.unit_price_measurement.reference_value -}}
+                    {%- endif -%}
+                    {{ current_variant.unit_price_measurement.reference_unit }}
+                  {%- endif -%}
+                </span>
+               {%- endcapture -%}
+
+              <span class="price__unit db"
+                ><span class="unit_price">{{ current_variant.unit_price | money }}</span><span>/</span>
+                {{- unit_price_base_unit -}}
+              </span>
+
+            {%- elsif nav_up_size == 0 -%}
+              {%- if price_varies -%}
+                {%- if bk_stts.price == '1' -%}
+                  {{ sca_price_min | money }} – {{ sca_price_max | money }}
+                {%- elsif bk_stts.price == '2' -%}
+                  <span class="cb fwn">{{ 'products.product.from' | t }}</span> {{ sca_price_min | money }}
+                {%- else -%}
+                  {%- if on_sale -%}
+                    <span class="price_varies current_price dib"
+                      ><del>{{ current_variant.compare_at_price | money }}</del>
+                      <ins>{{ 'current_variant.price | money' }}</ins></span
+                    >
+                    {{- txt_save_html- }}
+                    <style>
+                      .nt_cart_form .price {
+                        display: none;
+                      }
+                    </style>
+                  {%- else -%}
+                    <span class="price_varies current_price" dib>{{ current_variant.price | money }}</span>
+                    <style type="text/css">
+                      .nt_cart_form .price {
+                        display: none;
+                      }
+                    </style>
+                  {%- endif -%}
+                {%- endif -%}
+              {%- elsif on_sale -%}
+                <del>{{ current_variant.compare_at_price | money }}</del>
+                <ins>{{ current_variant.price | money }}</ins>
+                {{- txt_save_html- }}
+              {%- else -%}
+                {{ current_variant.price | money }}
+              {%- endif -%}
+            {%- else -%}
+              {%- if on_sale -%}
+                {{ sca_price | money }}–{{ sca_compare_at_price | money }}
+              {%- else -%}
+                {{ sca_price | money }}
+              {%- endif -%}
+            {%- endif -%}
+          </p>
+          {% comment %} {%- endif -%} {% endcomment %}
+          {%- if bk_stts.rating -%}
+            <a
+              href="#data-id-review"
+              data-sl="[data-id-reviewt4s]"
+              class="rating_sp_kl dib{% if Isquickview %} pe_none{% endif %}"
+            >
+              {%- case settings.app_review -%}
+                {%- when '1' -%}
+                  <span class="shopify-product-reviews-badge" data-id="{{ pid }}"></span>
+                {%- when '2' -%}
+                  {%- if Isquickview -%}
+                    <div class="ryviu-collection star-rating">
+                      <ryviu-widget-total
+                        collection="1"
+                        reviews_data="{{pr_metafields.ryviu.product_reviews_info  | escape  }}"
+                        product_id="{{product.id}}"
+                        handle="{{product.handle}}"
+                      ></ryviu-widget-total>
+                    </div>
+                  {%- else -%}
+                    <div class="review-widget">
+                      <ryviu-widget-total
+                        reviews_data="{{pr_metafields.ryviu.product_reviews_info  | escape  }}"
+                        product_id="{{pid}}"
+                        handle="{{product.handle}}"
+                      ></ryviu-widget-total>
+                    </div>
+                  {%- endif -%}
+                {%- when '3' -%}
+                  {%- if Isquickview -%}
+                    <div product-id="{{ pid }}" class="arv-collection arv-collection--{{ pid }}"></div>
+                  {%- else -%}
+                    <div product-id="{{ pid }}" class="alr-display-review-badge"></div>
+                  {%- endif -%}
+                {%- when '4' -%}
+                  <div
+                    class="loox-rating"
+                    data-id="{{ pid }}"
+                    data-rating="{{ pr_metafields.loox.avg_rating }}"
+                    data-raters="{{ pr_metafields.loox.num_reviews }}"
+                  ></div>
+                {%- when '5' -%}
+                  {%- capture the_snippet_review_avg %}{% render 'ssw-widget-avg-rate-profile' %}{% endcapture -%}
+                  {%- unless the_snippet_review_avg contains 'Liquid error' -%}
+                    {{- the_snippet_review_avg -}}
+                  {%- endunless -%}
+                {%- else -%}
+                  <div class="pr_rating review_pr_other">{{ bk_stts.review_liquid }}</div>
+              {%- endcase -%}
+            </a>
+          {%- endif -%}
+        </div>
+        {%- if cart.taxes_included or shop.shipping_policy.body != blank -%}
+          <div class="product__policies rte cb" data-product-policies {{ block.shopify_attributes }}>
+            {%- if cart.taxes_included -%}
+              {{ 'products.product.include_taxes' | t }}
+            {%- endif -%}
+            {%- if shop.shipping_policy.body != blank -%}
+              {{ 'products.product.shipping_policy_html' | t: link: shop.shipping_policy.url }}
+            {%- endif -%}
+          </div>
+        {%- endif -%}
+
+      {%- when 'des' -%}
+        {%- if pr_tags contains 'hidet4_des' %}{% continue %}{% endif -%}
+        {%- if bk_stts.des == '1' and call_cl != '_qv' and false %}{% continue %}{% endif -%}
+        <div class="pr_short_des rtet4" {{ block.shopify_attributes }}>
+          {%- assign length = bk_stts.length | default: 31 -%}
+          {%- assign pr_des = product.description -%}
+          {%- capture readm -%}
+            {%- if bk_stts.readm and call_cl != "_qv" %}<a class="readm_sp_kl" data-sl='[data-id-dest4s]' href="#tab_pr_deskl"> {{bk_stts.readm_txt}}</a>{% endif -%}
+          {%- endcapture -%}
+
+          {%- if bk_stts.des == '1' -%}
+            {{- pr_des -}}
+          {%- elsif bk_stts.text != blank -%}
+            {{- bk_stts.text -}}
+            {{ readm }}
+          {%- else -%}
+            <p class="mg__0">
+              {{- pr_des | strip_html | truncatewords: length -}}
+              {{ readm }}
+            </p>
+          {%- endif -%}
+         
+          {% assign sca_product_id_str = sca_product.id | append: '' %}
+          {% assign heat_pump_products = "6159731916977,6159731294385,6159506636977,7544802967729,7513031049393,7543990943921,7738775699633,7738776027313" | split: "," %}
+          {% if heat_pump_products contains sca_product_id_str %}
+
+            {% assign warranty_price = "400" %}
+            {% case sca_product_id_str %}
+              {% when "6159731916977" %}
+                {% assign warranty_price = "400" %}
+              {% when "6159731294385" %}
+                {% assign warranty_price = "550" %}
+              {% when "6159506636977" %}
+                {% assign warranty_price = "600" %}
+              {% when "7544802967729" %}
+                {% assign warranty_price = "600" %}
+              {% when "7513031049393" %}
+                {% assign warranty_price = "700" %}
+              {% when "7543990943921" %}
+                {% assign warranty_price = "800" %}
+              {% when "7738775699633" %}
+                {% assign warranty_price = "500" %}
+              {% when "7738776027313" %}
+                {% assign warranty_price = "600" %}
+            {% endcase %}
+          <div class="warranty-checkbox-container">
+            <label for="free-warranty-checkbox">
+            <input class="warranty-checkbox" type="checkbox" id="free-warranty-checkbox" name="free-warranty" checked disabled>
+            FREE Standard Warranty (5 years)
+            </label>
+          <label for="warranty-checkbox">
+            <input class="warranty-checkbox" type="checkbox" id="warranty-checkbox" name="warranty" value="5-year">
+            Extended Warranty for additional 5 years - ${{ warranty_price }}
+          </label>
+            </div>
+          {% endif %}
+        </div>
+
+      {%- when 'frm' -%}
+        <div
+          class="btn-atc atc-slide btn_full_{{bk_stts.btn_atc_full}} PR_no_pick_{{PR_no_pick}} btn_des_{{bk_stts.btn_des}} btn_txt_{{bk_stts.btn_txt}}"
+          {{ block.shopify_attributes }}
+        >
+          {%- if nav_up_size == 0 -%}
+            <div
+              id="callBackVariant{{call_cl}}"
+              data-js-callback
+              class="nt_{{current_variant.option1 | handle}} nt1_{{current_variant.option2 | handle}} nt2_{{current_variant.option3 | handle}}"
+            >
+              {%- if nav_style_size > 0 -%}
+                {%- render 'choose_style',
+                  call_cl: call_cl,
+                  default: default,
+                  style_tag_arr: style_tag_arr,
+                  style_tag: style_tag,
+                  nav_style: nav_style,
+                  pid: pid
+                -%}
+              {%- endif -%}
+
+              {%- assign id_frm = 'cart-form' | append: call_cl -%}
+              {%- assign cl_frm = 'nt_cart_form variations_form variations_form' | append: call_cl -%}
+
+              {%- form 'product', product, id: id_frm, data-productid: pid, class: cl_frm, html_id: 'product-form' -%}
+                {% comment %}
+                  {% if current_variant.price > 500000 and customer == null %}
+                    {%- render 'contact_us_button' -%}
+                    {% comment %}
+                      {% elsif product.id == 6159731916977 %}
+                      {%- render 'contact_us_button' -%}
+                    {% endcomment %}
+                  {% else %} 
+                {% endcomment %}
+                {{ form | payment_terms }}
+
+                <!-- Dynamic price UI (no app) -->
+                {%- if product.handle == 'schematic-drawing-heat-loss-calculation' -%}
+<div id="calc-pricing-root" class="nt-calculated-pricing" style="margin:16px 0;">
+  <label for="calc-sqft" class="block">Property area (ft²)</label>
+  <input id="calc-sqft"
+         name="properties[Square Footage (ft²)]"
+         type="number"
+         min="1"
+         step="1"
+         placeholder="e.g. 2500"
+         required
+         style="max-width:280px;">
+
+  <div style="margin-top:8px;">
+    <strong>Total:</strong> <span id="calc-total">$0.00</span>
+    <span id="calc-breakdown" style="opacity:.75; margin-left:6px;"></span>
+  </div>
+
+  <!-- Hidden props so the cart shows a clear summary -->
+  <input type="hidden" name="properties[Service]" value="Schematic Drawing + Heat Loss Calculation">
+  <input type="hidden" name="properties[Rate Applied]" id="calc-rate" value="">
+  <input type="hidden" name="properties[Calculated Total]" id="calc-total-hidden" value="">
+  <input type="hidden" name="properties[_group]" id="calc-group" value="">
+</div>
+{%- endif -%}
+
+
+                {%- if no_sold_out and settings.enable_sub_reCharge %}{% render 'subscription-product' %}{% endif -%}
+                {%- if settings.enable_infiniteoptions %}<div id="infiniteoptions-container"></div>{% endif -%}
+                {%- if default -%}
+                  <input name="id" data-productid="{{pid}}" value="{{ pr_variants.first.id }}" type="hidden">
+                  <div
+                    class="nt_pr_js lazypreloadt4s op__0"
+                    data-id="{{call_cl}}"
+                    data-set4url="/?section_id=js{{call_cl}}"
+                    data-rendert4s="{{locale_url}}/products/{{product.handle}}"
+                  ></div>
+                  {%- if pr_incoming_mess
+                    and inventory_management
+                    and inventory_quantity <= 0
+                    and current_variant.incoming
+                  -%}
+                    {%- assign idate = current_variant.next_incoming_date | date: format: settings.date_in -%}
+                    <div id="pr_incoming_mess{{call_cl}}" class="nt_varianqtyss mb__15 cb tu fwsb">
+                      {% if current_variant.available -%}
+                        {{- 'products.product.will_not_ship_until_html' | t: date: idate -}}
+                      {%- else -%}
+                        {{- 'products.product.will_be_in_stock_after_html' | t: date: idate -}}
+                      {%- endif %}
+                    </div>
+                  {%- endif -%}
+                  {{- product.metafields.meta.customProperty -}}
+                {%- else -%}
+                  <select
+                    name="id"
+                    data-productid="{{pid}}"
+                    id="product-select{{call_cl}}"
+                    class="product-select_pr product-form__variants hide hidden"
+                  >
+                    {%- for variant in pr_variants -%}
+                      {%- if variant.available -%}
+                        <option
+                          {% if variant.id == current_variant.id %}
+                            selected="selected"
+                          {% endif %}
+                          value="{{ variant.id }}"
+                        >
+                          {{ variant.title | escape }}
+                        </option>
+                      {%- else -%}
+                        <option
+                          value="{{ variant.id }}"
+                          {%- if remove_soldout %}
+                            disabled="disabled"
+                          {%- endif %}
+                          class="nt_sold_out"
+                        >
+                          {{ variant.title | escape }}
+                        </option>
+                      {%- endif -%}
+                    {%- endfor -%}
+                  </select>
+
+                  {%- case bk_stts.swatch_design -%}
+                    {%- when '1' -%}
+                      {%- render 'swatch',
+                        product: product,
+                        block: block,
+                        remove_soldout: remove_soldout,
+                        call_cl: call_cl,
+                        locale_url: locale_url,
+                        html_sizeg: html_sizeg,
+                        ck_sizeg: ck_sizeg,
+                        name_sizeg: name_sizeg
+                      -%}
+                    {%- when '2' -%}
+                      {%- render 'swatch_2',
+                        product: product,
+                        block: block,
+                        remove_soldout: remove_soldout,
+                        call_cl: call_cl,
+                        locale_url: locale_url,
+                        html_sizeg: html_sizeg,
+                        ck_sizeg: ck_sizeg,
+                        name_sizeg: name_sizeg
+                      -%}
+                    {%- when '3' -%}
+                      {%- render 'swatch_radio',
+                        product: product,
+                        block: block,
+                        remove_soldout: remove_soldout,
+                        call_cl: call_cl,
+                        locale_url: locale_url,
+                        html_sizeg: html_sizeg,
+                        ck_sizeg: ck_sizeg,
+                        name_sizeg: name_sizeg
+                      -%}
+                    {%- when '4' -%}
+                      {%- render 'swatch_radio_2',
+                        product: product,
+                        block: block,
+                        remove_soldout: remove_soldout,
+                        call_cl: call_cl,
+                        locale_url: locale_url,
+                        html_sizeg: html_sizeg,
+                        ck_sizeg: ck_sizeg,
+                        name_sizeg: name_sizeg
+                      -%}
+                    {%- when '5' -%}
+                      {%- render 'swatch_radio_3',
+                        product: product,
+                        block: block,
+                        remove_soldout: remove_soldout,
+                        call_cl: call_cl,
+                        locale_url: locale_url,
+                        html_sizeg: html_sizeg,
+                        ck_sizeg: ck_sizeg,
+                        name_sizeg: name_sizeg
+                      -%}
+                    {%- when '6' -%}
+                      {%- render 'swatch_radio_4',
+                        product: product,
+                        block: block,
+                        remove_soldout: remove_soldout,
+                        call_cl: call_cl,
+                        locale_url: locale_url,
+                        html_sizeg: html_sizeg,
+                        ck_sizeg: ck_sizeg,
+                        name_sizeg: name_sizeg
+                      -%}
+                    {%- when '7' -%}
+                      {%- render 'swatch_rectangle',
+                        product: product,
+                        block: block,
+                        remove_soldout: remove_soldout,
+                        call_cl: call_cl,
+                        locale_url: locale_url,
+                        html_sizeg: html_sizeg,
+                        ck_sizeg: ck_sizeg,
+                        name_sizeg: name_sizeg
+                      -%}
+                    {%- when '8' -%}
+                      {%- render 'swatch_rectangle_2',
+                        product: product,
+                        block: block,
+                        remove_soldout: remove_soldout,
+                        call_cl: call_cl,
+                        locale_url: locale_url,
+                        html_sizeg: html_sizeg,
+                        ck_sizeg: ck_sizeg,
+                        name_sizeg: name_sizeg
+                      -%}
+                    {%- when '9' -%}
+                      {%- render 'swatch_simple',
+                        product: product,
+                        block: block,
+                        remove_soldout: remove_soldout,
+                        call_cl: call_cl,
+                        locale_url: locale_url,
+                        html_sizeg: html_sizeg,
+                        ck_sizeg: ck_sizeg,
+                        name_sizeg: name_sizeg
+                      -%}
+                    {%- when '10' -%}
+                      {%- render 'swatch_simple_2',
+                        product: product,
+                        block: block,
+                        remove_soldout: remove_soldout,
+                        call_cl: call_cl,
+                        locale_url: locale_url,
+                        html_sizeg: html_sizeg,
+                        ck_sizeg: ck_sizeg,
+                        name_sizeg: name_sizeg
+                      -%}
+                  {%- endcase -%}
+                  {{- product.metafields.meta.customProperty -}}
+                  <div
+                    class="nt_pr_js lazypreloadt4s op__0"
+                    data-id="{{call_cl}}"
+                    data-set4url="/?section_id=js{{call_cl}}"
+                    data-rendert4s="{{locale_url}}/products/{{product.handle}}"
+                  ></div>
+                  {%- if pr_incoming_mess -%}
+                    {%- if inventory_quantity <= 0
+                      and current_variant.incoming
+                      and variants_size < 2
+                      and inventory_management
+                    -%}
+                      {%- assign idate = current_variant.next_incoming_date | date: format: settings.date_in -%}
+                      <div id="pr_incoming_mess{{call_cl}}" class="nt_varianqtyss mb__15 cb tu fwsb">
+                        {% if current_variant.available -%}
+                          {{- 'products.product.will_not_ship_until_html' | t: date: idate -}}
+                        {%- else -%}
+                          {{- 'products.product.will_be_in_stock_after_html' | t: date: idate -}}
+                        {%- endif %}
+                      </div>
+                    {%- else -%}
+                      <div id="pr_incoming_mess{{call_cl}}" class="nt_varianqty mb__15 cb tu fwsb dn">
+                        {{ 'products.product.will_not_ship_until_html' | t: date: '[19041994]' }}
+                      </div>
+                    {%- endif -%}
+                  {%- endif -%}
+                {%- endif -%}
+
+                {%- if price_varies and current_variant.unit_price_measurement -%}
+                  <span class="price">
+                    <span class="price_varies">
+                      {%- if on_sale -%}
+                        <del>{{ current_variant.compare_at_price | money }}</del
+                        ><ins>{{ current_variant.price | money }}</ins>
+                      {%- else -%}
+                        {{ current_variant.price | money }}
+                      {%- endif -%}
+                    </span>
+                    {%- capture unit_price_base_unit -%}
+                            <span class="unit_base">
+                              {%- if current_variant.unit_price_measurement -%}
+                                {%- if current_variant.unit_price_measurement.reference_value != 1 -%}
+                                  {{- current_variant.unit_price_measurement.reference_value -}}
+                                {%- endif -%}
+                                {{ current_variant.unit_price_measurement.reference_unit }}
+                              {%- endif -%}
+                            </span>
+                           {%- endcapture -%}
+                    <span class="price__unit db"
+                      ><span class="unit_price">{{ current_variant.unit_price | money }}</span><span>/</span>
+                      {{- unit_price_base_unit -}}
+                    </span>
+                  </span>
+                {%- elsif price_varies and on_sale -%}
+                  <span class="price price_varies"
+                    ><del>{{ current_variant.compare_at_price | money }}</del>
+                    <ins>{{ current_variant.price | money }}</ins></span
+                  >
+                {%- elsif price_varies -%}
+                  <span class="price price_varies">{{ current_variant.price | money }}</span>
+                {%- endif -%}
+
+                {%- assign PR_buy_pr = false -%}
+                {%- if bk_stts.enable_payment_btn and ck_external == false and no_sold_out -%}
+                  {%- assign PR_buy_pr = true -%}
+                {%- endif -%}
+                <div class="variations_button in_flex column w__100 buy_qv_{{PR_buy_pr}}">
+                  <div class="flex wrap">
+                    {%- if ck_external -%}
+                      <a href="{{link}}" rel="nofollow" target="_blank" class="truncate external_btn button">
+                        {{- title -}}
+                      </a>
+                      {%- render 'nt_add_w', class: 'order-3', tooltip: 'ttip_nt tooltip_top_left' -%}
+                    {%- elsif no_sold_out == false -%}
+                      <a
+                        rel="nofollow"
+                        data-no-instant
+                        href="#"
+                        class="truncate out_stock button pe_none"
+                        id="out_stock{{call_cl}}"
+                      >
+                        {{- 'products.product.outofstock' | t -}}
+                      </a>
+                      {%- render 'nt_add_w', tooltip: 'ttip_nt tooltip_top_left' -%}
+                    {%- else -%}
+                      <div class="quantity pr mr__10 order-1 qty__{{bk_stts.show_qty}}" id="sp_qty{{call_cl}}">
+                        <input
+                          type="number"
+                          class="input-text qty text tc qty_pr_js"
+                          step="1"
+                          min="1"
+                          max="{% if ck_preoder %}999{% elsif inventory_management != null %}{{inventory_quantity}}{% else %}9999{% endif %}"
+                          name="quantity"
+                          value="1"
+                          size="4"
+                          pattern="[0-9]*"
+                          inputmode="numeric"
+                        >
+                        <div class="qty tc fs__14">
+                          <button type="button" class="plus db cb pa pd__0 pr__15 tr r__0">
+                            <i class="facl facl-plus"></i></button
+                          ><button type="button" class="minus db cb pa pd__0 pl__15 tl l__0">
+                            <i class="facl facl-minus"></i>
+                          </button>
+                        </div>
+                      </div>
+                      <a
+                        rel="nofollow"
+                        data-no-instant
+                        href="#"
+                        class="single_stt out_stock button pe_none order-2"
+                        id="out_stock{{call_cl}}"
+                      >
+                        {{- 'products.product.outofstock' | t -}}
+                      </a>
+                      {%- render 'nt_add_w', class: 'order-3', tooltip: 'ttip_nt tooltip_top_left' -%}
+                      <button
+                        type="submit"
+                        data-time="{{bk_stts.time}}000"
+                        data-ani="{{bk_stts.ani}}"
+                        class="single_add_to_cart_button button truncate js_frm_cart w__100 mt__20 order-4{% if PR_no_pick %} disabled{% endif %}"
+                      >
+                        <span class="txt_add {{classdn1}}">{{ 'products.product.add_to_cart' | t }}</span
+                        ><span class="txt_pre {{classdn2}}">{{ 'products.product.pre_orders' | t }}</span>
+                      </button>
+                    {%- endif -%}
+
+                    <!--
+                      <div id="w3-product-accessories" data-product-handle="{{ product.handle }}">
+                        <div id="w3-money-format" style="display:none;">{{ shop.money_format }}</div>
+                      </div>
+                    -->
+                  </div>
+                  {%- if PR_buy_pr -%}{{- form | payment_button -}}{%- endif -%}
+                </div>
+                {% comment %} {% endif %} {% endcomment %}
+              {%- endform -%}
+
+              {%- assign uavailable_v = pr_variants | where: 'available', false -%}
+              {%- if settings.use_notify_me and uavailable_v.size > 0 -%}
+                <div
+                  class="form-notify single_variation_wrap w_100 frm_notify_pr mt__25 {%- if no_sold_out %} dn{%- endif -%}"
+                  id="frm_notify{{call_cl}}"
+                >
+                  {%- form 'contact', class: 'frm_notify w_100' -%}
+                    {%- assign formId = 'ContactForm' | append: call_cl | append: current_variant.id -%}
+                    {%- assign post_message = 'products.product.success_notify_me' -%}
+                    {%- render 'form-status', form: form, form_id: formId, success_message: post_message -%}
+                    <p class="cd fwsb mt__15 mb__10 fs__16">{{ 'products.product.title_notify_me' | t }}</p>
+                    <div class="row">
+                      {%- if customer and customer.name != blank -%}
+                        <div class="col-12 mb__20 hide hidden">
+                          <input type="text" id="{{ formId }}-name" name="contact[name]" value="{{ customer.name }}">
+                        </div>
+                      {%- endif -%}
+                      <div class="col-12 mb__20">
+                        <label for="{{ formId }}-email">
+                          {{- 'products.product.email_address' | t }}
+                          <span aria-hidden="true">*</span></label
+                        >
+                        <input
+                          required="required"
+                          type="email"
+                          id="{{ formId }}-email"
+                          name="contact[email]"
+                          autocorrect="off"
+                          autocapitalize="off"
+                          aria-required="true"
+                          {%- if form.errors contains 'email' %}
+                            class="input--error"
+                          {%- endif -%}
+                          value="{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}"
+                        >
+                      </div>
+                      <div class="col-12 mb__20 hide hidden">
+                        <label for="{{ formId }}-message">{{ 'contact.form.message' | t }}</label>
+                        <textarea rows="10" id="{{ formId }}-message" name="contact[body]" data-wg-notranslate>
+                                {%- assign shop_url = shop.url | append:product.url -%}
+                                  {%- if variants_size < 2 -%}{{- 'products.product.please_notify_me' | t: title:product.title,variant:'',shop_url:shop_url,url:'' -}}
+                                  {%- else -%}{{- 'products.product.please_notify_me' | t: title:product.title,variant:' ( [variant] )',shop_url:shop_url,url:'[url]' -}}
+                                  {%- endif -%}
+                               </textarea>
+                      </div>
+                    </div>
+                    <input type="hidden" name="challenge" value="false">
+                    <input
+                      type="submit"
+                      class="add_to_cart_button button"
+                      value="{{ 'products.product.send_notify_me' | t }}"
+                    >
+                  {%- endform -%}
+                </div>
+              {%- endif -%}
+            </div>
+          {%- else -%}
+            {%- comment %}product group{%- endcomment %}
+            {%- render 'grouped_product', block: block, nav_up: nav_up, call_cl: call_cl, pid: pid -%}
+          {%- endif -%}
+        </div>
+
+      {%- when 'store_avai' -%}
+        {%- if no_sold_out == false %}{% continue %}{% endif -%}
+        <div
+          id="store_availability{{call_cl}}"
+          class="product-single__store-availability-container dn"
+          {{ block.shopify_attributes }}
+          data-store-availability-container
+          data-vid="{{current_variant.id}}"
+          data-product-title="{{ product.title | escape }}"
+          data-has-only-default-variant="{% if variants_size == 1 %}true{% else %}{{ default }}{% endif %}"
+          data-base-url="{{ shop.url }}{{ routes.root_url }}"
+        ></div>
+
+      {%- when 'size' -%}
+        <div class="extra-link mt__35 fwsb" {{ block.shopify_attributes }}>
+          {%- if bk_stts.size_chart != '1' and pos_sizeg == '1' -%}
+            {%- liquid
+              assign ck_s = true
+              assign sc_type = bk_stts.sc_type
+              assign page_size = pages[bk_stts.page]
+              assign image = bk_stts.image
+
+              if bk_stts.size_chart == '2'
+                assign ck_s = false
+                assign size_ck = bk_stts.size_ck | append: ',size,sizes,Größe'
+                assign get_size = size_ck | downcase | replace: ' ,', ',' | replace: ', ', ',' | split: ',' | uniq
+                for option in product.options_with_values
+                  assign name = option.name | downcase
+                  if get_size contains name
+                    assign ck_s = true
+                    break
+                  endif
+                endfor
+              endif
+            -%}
+
+            {%- if sc_type == '1' and page_size != blank and ck_s -%}
+              <a
+                class="cd chp ajax_pp_js mr__20"
+                href="#"
+                data-no-instant
+                rel="nofollow"
+                data-id="ps_ajax_pp_js"
+                data-url="{{page_size.url}}/?view=AjaxPopup"
+              >
+                {{- 'products.product.product_size_guide' | t -}}
+              </a>
+            {%- elsif sc_type == '2' and image != blank and ck_s -%}
+              <a
+                class="cd chp btn_size_guide mr__20"
+                href="#"
+                data-no-instant
+                rel="nofollow"
+                data-src="{{ image | img_url: 'master' }}"
+                data-width="{{ image.width }}"
+                data-height="{{ image.height }}"
+              >
+                {{- 'products.product.product_size_guide' | t -}}
+              </a>
+            {%- endif -%}
+          {%- endif -%}
+
+          {%- assign page_delivery = pages[bk_stts.page_dr] -%}
+          {%- if bk_stts.delivery and page_delivery != blank -%}
+            <a
+              class="ajax_pp_js cd chp mr__20"
+              href="#"
+              data-no-instant
+              rel="nofollow"
+              data-id="dl_ajax_pp_js"
+              data-url="{{page_delivery.url}}/?view=AjaxPopup"
+            >
+              {{- 'products.product.delivery_return' | t -}}
+            </a>
+          {%- endif -%}
+
+          {%- comment -%}
+            {%- assign page_ask = pages[bk_stts.page_ask] %}{% if bk_stts.ask and page_ask != blank -%}
+            <a class="ajax_pp_js cd chp" href="#" data-no-instant rel="nofollow" data-id='ask_ajax_pp_js' data-url="{{page_ask.url}}/?view=AjaxContact">{{ 'products.product.ask_question' | t }}</a>
+            {%- endif -%}
+          {%- endcomment -%}
+          {%- if bk_stts.ask -%}
+            <a
+              class="ajax_pp_js cd chp"
+              href="#"
+              data-no-instant
+              rel="nofollow"
+              data-id="ask_ajax_pp_js"
+              data-url="{{routes.search_url}}/?section_id=main-ajaxcontact"
+              data-title="{{product.title | escape}}"
+              data-handle="{{ shop.url }}{{product.url}}"
+            >
+              {{- 'products.product.ask_question' | t -}}
+            </a>
+          {%- endif -%}
+        </div>
+
+      {%- when 'meta' -%}
+        {%- assign ck_meta = false -%}
+        {%- capture meta -%}
+          {%- if bk_stts.show_pr_vendor and pr_vendor != blank -%} {%- assign ck_meta = true -%}
+          <span class="vendor_wrapper">{{ 'products.product.product_vendor' | t }} <span class="vendor value" id="product-vendor{{call_cl}}">{{ pr_vendor | link_to_vendor }}</span></span>
+          {%- endif -%}
+          {%- if bk_stts.show_sku -%} {%- assign ck_meta = true -%}{%- if current_variant.sku != blank -%}{%-endif-%}
+          <span class="sku_wrapper">{{ 'products.product.product_sku' | t }} <span class="sku value cb{% if current_variant.sku == blank %} dn{% endif %}" id="pr_sku{{call_cl}}">{{current_variant.sku}}</span><span class="sku value{% if current_variant.sku != blank %} dn{% endif %}" id="pr_sku_na{{call_cl}}">{{ 'products.product.na' | t }}</span></span>
+          {%- endif -%}
+          {%- if bk_stts.show_barcode -%} {%- assign ck_meta = true -%}
+          <span class="bcode_wrapper">{{ 'products.product.product_barcode' | t }} <span class="barcode value cb{% if current_variant.barcode  == blank %} dn{% endif %}" id="pr_bcode{{call_cl}}">{{current_variant.barcode }}</span><span class="barcode value{% if current_variant.barcode  != blank %} dn{% endif %}" id="pr_bcode_na{{call_cl}}">{{ 'products.product.na' | t }}</span></span>
+          {%- endif -%}
+          {%- if bk_stts.show_available -%} {%- assign ck_meta = true -%}
+          <span class="available_wrapper">{{ 'products.product.available' | t }} <span class="available value"><span id="txt_vl_in{{call_cl}}" class="value_in cb{% if no_sold_out == false %} dn{% endif %}"><span class="js_in_stock {{classdn1}}">{{ 'products.product.in_stock' | t }}</span><span class="js_in_stock_pre_oder {{classdn2}}">{{ 'products.product.in_stock_pre_oder' | t }}</span></span><span id="txt_vl_out{{call_cl}}" class="value_out{% if no_sold_out %} dn{% endif %}">{{ 'products.product.outofstock' | t }}</span></span></span>
+          {%- endif -%}
+          {%- if product.collections.size > 0 and bk_stts.show_category_product -%} {%- assign ck_meta = true -%}
+          <span class="posted_in">{{ 'products.product.product_category' | t }}
+          {% for collection in product.collections -%}{{ collection.title | link_to: collection.url }}{%- if forloop.last == false -%}, {% endif -%}{%- endfor -%}
+          </span>
+          {%- endif -%}
+          {%- if pr_tags.size > 0 and bk_stts.show_tag_product and product.collections.size > 0 -%} {%- assign ck_meta = true -%}
+          <span class="tagged_as">{{ 'products.product.product_tag' | t }}
+           {% for tag in pr_tags -%}
+             {%- if tag contains 't4_' or tag contains 'badge_' %}{% continue %}{% endif -%}
+             <a href="{%- if collection != blank -%}{{ collection.url }}{%- else -%}{{ product.collections.first.url }}{%- endif -%}/{{ tag | handle }}">{{ tag | remove:'type ' | remove:'Type ' }}</a>{%- unless forloop.last -%}, {% endunless -%}
+           {%- endfor -%}
+          {%- endif -%}
+        {%- endcapture -%}
+        {%- if ck_meta -%}
+          <div class="product_meta" {{ block.shopify_attributes }}>{{- meta -}}</div>
+        {%- endif -%}
+
+      {%- when 'social' -%}
+        {%- if des_pr_layout == '2' and call_cl == '_ppr' or settings.social_pr == false %}{% continue %}{% endif -%}
+        <div class="social-share {{bk_stts.class}}" {{ block.shopify_attributes }}>
+          {%- if settings.share_source == '1' %}
+            {%- render 'social-sharing' -%}
+          {%- elsif settings.share_source == '3' %}
+            {% capture the_snippet_share %}
+                {% render  'ssw-widget-share-links' with 1 %}
+              {% endcapture %}
+            {% unless the_snippet_share contains 'Liquid error' %}
+              {{ the_snippet_share }}
+            {% endunless %}
+          {%- else -%}
+            <div class="nt-social nt__addthis addthis_inline_share_toolbox_icxz"></div>
+          {% endif %}
+        </div>
+      {%- when 'img' -%}
+        {% comment %}
+          <div>
+            {%- render 'contact_us_button' -%}
+          </div>
+        {% endcomment %}
+
+      {%- when 'img' -%}
+        <div id="trust_seal{{call_cl}}" class="pr_trust_seal {{bk_stts.al}}_md tc" {{ block.shopify_attributes }}>
+          {%- if bk_stts.mess -%}
+            <p class="mess_cd cb mb__10 fwm tu" style="font-size: {{bk_stts.size}}px">{{ bk_stts.mess }}</p>
+          {%- endif -%}
+          {%- assign image = bk_stts.image -%}
+          {%- if bk_stts.source == '1' and image != blank -%}
+            {%- assign img_url = image | img_url: '1x1' | replace: '_1x1.', '_{width}x.' -%}
+            <!-- icons image -->
+            <img
+              style="--max-w-img:{{image.width}}px;width: {% if call_cl == '_ppr' %}{{bk_stts.wimg}}{% else %}100{% endif %}%;height:auto;"
+              class="lazyloadt4s lz_op_ef img_tr_s1"
+              src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20{{image.width}}%20{{image.height}}%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E"
+              data-src="{{ img_url | image_url:'master' }}"
+              data-widths="[90, 120, 150, 180, 360, 480, 600, 750, 940, 1080, 1296]"
+              data-sizes="auto"
+              alt="{{image.alt}}"
+              width="{{image.width}}"
+              height="{{image.height}}"
+            >
+          {%- else -%}
+            {%- assign arr = bk_stts.svg | remove: ' ' | split: ',' -%}
+            <style>
+              .pr_trust_seal img {padding: 2.5px;height: {{bk_stts.height}}px;}
+            </style>
+            {%- for img in arr -%}
+              <img
+                class="lazyloadt4s img_tr_svg"
+                src="https://cdn.shopify.com/s/assets/payment_icons/generic-dfdcaf09b6731ca14dd7441354c0ad8bc934184eb15ae1fda6a6b9e307675485.svg"
+                data-src="{{ img | payment_type_img_url }}"
+                alt="{{img | replace:'_',' '}}"
+                width="100"
+                height="100"
+                <!--
+                Added
+                width
+                and
+                height
+                attributes
+                --
+              >
+              >
+            {%- endfor -%}
+          {%- endif -%}
+        </div>
+
+      {%- when 'countdown' -%}
+        {%- assign meta = pr_metafields_meta.countdown -%}
+        {%- if meta != blank -%}
+          {%- assign _meta = meta | remove: '/' | remove: ':' | remove: ' ' -%}
+
+          <div
+            id="nt_countdow{{call_cl}}_txt"
+            class="{{bk_stts.al}} cd_style_{{bk_stts.cd_style}}"
+            {{ block.shopify_attributes }}
+          >
+            {%- if bk_stts.mess != blank -%}
+              <p class="mess_cd cb mb__10 lh__1 dn fwm tu" style="font-size: {{bk_stts.size}}px">
+                {%- if bk_stts.icon != '1' -%}
+                  {%- if bk_stts.icon == '3' and bk_stts.img != blank -%}
+                    <img
+                      class="lazyloadt4s img_w25 w__100 mr__5 fading_{{bk_stts.fade}}"
+                      src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+                      data-src="{{ bk_stts.img | image_url: '50x' }}"
+                      alt="{{settings.img.alt | default:'stock kalles' }}"
+                      width="25"
+                      height="25"
+                    >
+                  {%- else -%}
+                    <i class="cd mr__5 fading_{{bk_stts.fade}} fs__20 las la-{{bk_stts.icon_name}}"></i>
+                  {%- endif -%}
+                {%- endif -%}
+                {{ bk_stts.mess }}
+              </p>
+            {%- endif -%}
+            <div
+              class="nt_countdow_page in_flex fl_between lh__1"
+              data-timezone="{{bk_stts.timezone}}"
+              data-loop="{{bk_stts.loop}}"
+              id="nt_countdow{{call_cl}}"
+              data-time="{{meta}}"
+              data-timej="{{_meta}}"
+            ></div>
+            <span class="day dn">{{ bk_stts.day }}</span><span class="hr dn">{{ bk_stts.hr }}</span
+            ><span class="min dn">{{ bk_stts.min }}</span><span class="sec dn">{{ bk_stts.sec }}</span>
+          </div>
+
+        {%- elsif bk_stts.stock_time != blank or pr_metafields_meta.countdown_day != blank -%}
+          {%- if bk_stts.source == '2' -%}
+            {%- unless pr_tags contains 'has_stock_countdown' -%}{%- continue -%}{%- endunless -%}
+          {%- endif -%}
+          <div id="nt_countdow{{call_cl}}_txt" class="{{bk_stts.al}} cd_style_{{bk_stts.cd_style}}">
+            {%- if bk_stts.mess != blank -%}
+              <p class="mess_cd cb mb__10 lh__1 dn fwm tu" style="font-size: {{bk_stts.size}}px">
+                {%- if bk_stts.icon != '1' -%}
+                  {%- if bk_stts.icon == '3' and bk_stts.img != blank -%}
+                    <img
+                      class="lazyloadt4s img_w25 w__100 mr__5 fading_{{bk_stts.fade}}"
+                      src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+                      data-src="{{ bk_stts.img | image_url: '50x' }}"
+                      alt="{{settings.img.alt | default:'stock kalles' }}"
+                      width="25"
+                      height="25"
+                    >
+                  {%- else -%}
+                    <i class="cd mr__5 fading_{{bk_stts.fade}} fs__20 las la-{{bk_stts.icon_name}}"></i>
+                  {%- endif -%}
+                {%- endif -%}
+                {{ bk_stts.mess }}
+              </p>
+            {%- endif -%}
+            <div
+              class="nt_countdow_page nt_loop in_flex fl_between lh__1"
+              data-timezone="{{bk_stts.timezone}}"
+              data-loop="{{bk_stts.loop}}"
+              id="nt_countdow{{call_cl}}"
+              data-time="{{ pr_metafields_meta.countdown_day | default:bk_stts.stock_time | json }}"
+            ></div>
+            <span class="day dn">{{ bk_stts.day }}</span><span class="hr dn">{{ bk_stts.hr }}</span
+            ><span class="min dn">{{ bk_stts.min }}</span><span class="sec dn">{{ bk_stts.sec }}</span>
+          </div>
+        {%- endif -%}
+
+      {%- when 'stock' -%}
+        {%- if bk_stts.mess == blank or no_sold_out == false -%}{%- continue -%}{%- endif -%}
+        {%- assign arr = bk_stts.mess | split: '[stock_number]' -%}
+        <div
+          id="nt_stock{{call_cl}}"
+          {{ block.shopify_attributes }}
+          class="nt_stock_page {{bk_stts.al}}"
+          data-type="ATC{% if bk_stts.reduce %}_NONE{% endif %}"
+          data-cur="{{inventory_quantity |default:0}}"
+          data-prid="{{pid}}"
+          data-st="{{bk_stts.st}}"
+          data-qty="{{bk_stts.qty}}"
+          data-total="{{bk_stts.total_items}}"
+          data-min="{{bk_stts.stock_from}}"
+          data-max="{{bk_stts.stock_to}}"
+          data-bgprocess="{{bk_stts.stock_bg_process}}"
+          data-bgten="{{bk_stts.bgten}}"
+        >
+          <p class="message dn cb mb__10 lh__1 fwm" style="font-size:{{bk_stts.size}}px">
+            {%- if bk_stts.icon != '1' -%}
+              {%- if bk_stts.icon == '3' and bk_stts.img != blank -%}
+                <img
+                  class="lazyloadt4s img_w25 w__100 mr__5 fading_{{bk_stts.fade}}"
+                  src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+                  data-src="{{ bk_stts.img | img_url: '50x' }}"
+                  alt="{{settings.img.alt | default:'stock kalles' }}"
+                >
+              {%- else -%}
+                <i class="cd mr__5 fading_{{bk_stts.fade}} fs__20 las la-{{bk_stts.icon_name}}"></i>
+              {%- endif -%}
+            {%- endif -%}
+            {{ arr[0] }}
+            <span class="count"></span> {{ arr[1] }}
+          </p>
+          {%- if bk_stts.progress -%}
+            <div
+              class="progressbar progress_bar pr oh dn"
+              style="display:none;background-color:{{bk_stts.stock_bg}};width:{{bk_stts.wbar}}%"
+            >
+              <div style="background-color:{{bk_stts.stock_bg_process}};width: 100%;"></div>
+            </div>
+          {%- endif -%}
+        </div>
+
+      {%- when 'time' -%}
+        {%- if bk_stts.text == blank -%}{%- continue -%}{%- endif -%}
+        <div
+          id="counter{{call_cl}}"
+          class="pr_counter dn cd"
+          {{ block.shopify_attributes }}
+          data-min="{{bk_stts.min}}"
+          data-max="{{bk_stts.max}}"
+          data-interval="{{bk_stts.time}}000"
+        >
+          {%- if bk_stts.icon != '1' -%}
+            {%- if bk_stts.icon == '3' and bk_stts.img != blank -%}
+              <img
+                class="lazyloadt4s img_w25 w__100 mr__5 fading_{{bk_stts.fade}}"
+                src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+                data-src="{{ bk_stts.img | img_url: '50x' }}"
+                alt="{{settings.img.alt | default:'time kalles' }}"
+              >
+            {%- else -%}
+              <i class="cd mr__5 fading_{{bk_stts.fade}} fs__20 las la-{{bk_stts.icon_name}}"></i>
+            {%- endif -%}
+          {%- endif -%}
+          {{ bk_stts.text | replace: '[count]', '<span class="count clc fwm cd"></span>' }}
+        </div>
+
+      {%- when 'sold' -%}
+        {%- if bk_stts.text == blank or no_sold_out == false -%}{%- continue -%}{%- endif -%}
+        <div
+          id="sold{{call_cl}}"
+          {{ block.shopify_attributes }}
+          data-time="120000"
+          data-id="{{product.id}}"
+          class="pr_flash_sold cb dn"
+          data-mins="{{bk_stts.mins}}"
+          data-maxs="{{bk_stts.maxs}}"
+          data-mint="{{bk_stts.mint}}"
+          data-maxt="{{bk_stts.maxt}}"
+        >
+          {%- if bk_stts.icon != '1' -%}
+            {%- if bk_stts.icon == '3' and bk_stts.img != blank -%}
+              <img
+                class="lazyloadt4s img_w25 w__100 mr__5 fading_{{bk_stts.fade}}"
+                src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+                data-src="{{ bk_stts.img | img_url: '50x' }}"
+                alt="{{settings.img.alt | default:'sold kalles' }}"
+              >
+            {%- else -%}
+              <i class="cd mr__5 fading_{{bk_stts.fade}} fs__20 las la-{{bk_stts.icon_name}}"></i>
+            {%- endif -%}
+          {%- endif -%}
+          {{
+            bk_stts.text
+            | replace: '[sold]', '<span class="nt_pr_sold clc fwm"></span>'
+            | replace: '[hour]', '<span class="nt_pr_hrs clc fwm"></span>'
+          }}
+        </div>
+
+        {%- comment -%}
+          {%- when 'free' -%}
+            <div id="ship{{call_cl}}" class="pr_ship_text dn cb" data-ship="{{ country_option_tags  | strip_html | strip_newlines }}">
+              {%- if bk_stts.icon == '2' or bk_stts.icon == '3' -%}
+                <span class="fading_{{bk_stts.fade}} fs__25 mr__5">{%- if bk_stts.icon == '3' and bk_stts.img != blank -%}<img class="lazyloadt4s" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ bk_stts.img | img_url: '30x' }}" alt="{{settings.img.alt | default:'fire sale' }}">{%- else -%}<i class="las la-{{bk_stts.icon_name}}"></i>{%- endif -%}</span>
+              {%- endif -%}
+              <span class="has_ship">Free Shipping For Over <span class="clc"><span class="money">$100</span></span> to</span><span class="no_ship">This item no ship to</span> <span class="country_user txt_under in_flex al_center flagst4 flagst4-smn lazyloadt4s"></span>
+            </div>
+        {%- endcomment -%}
+
+        {%- comment %}Free Shipping For Over [money] to [country]{%- endcomment %}
+        {%- comment %}This item no ship to [country]{%- endcomment %}
+
+      {%- when 'order' -%}
+        {% unless no_sold_out %}{% continue %}{% endunless -%}
+        {% if ck_preoder and default and bk_stts.hide_pre %}{% continue %}{% endif -%}
+        <div
+          id="delivery{{call_cl}}"
+          {{ block.shopify_attributes }}
+          class="prt_delivery dn cd"
+          data-timezone="false"
+          data-frm="{{bk_stts.frm}}"
+          data-mode="{{bk_stts.mode}}"
+          data-cut="{{bk_stts.cut}}"
+          data-ds="{{pr_metafields_meta.estimateStartDate | default:bk_stts.ds}}"
+          data-de="{{pr_metafields_meta.estimateEndDate | default:bk_stts.de}}"
+          data-time="{{bk_stts.time}}"
+          data-hidepre="{{bk_stts.hide_pre}}"
+        >
+          {%- if bk_stts.icon == '2' or bk_stts.icon == '3' -%}
+            {%- if bk_stts.icon == '3' and bk_stts.img != blank -%}
+              <img
+                class="lazyloadt4s img_w25 w__100 fading_{{bk_stts.fade}} mr__5"
+                src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+                data-src="{{ bk_stts.img | img_url: '50x' }}"
+                alt="{{bk_stts.img.alt | default:'kalles sale' }}"
+              >
+            {%- else -%}
+              <i class="las la-{{bk_stts.icon_name}} fading_{{bk_stts.fade}} fs__20 mr__5"></i>
+            {%- endif -%}
+          {%- endif -%}
+          {{
+            bk_stts.txt
+            | replace: '[hour]', '<span class="h_delivery clc"></span>'
+            | replace: '[date_start]', '<span class="start_delivery fwm txt_under"></span>'
+            | replace: '[date_end]', '<span class="end_delivery fwm txt_under"></span>'
+          }}
+          <span class="dn hr">{{ bk_stts.hr }}</span><span class="dn min">{{ bk_stts.min }}</span>
+        </div>
+
+      {%- when 'html' -%}
+        {%- if bk_stts.page == blank %}{% continue %}{% endif -%}
+        <div class="custom_{{block.id}}" {{ block.shopify_attributes }}>{{ pages[bk_stts.page].content }}</div>
+
+      {%- when 'text' -%}
+        {% if bk_stts.text == blank %}{% continue %}{% endif -%}
+        <div class="richtext_{{block.id}}" {{ block.shopify_attributes }}>{{ bk_stts.text }}</div>
+
+      {%- when 'tab_des' -%}
+        <div
+          class="sp-block-tab sp-tab des_style_2{% if ck_tab %} first_tab_sp active{% assign ck_tab = false %}{% else %} dn{% endif %}"
+          data-id-dest4s
+          id="tab_{{block.id}}_{{ section.id }}"
+          {{ block.shopify_attributes }}
+        >
+          <div class="js_ck_view"></div>
+          <div class="heading bgbl dn">
+            <a class="tab-heading flex al_center fl_between pr cd chp fwm" href="#tab_{{block.id}}_{{ section.id }}"
+              ><span class="txt_h_tab">{{ bk_stts.title }}</span><span class="nav_link_icon ml__5"></span
+            ></a>
+          </div>
+          <div class="sp-tab-content rtet4">{{- product.description -}}</div>
+        </div>
+
+      {%- when 'tab_rivui' -%}
+        <div
+          class="sp-block-tab sp-tab des_style_2{% if ck_tab %} first_tab_sp vactive{% assign ck_tab = false %}{% else %} dn{% endif %}"
+          data-id-reviewt4s
+          id="tab_{{block.id}}_{{ section.id }}"
+          {{ block.shopify_attributes }}
+        >
+          <div class="js_ck_view"></div>
+          <div class="heading bgbl dn">
+            <a class="tab-heading flex al_center fl_between pr cd chp fwm" href="#tab_{{block.id}}_{{ section.id }}"
+              ><span class="txt_h_tab">{{ bk_stts.title }}</span><span class="nav_link_icon ml__5"></span
+            ></a>
+          </div>
+          <div class="sp-tab-content">
+            {%- case settings.app_review -%}
+              {%- when '1' -%}
+                <div id="shopify-product-reviews" data-id="{{pid}}">{{ product.metafields.spr.reviews }}</div>
+              {%- when '2' -%}
+                <div class="lt-block-reviews">
+                  <ryviu-widget
+                    handle="{{product.handle}}"
+                    title_product="{{product.title}}"
+                    total_meta="{{ product.metafields.ryviu.r_count }}"
+                    image_product="{{ product.featured_image.src | img_url: '800x' }}"
+                  ></ryviu-widget>
+                </div>
+              {%- when '3' -%}
+                <div id="shopify-ali-review" product-id="{{ pid }}">
+                  {{ shop.metafields.review_collector.review_code }}
+                </div>
+              {%- when '4' -%}
+                <div id="looxReviews" data-product-id="{{pid}}" class="loox-reviews-default">
+                  {{ product.metafields.loox.reviews }}
+                </div>
+              {%- when '5' -%}
+                {%- capture the_snippet_reviews %}{% render 'socialshopwave-widget-recommends' with 1 %}{% endcapture -%}
+                {%- unless the_snippet_reviews contains 'Liquid error' %}{{ the_snippet_reviews }}{% endunless -%}
+              {%- else -%}
+                <div class="star-rating review_widget_other">{{ bk_stts.review_liquid }}</div>
+            {%- endcase -%}
+          </div>
+        </div>
+
+      {%- when 'tab' -%}
+        {%- assign tab_content = bk_stts.content | default: bk_stts.page.content -%}
+        {%- if bk_stts.title == blank or tab_content == blank %}{% continue %}{% endif -%}
+        <div
+          class="sp-block-tab sp-tab des_style_2{% if ck_tab %} first_tab_sp active{% assign ck_tab = false %}{% else %} dn{% endif %}"
+          id="tab_{{block.id}}_{{ section.id }}"
+          {{ block.shopify_attributes }}
+        >
+          <div class="js_ck_view"></div>
+          <div class="heading bgbl dn">
+            <a class="tab-heading flex al_center fl_between pr cd chp fwm" href="#tab_{{block.id}}_{{ section.id }}"
+              ><span class="txt_h_tab">
+                <!-- {{bk_stts.title}} -->
+                <!-- custom code -->
+                <p style="margin:0px;">
+                  <img
+                    src="https://cdn-icons-png.flaticon.com/512/709/709790.png"
+                    style="height:25px;float:left;margin-right:10px;padding-bottom: 4px;"
+                    alt="Calendar Icon"
+                    width="25"
+                    height="25"
+                    <!--
+                    Added
+                    width
+                    and
+                    height
+                    attributes
+                    --
+                  >
+                  > Get it between <strong><span id="fromDate"></span> - <span id="toDate"></span></strong>
+                </p>
+                <script src="//cdnjs.cloudflare.com/ajax/libs/datejs/1.0/date.min.js" defer></script>
+                <script>
+                  var fromDate = Date.today().addDays(5);
+                  if (fromDate.is().saturday() || fromDate.is().sunday()) {
+                    fromDate = fromDate.next().monday();
+                  }
+                  var toDate = Date.today().addDays(10);
+                  if (toDate.is().saturday() || toDate.is().sunday()) {
+                    toDate = toDate.next().monday();
+                  }
+                  document.getElementById('fromDate').innerHTML = fromDate.toString('dddd MMMM dS');
+                  document.getElementById('toDate').innerHTML = toDate.toString('dddd MMMM dS');
+                </script>
+                <!-- end custom code --></span
+              ><span class="nav_link_icon ml__5"></span
+            ></a>
+          </div>
+          <div class="sp-tab-content">
+            {{ bk_stts.content }}
+            {{ bk_stts.page.content }}
+          </div>
+        </div>
+
+        {%- comment -%}
+          {%- when 'metafield' -%}
+            {%- if pr_metafields_meta.option -%}{%- continue -%}{%- endif -%}
+            <div class="meta_{{block.id}}">{{pr_metafields_meta.option}}</div>
+        {%- endcomment -%}
+    {%- endcase -%}
+  {%- endfor -%}
+  {%- if call_cl == '_qv' -%}
+    <a href="{{product.url | within: collection}}" class="btn fwsb detail_link">
+      {{- 'products.product.product_view_details' | t }}
+      <i class="facl facl-right"></i
+    ></a>
+  {%- endif -%}
+</div>
+
+<script>
+  var productId = {{ product.id | json }};
+  console.log(productId);
+</script>

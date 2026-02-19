@@ -1,0 +1,58 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "heading": {
+      "type": "pages_heading",
+      "blocks": {
+        "89b1a94e-2cf5-4075-a6af-0969fbaeae2c": {
+          "type": "1",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "89b1a94e-2cf5-4075-a6af-0969fbaeae2c"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/main-background-banner.jpg",
+        "parallax": false,
+        "color": "#000000",
+        "overlay": 54,
+        "padding": 50,
+        "paddingmb": 50,
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "bg_att": "scroll"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "6c726dcd-3859-471c-9f10-9810e80437d5": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% comment %}\nThis script includes a front end form with radio box input fields for the type of heating system currently used and the preferred choice for a new heating system, as well as input fields for the size of the building to heat in square feet and the current annual cost for heating the building.\n{% endcomment %}",
+        "layout": "nt_full",
+        "cl_bg": "#fff",
+        "mg": "50px,,20px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "heading",
+    "main",
+    "6c726dcd-3859-471c-9f10-9810e80437d5"
+  ]
+}

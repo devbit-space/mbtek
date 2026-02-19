@@ -1,0 +1,309 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "heading": {
+      "type": "faq_heading",
+      "blocks": {
+        "89b1a94e-2cf5-4075-a6af-0969fbaeae2c": {
+          "type": "1",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "89b1a94e-2cf5-4075-a6af-0969fbaeae2c"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/main-background-banner.jpg",
+        "parallax": false,
+        "color": "#000000",
+        "overlay": 54,
+        "padding": 50,
+        "paddingmb": 50,
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "bg_att": "scroll"
+      }
+    },
+    "main": {
+      "type": "faqs",
+      "blocks": {
+        "f7ff8d5e-f547-430f-8671-7ef8bad7bdc2": {
+          "type": "faq",
+          "settings": {
+            "title": "What payment methods do you accept?",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus sed eros congue, eleifend ipsum vitae, cursus massa. Vivamus imperdiet luctus lorem. <\/p>"
+          }
+        },
+        "59efe333-5b8f-4e46-bb31-7c16b8c0499a": {
+          "type": "faq",
+          "settings": {
+            "title": "Which currency will I be charged in?",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus sed eros congue, eleifend ipsum vitae, cursus massa. Vivamus imperdiet luctus lorem. <\/p>"
+          }
+        },
+        "f4323346-1078-44b3-a643-637a13861126": {
+          "type": "faq",
+          "settings": {
+            "title": "How Bank Transfer payment works?",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus sed eros congue, eleifend ipsum vitae, cursus massa. Vivamus imperdiet luctus lorem. <\/p>"
+          }
+        },
+        "b8e7f0e1-b646-4f18-93f3-6aa6adf17635": {
+          "type": "faq",
+          "settings": {
+            "title": "Do you offer financing?",
+            "content": "<p>Yes we do! We partnered with BreadPay™. <a href=\"\/pages\/financing-with-breadpay™\" title=\"Financing with BreadPay™\">Get more info about it here<\/a> <\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "f7ff8d5e-f547-430f-8671-7ef8bad7bdc2",
+        "59efe333-5b8f-4e46-bb31-7c16b8c0499a",
+        "f4323346-1078-44b3-a643-637a13861126",
+        "b8e7f0e1-b646-4f18-93f3-6aa6adf17635"
+      ],
+      "disabled": true,
+      "settings": {
+        "auto": true
+      }
+    },
+    "16544556019584c143": {
+      "type": "faq",
+      "blocks": {
+        "165445560101fa8814-0": {
+          "type": "faq",
+          "settings": {
+            "title": "Where do you ship?",
+            "content": "<p><strong>United States, Canada, Central and South America<\/strong><\/p>"
+          }
+        },
+        "165445560101fa8814-1": {
+          "type": "faq",
+          "settings": {
+            "title": "How long does it take to ship my order?",
+            "content": "<p><strong>For product in stock and small accessorie items, we ship next business day. <br\/><br\/>For heating\/cooling units, the date of availability is displayed directly on the product page. <\/strong><\/p>"
+          }
+        },
+        "165445560101fa8814-2": {
+          "type": "faq",
+          "disabled": true,
+          "settings": {
+            "title": "Do you offer free shipping?",
+            "content": "<p><strong>Yes! We offer free shipping on our accessories other than our main Boiler\/Heat Pumps units (items under 50 lbs). We ship UPS Standard with tracking number.<\/strong><\/p>"
+          }
+        },
+        "165445560101fa8814-3": {
+          "type": "faq",
+          "settings": {
+            "title": "How can I track my package?",
+            "content": "<p><strong>Our heavy units (boilers and HVAC systems) are sent by truck carriers. We provide departure time and approx. arrival day. For smaller accessories (pump, valves, replacement parts, etc.), you will be provided with a tracking number.<\/strong><\/p>"
+          }
+        },
+        "165445560101fa8814-5": {
+          "type": "faq",
+          "settings": {
+            "title": "Will I pay importation taxes for shipping in Canada?",
+            "content": "<p><strong>No. The price you pay at checkout will be the final and only price you'll have to pay.<\/strong><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "165445560101fa8814-0",
+        "165445560101fa8814-1",
+        "165445560101fa8814-2",
+        "165445560101fa8814-3",
+        "165445560101fa8814-5"
+      ],
+      "settings": {
+        "title": "SHIPPING",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "faq_des": "1",
+        "active_first": true,
+        "use_pr": false,
+        "layout": "nt_boxed",
+        "cl_bg": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "section_bg_color": "#f5f5f5",
+        "tt_cl": "#000000",
+        "hd_bg": "#ededed",
+        "hd_cl": "#222222",
+        "hd_bg_atc": "#ededed",
+        "hd_cl_atc": "#000000",
+        "btn_bg": "#878787",
+        "btn_cl": "#ffffff",
+        "btn_bg_atc": "#000000",
+        "btn_cl_atc": "#ffffff",
+        "ct_bg": "#ffffff",
+        "ct_cl": "#222222",
+        "bd_cl": "#f5f5f5",
+        "mg": "",
+        "pd": "100px,,,",
+        "mg_mb": "",
+        "pd_mb": "50px,,50px,"
+      }
+    },
+    "1654473081e5ca1868": {
+      "type": "faq",
+      "blocks": {
+        "165447308146e1bf62-0": {
+          "type": "faq",
+          "settings": {
+            "title": "What payment methods do you accept?",
+            "content": "<p><strong>We accept Paypal, Google Pay, Apple Pay, Shop Pay, credit cards, Online Debit and Bank Wire. <\/strong><\/p>"
+          }
+        },
+        "8c8983ee-2f4a-4833-82a0-40468193b714": {
+          "type": "faq",
+          "settings": {
+            "title": "Do you offer financing?",
+            "content": "<p>Yes we do! We partnered with BreadPay™. <a href=\"\/pages\/financing-with-breadpay™\" title=\"Financing with BreadPay™\">Get more info about it here<\/a> <\/p>"
+          }
+        },
+        "165447308146e1bf62-1": {
+          "type": "faq",
+          "settings": {
+            "title": "Which currency will I be charged in?",
+            "content": "<p>All charges are billed in USD. If the content of your cart is displayed in CAD, the checkout will use USD at the most current exchange rate.<\/p>"
+          }
+        },
+        "d31e3f86-e07e-4774-8be6-235edb434aeb": {
+          "type": "faq",
+          "settings": {
+            "title": "How can I save 2% instantly?",
+            "content": "<p><strong>Keep your money in your pocket: By using online debit or bank wire you save our credit card processing fees.<\/strong><\/p>"
+          }
+        },
+        "165447308146e1bf62-2": {
+          "type": "faq",
+          "settings": {
+            "title": "How do you process Online Debit and Bank Wire?",
+            "content": "<p><strong>Exactly the way we do other type of payment. The only difference is that we wait to receive your funds before processing your order.<\/strong><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "165447308146e1bf62-0",
+        "8c8983ee-2f4a-4833-82a0-40468193b714",
+        "165447308146e1bf62-1",
+        "d31e3f86-e07e-4774-8be6-235edb434aeb",
+        "165447308146e1bf62-2"
+      ],
+      "settings": {
+        "title": "PAYMENT",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "faq_des": "1",
+        "active_first": false,
+        "use_pr": false,
+        "layout": "nt_boxed",
+        "cl_bg": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "section_bg_color": "#f5f5f5",
+        "tt_cl": "#000000",
+        "hd_bg": "#ededed",
+        "hd_cl": "#222222",
+        "hd_bg_atc": "#ededed",
+        "hd_cl_atc": "#000000",
+        "btn_bg": "#878787",
+        "btn_cl": "#ffffff",
+        "btn_bg_atc": "#000000",
+        "btn_cl_atc": "#ffffff",
+        "ct_bg": "#ffffff",
+        "ct_cl": "#222222",
+        "bd_cl": "#f5f5f5",
+        "mg": "",
+        "pd": "50px,,,",
+        "mg_mb": "",
+        "pd_mb": "50px,,50px,"
+      }
+    },
+    "16544747261d77abff": {
+      "type": "faq",
+      "blocks": {
+        "16544747261fff065f-0": {
+          "type": "faq",
+          "settings": {
+            "title": "What is the warranty on my item?",
+            "content": "<p><strong>All solid fuel boilers comes with a 10 years warranty on welds while our heat pump units have a warranty of 5 years on compressor.<\/strong><\/p>"
+          }
+        },
+        "16544747261fff065f-1": {
+          "type": "faq",
+          "settings": {
+            "title": "Do you offer refund ?",
+            "content": "<p><strong>Please refer to our <\/strong><a href=\"\/pages\/refund-policy\" target=\"_blank\" title=\"Refund Policy\"><strong>Refund Policy<\/strong><\/a><strong> page.<\/strong><\/p>"
+          }
+        },
+        "16544747261fff065f-2": {
+          "type": "faq",
+          "settings": {
+            "title": "What if my items arrived broken ?",
+            "content": "<p><strong>If something happened during the transport, please call us immediatly on reception and we will sort things out.<\/strong><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "16544747261fff065f-0",
+        "16544747261fff065f-1",
+        "16544747261fff065f-2"
+      ],
+      "settings": {
+        "title": "WARRANTY \/ RETURNS",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "faq_des": "1",
+        "active_first": false,
+        "use_pr": false,
+        "layout": "nt_boxed",
+        "cl_bg": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 0,
+        "section_bg_color": "#878787",
+        "tt_cl": "#000000",
+        "hd_bg": "#ededed",
+        "hd_cl": "#222222",
+        "hd_bg_atc": "#ededed",
+        "hd_cl_atc": "#1a1a1a",
+        "btn_bg": "#878787",
+        "btn_cl": "#ffffff",
+        "btn_bg_atc": "#333333",
+        "btn_cl_atc": "#ffffff",
+        "ct_bg": "#ffffff",
+        "ct_cl": "#222222",
+        "bd_cl": "#f5f5f5",
+        "mg": "",
+        "pd": "50px,,100px,",
+        "mg_mb": "",
+        "pd_mb": "50px,,50px,"
+      }
+    }
+  },
+  "order": [
+    "heading",
+    "main",
+    "16544556019584c143",
+    "1654473081e5ca1868",
+    "16544747261d77abff"
+  ]
+}

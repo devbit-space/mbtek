@@ -1,0 +1,247 @@
+            {% assign ecom_root_url = routes.root_url %}
+            {% if ecom_root_url != '/'%}
+                {% assign ecom_root_url = routes.root_url | append: '/' %}
+            {% endif %}
+        <link rel="stylesheet" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.0.1" />{%capture section_id %}ecom-u{% endcapture%}{% if section and section_id == section.id and headless != true %}
+{{ content_for_header }}
+{% render 'ecom_header', ECOM_THEME: true %}{% endif %}<link href="https://fonts.googleapis.com/css?family=Jost:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/>
+{{'ecom-62cec123c515aa4996072222.css'  | asset_url | stylesheet_tag }}
+<script type="text/javascript" id="ecom-page-info">
+                    window.EComposer = window.EComposer || {};
+                    window.EComposer.TEMPLATE_ID="62cec123c515aa4996072222";
+                    window.EComposer.TEMPLATE = {"template_id":"62cec123c515aa4996072222","title":"TEST","type":"product","slug":"ecom-u","plan_id":1};
+            </script>
+{% render "ecom_template_product_before", product:product %}<div class="ecom-builder" id="ecom-u"><div class="ecom-sections">
+                    {% comment %}
+                        // Reactive
+                        * this.data.settings.product
+                    {% endcomment  %}
+                    {% liquid
+                        if request.page_type != 'product' or product == blank
+                            assign selected_product = ''
+                            if selected_product == blank or selected_product == '' or all_products[selected_product] == blank
+                                assign product = collections['all'].products.first
+                            else
+                                assign product = all_products[selected_product]
+                                if product.id == blank
+                                    assign product = collections['all'].products.last
+                                endif
+                            endif
+                        endif
+                    %}
+                    {%- if product != blank -%}
+                        {%- form 'product', product,class: "ecom-product-form ecom-product-form--single ecom-click", product_id: product.id, data-product_id: product.id,data-product-id: product.id, data-handle: product.handle-%}
+
+                 <section class="ecom-row ecom-core ecom-section ecom-6r009sd1" data-id="ecom-6r009sd1" style="z-index: 0;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-2zyq37w4"><div class="core__column--wrapper"><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-cq7znebz" data-core-is="group"><div class="ecom-core ecom-group core__block ecom-07766od5"><div class="core__group--wrapper tabs__wrapper ecom__element ecom__tabs tabs__wrapper--horizontal" data-r="" style=""><div class="tabs__navs tabs__navs--horizontal"><div class="tabs__navs--items"><div class="ecom-items tabs__nav ecom-item-active" data-target=""><!----><h3 class="tabs_nav--text ecom-items--text">Tab Content 1</h3></div><div class="ecom-items tabs__nav" data-target=""><!----><h3 class="tabs_nav--text ecom-items--text">Tab Content 2</h3></div><div class="ecom-items tabs__nav" data-target=""><!----><h3 class="tabs_nav--text ecom-items--text">Tab Content 3</h3></div></div></div><div class="core__group--items"><div id="" class="core__group--item tab__item ecom-item-active" data-id="ecom-v1x3bc4g"><div class="core__group--body tabs__body"><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-3f0wazp3" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" deep="1"><h3 class="ecom__heading">{{ 'sections.ecom-u.s001p0f4fDf2l2cr00br22dwui_3f0wazp3_html' | t }}</h3></div><!----></div><div class="ecom-block ecom-core core__block elmspace ecom-7eo00lsu" data-core-is="block"><div class="ecom__element ecom-element element__text" deep="1"><div class="text-content ecom-html has-drop-cap-view-default">{{ 'sections.ecom-u.IialeftarwbdbtrcoapwlailTpouLIitihamndolaotuhchmil_7eo00lsu_html' | t }}</div></div><!----></div></div></div></div></div><div id="" class="core__group--item tab__item" data-id="ecom-ugg021nm"><div class="core__group--body tabs__body"><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-26glilgx" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" deep="1"><h3 class="ecom__heading">{{ 'sections.ecom-u.s001p0f4fDf2l2cr00br22dicf_26glilgx_html' | t }}</h3></div><!----></div><div class="ecom-block ecom-core core__block elmspace ecom-y742icuz" data-core-is="block"><div class="ecom__element ecom-element element__text" deep="1"><div class="text-content ecom-html has-drop-cap-view-default">{{ 'sections.ecom-u.CtpbLIinsrtIhriapocLlf4Bmio2yoRMaLpaHCiVluootmoLwc_y742icuz_html' | t }}</div></div><!----></div></div></div></div></div><div id="" class="core__group--item tab__item" data-id="ecom-pm2f5g0l"><div class="core__group--body tabs__body"><div class="core__blocks" index="2"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-ylbfx9ii" data-core-is="block"><div class="ecom__element ecom-element element__text" deep="1"><div class="text-content ecom-html has-drop-cap-view-default">{{ 'sections.ecom-u.LIisdtotpatiLIhbtisdtest1LIisdtotpatiLIhbtisdtest1_ylbfx9ii_html' | t }}</div></div><!----></div></div></div></div></div></div></div></div></div><div class="ecom-block ecom-core core__block elmspace ecom-l8077rip" data-core-is="group"><div class="ecom-core ecom-group core__block ecom-85p6renk"><div class="core__group--wrapper ecom-accordion__wrapper ecom-flex ecom-column ecom-w__full ecom__element ecom__accordion" data-r="" style=""><div class="core__group--items"><div id="" class="core__group--item ecom-accordion__item ecom-item-active" data-id="ecom-whxweh0e"><div class="ecom-accordion__title ecom-flex ecom-w__full ecom-al_center ecom-items ecom-item-active"><div class="ecom-accordion_nav--icon ecom-items--icon" style="order: 1;"><svg version="1.1" id="lni_lni-plus" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 64 64" style="enable-background:new 0 0 64 64;" xml:space="preserve" fill="currentColor">
+<path d="M61,30.3H33.8V3c0-1-0.8-1.8-1.8-1.8S30.3,2,30.3,3v27.3H3c-1,0-1.8,0.8-1.8,1.8S2,33.8,3,33.8h27.3V61c0,1,0.8,1.8,1.8,1.8
+	s1.8-0.8,1.8-1.8V33.8H61c1,0,1.8-0.8,1.8-1.8S62,30.3,61,30.3z"></path>
+</svg></div><div class="ecom-accordion_nav--icon ecom-items--icon ecom-items-icon-active" style="order: 1;"><svg version="1.1" id="lni_lni-minus" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 64 64" style="enable-background:new 0 0 64 64;" xml:space="preserve" fill="currentColor">
+<g>
+	<path d="M61,33.8H3c-1,0-1.8-0.8-1.8-1.8c0-1,0.8-1.8,1.8-1.8h58c1,0,1.8,0.8,1.8,1.8C62.8,33,62,33.8,61,33.8z"></path>
+</g>
+</svg></div><h3 class="ecom-accordion__title-text ecom-items--text">Description</h3></div><div class="core__group--body ecom-accordion__body"><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-e49yo979" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-jnv6bo63" data-id="ecom-jnv6bo63" style="z-index: 0;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first ecom-smcbwflv"><div class="core__column--wrapper"><div class="core__blocks" index="0"></div></div></div><div class="ecom-column ecom-core core__column--last ecom-bwnirre0"><div class="core__column--wrapper"><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-i07tmfe1" data-core-is="block"><div class="ecom-element ecom-product-single ecom-product-single__description" deep="2"><div class="ecom-product-single__description-wrapper"><div class="ecom-product-single__description-container" data-show-type="full"><div class="ecom-product-single__description--paragraph"><div>{{product.description | strip_html }}</div><!----></div><!----></div></div></div><!----></div></div></div></div></div></div></div></div></div></div></div></div><div id="" class="core__group--item ecom-accordion__item" data-id="ecom-yir8h4zb"><div class="ecom-accordion__title ecom-flex ecom-w__full ecom-al_center ecom-items"><div class="ecom-accordion_nav--icon ecom-items--icon" style="order: 1;"><svg version="1.1" id="lni_lni-plus" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 64 64" style="enable-background:new 0 0 64 64;" xml:space="preserve" fill="currentColor">
+<path d="M61,30.3H33.8V3c0-1-0.8-1.8-1.8-1.8S30.3,2,30.3,3v27.3H3c-1,0-1.8,0.8-1.8,1.8S2,33.8,3,33.8h27.3V61c0,1,0.8,1.8,1.8,1.8
+	s1.8-0.8,1.8-1.8V33.8H61c1,0,1.8-0.8,1.8-1.8S62,30.3,61,30.3z"></path>
+</svg></div><div class="ecom-accordion_nav--icon ecom-items--icon ecom-items-icon-active" style="order: 1;"><svg version="1.1" id="lni_lni-minus" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 64 64" style="enable-background:new 0 0 64 64;" xml:space="preserve" fill="currentColor">
+<g>
+	<path d="M61,33.8H3c-1,0-1.8-0.8-1.8-1.8c0-1,0.8-1.8,1.8-1.8h58c1,0,1.8,0.8,1.8,1.8C62.8,33,62,33.8,61,33.8z"></path>
+</g>
+</svg></div><h3 class="ecom-accordion__title-text ecom-items--text">Reviews</h3></div><div class="core__group--body ecom-accordion__body"><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-vsrr29aq" data-core-is="block"><div class="ecom-element ecom-product-single ecom-product-single__review" deep="1"><div class="ecom-product-single__review-wrapper" data-review-platform="{%- assign review_platform = shop.metafields.ecomposer.app_review.value -%}{{review_platform}}"><div class="ecom-product-single__review-container">
+                        {%- if review_platform -%}
+                            {%- case review_platform -%}
+                                {%- when 'none' -%}
+                                {%- when 'ali-reviews' -%}
+                                    <div id="shopify-ali-review" product-id="{{ product.id }}"> {{- shop.metafields.review_collector.review_code -}}</div>
+                                {%- when 'judgeme' -%}
+                                    {%- render 'judgeme_widgets', widget_type: 'judgeme_review_widget', concierge_install: true, product: product -%}
+                                {%- when 'product-reviews-addon' -%}
+                                    <div id="stamped-main-widget"
+                                        data-widget-style="standard"
+                                        data-product-id="{{ product.id }}"
+                                        data-name="{{ product.title | escape }}"
+                                        data-url="{{ shop.url }}{{ product.url }}"
+                                        data-image-url="{{ product.featured_image | product_img_url: "large" |replace: '?', '%3F' | replace: '&','%26'}}"
+                                        data-description="{{ product.description | escape }}"
+                                        data-product-sku="{{product.handle}}">
+                                        {{- product.metafields.stamped.reviews -}}
+                                    </div>
+                                {%- when 'areviews-aliexpress'-%}
+                                    <div class="page-full">{%- render 'aliexpress_reviews',  product: product-%}</div>
+                                {%- when 'loox'-%}
+                                    <div id="looxReviews" data-product-id="{{product.id}}" >{{- product.metafields.loox.reviews -}}</div>
+                                {% when 'ryviu'%}
+                                    <!-- RYVIU APP :: WIDGET -->
+                                        <div class="lt-block-reviews">
+                                            <ryviu-widget
+                                                handle="{{product.handle}}"
+                                                title_product="{{product.title}}"
+                                                total_meta="{{ product.metafields.ryviu.r_count }}"
+                                                image_product="{{ product.featured_image.src | img_url: '800x' }}"></ryviu-widget>
+                                        </div>
+                                    <!-- / RYVIU APP -->
+                                {%- when 'yotpo-social-reviews' -%}
+                                    <div class="yotpo yotpo-main-widget" data-product-id="{{ product.id }}" data-name="{{ product.title | escape }}" data-url="{{ shop.url }}{{ product.url }}" data-image-url="{{ product.featured_image | product_img_url: "large" |replace: '?', '%3F' | replace: '&','%26'}}" data-description="{{ product.description | escape }}"></div>
+                                {%- when 'aliexpress-reviews-importer'-%}
+                                    <div id="shopbooster-ali" product-id="{{ product.id }}" ></div>
+                                {%- when 'rivyo-product-review'-%}
+                                    <div id="wc_review_section" class="wc_review_main_content" data-url="{{ shop.url }}" data-handle="{{ product.handle }}" data-product_id="{{ product.id }}" data-limit="0"></div>
+                                {%-when 'growave' -%}
+                                    {% capture the_snippet_reviews %}{% render 'socialshopwave-widget-recommends' with 1, product: product %}{% endcapture %}
+                                        {% unless the_snippet_reviews contains 'Liquid error' %}
+                                        {{ the_snippet_reviews }}
+                                    {% endunless %}
+                                {%- when 'smart-aliexpress-reviews'-%}
+                                    {% render "reviews-importer"  product: product%}
+                                {%- when 'photo-reviews' -%}
+                                    <div style="clear:both;"></div>
+                                        <div id="opinew-reviews-product-page-code" class="">
+                                            <span id="opinew-plugin" data-server-address="https://www.opinew.com" data-opw-prodreviews="{{ product.metafields.opinew_metafields['product_plugin'] }}" data-opinew-shop-id="{{ shop.id }}" data-shop-url="{{shop.domain}}" data-platform-product-id="{{product.id}}">
+                                            <span id="opinew_product_plugin_app"></span>
+                                            </span>
+                                        </div>
+                                {%- when 'product-reviews' -%}
+                                    <div id="shopify-product-reviews" data-id="{{product.id}}">{{- product.metafields.spr.reviews -}}</div>
+                                {%- when 'lai' -%}
+                                    {%- if EComBuilderMode -%}
+                                        <div class="ecom-placeholder-on-builder-mode" data-ecom-placeholder="Lai review form will display when published to Online store"></div>
+                                    {%- endif -%}
+                                    <div class="scm-container custom" style="display: none;">
+                                        <div id="scm-reviews-importer" class="scm-reviews-importer">
+                                            <iframe id="scm-reviews-importer-iframe" width="100%">
+                                        </iframe>
+                                        </div>
+                                        </div>
+                                    {% render "reviews-importer",product : product %}
+                                {% else %}
+                                <p>The review platform not supported</p>
+                            {%-endcase-%}
+                        {%- else -%}
+                            <p>Please select the review platform in settings</p>
+                        {%- endif -%}
+                        </div></div></div><!----></div></div></div></div></div><div id="" class="core__group--item ecom-accordion__item" data-id="ecom-wlbva4hl"><div class="ecom-accordion__title ecom-flex ecom-w__full ecom-al_center ecom-items"><div class="ecom-accordion_nav--icon ecom-items--icon" style="order: 1;"><svg version="1.1" id="lni_lni-plus" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 64 64" style="enable-background:new 0 0 64 64;" xml:space="preserve" fill="currentColor">
+<path d="M61,30.3H33.8V3c0-1-0.8-1.8-1.8-1.8S30.3,2,30.3,3v27.3H3c-1,0-1.8,0.8-1.8,1.8S2,33.8,3,33.8h27.3V61c0,1,0.8,1.8,1.8,1.8
+	s1.8-0.8,1.8-1.8V33.8H61c1,0,1.8-0.8,1.8-1.8S62,30.3,61,30.3z"></path>
+</svg></div><div class="ecom-accordion_nav--icon ecom-items--icon ecom-items-icon-active" style="order: 1;"><svg version="1.1" id="lni_lni-minus" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 64 64" style="enable-background:new 0 0 64 64;" xml:space="preserve" fill="currentColor">
+<g>
+	<path d="M61,33.8H3c-1,0-1.8-0.8-1.8-1.8c0-1,0.8-1.8,1.8-1.8h58c1,0,1.8,0.8,1.8,1.8C62.8,33,62,33.8,61,33.8z"></path>
+</g>
+</svg></div><h3 class="ecom-accordion__title-text ecom-items--text">Addition informations</h3></div><div class="core__group--body ecom-accordion__body"><div class="core__blocks" index="2"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-3uetexwz" data-core-is="block"><div class="ecom__element ecom-element element__text" deep="1"><div class="text-content ecom-html has-drop-cap-view-default">{{ 'sections.ecom-u.LIisdtotpatiLIhbtisdtest1wauptagotasitmatsb_3uetexwz_html' | t }}</div></div><!----></div></div></div></div></div></div></div></div></div></div></div></div></div></div><div class="ecom-section__overlay"><!----><!----><div class="ecom-overlay"></div></div></section>
+
+                    {% unless ecom_has_variant_picker %}
+                    {%- capture ecom_product_json -%}
+                        {
+                        "id":  {{ product.id }},
+                        "title":  {{ product.title | json }},
+                        "handle":  {{ product.handle | json }},
+                        "price":  {{ product.price| json }},
+                        "price_min":  {{ product.price_min| json }},
+                        "price_max":  {{ product.price_max| json }},
+                        "available":  {{ product.available | json }},
+                        "price_varies":  {{ product.price_varies| json }},
+                        "compare_at_price":  {{ product.compare_at_price| json }},
+                        "compare_at_price_min":  {{ product.compare_at_price_min| json }},
+                        "compare_at_price_max":  {{ product.compare_at_price_max| json }},
+                        "compare_at_price_varies":  {{ product.compare_at_price_varies| json }},
+                        "variants": [
+                            {%- for variant in product.variants -%}
+                                {
+                                "id":  {{ variant.id }},
+                                "title": " {{ variant.option1 | handleize }}{%- if product.options.size == 2 -%} / {%- endif -%} {{ variant.option2 | handleize }}{%- if product.options.size == 3 -%} / {%- endif -%} {{ variant.option3 | handleize }}",
+                                "option1":  {{ variant.option1  | json }},
+                                "option2": {%- if product.options.size == 1 -%}null{%-else-%} {{ variant.option2  | json }}{%-endif-%},
+                                "option3": {%- if product.options.size == 1 or product.options.size == 2 -%}null{%-else-%} {{ variant.option3  | json }}{%-endif-%},
+                                "sku":  {{ variant.sku | json }},
+                                "requires_shipping":  {{ variant.requires_shipping }},
+                                "taxable":  {{ variant.taxable |json }},
+                                "selling_plan_allocations":{{variant.selling_plan_allocations | json }},
+                                "featured_image": {%- if variant.image.id != blank -%}{
+                                        "id":  {{ variant.image.id | json }},
+                                        "product_id":  {{ product.id | json }},
+                                        "width":  {{ variant.image.width | json }},
+                                        "height":  {{ variant.image.height | json }},
+                                        "src":  {{ variant.image.src | json }},
+                                        "position": {{ variant.image.position }}
+                                    }{%- else-%}null{%-endif-%},
+                                "available":  {{ variant.available }},
+                                "public_title": " {{ variant.option1 | handleize }}{%- if product.options.size == 2 -%} / {%- endif -%} {{ variant.option2 | handleize }}{%- if product.options.size == 3 -%} / {%- endif -%} {{ variant.option3 | handleize }}",
+                                "options":   {{ variant.options | json }},
+                                "price":  {{ variant.price| json }},
+                                "weight":  {{ variant.weight| json }},
+                                "compare_at_price":  {{ variant.compare_at_price | json }},
+                                "inventory_quantity":  {{ variant.inventory_quantity | json }},
+                                "inventory_management":  {{ variant.inventory_management | json }},
+                                "inventory_policy":  {{ variant.inventory_policy | json }},
+                                "next_incoming_date": {% if variant.next_incoming_date %}{{variant.next_incoming_date | time_tag | json }}{% else%}null{% endif %},
+                                "barcode":  {{ variant.barcode | json }}
+                                }{%- if forloop.last == false -%},{%- endif -%}
+                                {%- endfor -%}
+                                ],
+                                "featured_image":  {{ product.featured_image | json }},
+                                "options": [
+                                {%- for option in product.options -%}
+                                {{ option | json }}{%- if forloop.last == false -%},{%- endif -%}
+                                {%-endfor -%}
+                            ]
+                        }
+                    {%- endcapture -%}
+                        <input type="hidden" name="id" value="{{product.selected_or_first_available_variant.id}}" />
+                        <script type="application/json" id="product-json-{{product.id}}-ecom-6r009sd1">
+                                {{ ecom_product_json}}
+                        </script>
+                    {% endunless %}
+                    {%- endform -%}
+                    {% assign ecom_has_variant_picker = false %}
+                    <!-- Begin Shopify-Afterpay JavaScript Snippet (v1.0.10) -->
+                    <script type="text/javascript">
+                        // Overrides:
+                        // var afterpay_min = 0.04;            // As per your Afterpay contract.
+                        // var afterpay_max = 2000.00;         // As per your Afterpay contract.
+                        // var afterpay_cbt_enabled = false;   // As per your Afterpay contract; change to true to display Cross-Border Trade artwork (for AU/NZ).
+                        // var afterpay_logo_theme = 'colour'; // Can be 'colour', 'black' or 'white'.
+                        var afterpay_product_selector = 'afterpay-placement.ecom-afterpay-integrate';
+                         var afterpay_cart_integration_enabled  = window.afterpay_cart_integration_enabled ||  true;
+                        // var afterpay_cart_static_selector = '#cart-subtotal-selector';
+
+                        // Non-editable fields:
+                        var afterpay_shop_currency = {{ shop.currency | json }};
+                        var afterpay_cart_currency = {{ cart.currency.iso_code | json }};
+                        var afterpay_shop_money_format = {{ shop.money_format | json }};
+                        var afterpay_shop_permanent_domain = {{ shop.permanent_domain | json }};
+                        var afterpay_theme_name = {{ theme.name | json }};
+                        var afterpay_product = {% if ecom_product_json%}{{ecom_product_json}}{% else %}{{ product | json }}{% endif %};
+                        var afterpay_current_variant = {{ product.selected_or_first_available_variant | json }};
+                        var afterpay_cart_total_price = {{ cart.total_price | json }};
+                        var afterpay_js_snippet_version = '1.0.10';
+                    </script>
+                    {%- endif -%}
+                <!---This page has been built by EComposer Builder (www.ecomposer.io)--->
+</div></div>
+<script src="{{'ecom-62cec123c515aa4996072222.js'  | asset_url }}" defer="defer"></script>
+{% render "ecom_template_product_after", product:product %}
+{% schema %}
+{
+    "name": "TEST",
+    "locales": {
+        "en": {
+            "s001p0f4fDf2l2cr00br22dwui_3f0wazp3_html": "<h2 style=\"margin: 0px 0px 10px; padding: 0px; font-weight: 400; font-family: DauphinPlain; font-size: 24px; line-height: 24px; color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);\">Why do we use it?<\/h2>",
+            "IialeftarwbdbtrcoapwlailTpouLIitihamndolaotuhchmil_7eo00lsu_html": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).",
+            "s001p0f4fDf2l2cr00br22dicf_26glilgx_html": "<h2 style=\"margin: 0px 0px 10px; padding: 0px; font-weight: 400; font-family: DauphinPlain; font-size: 24px; line-height: 24px; color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);\">Where does it come from?<\/h2>",
+            "CtpbLIinsrtIhriapocLlf4Bmio2yoRMaLpaHCiVluootmoLwc_y742icuz_html": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of \"de Finibus Bonorum et Malorum\" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, \"Lorem ipsum dolor sit amet..\", comes from a line in section 1.10.32.",
+            "LIisdtotpatiLIhbtisdtest1LIisdtotpatiLIhbtisdtest1_ylbfx9ii_html": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
+            "LIisdtotpatiLIhbtisdtest1wauptagotasitmatsb_3uetexwz_html": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+        }
+    },
+    "settings": [
+        {
+            "type": "header",
+            "content": "The section was generated by [Ecomposer](https:\/\/ecomposer.io).",
+            "info": "\n                    EComposer is a Visual Page Builder app on Shopify AppStore.\n                    It provides 100+ pre-built templates in library,\n                    so you can build unlimited pages that you can imagine with it.\n                    "
+        },
+        {
+            "type": "header",
+            "content": "[EDIT WITH EComposer APP \u2192](https:\/\/ecomposer.app\/shop\/builder?page=product&id=62cec123c515aa4996072222&utm_source=theme-customize)",
+            "info": "(*You must install the app to start editing this section [Learn more](https:\/\/help.ecomposer.io\/docs\/getting-started\/installation\/))"
+        }
+    ]
+}
+{% endschema %}

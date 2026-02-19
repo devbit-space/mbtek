@@ -1,0 +1,378 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "cat_heading": {
+      "type": "cat_heading",
+      "blocks": {
+        "cc30e06b-26b5-4d95-8a6d-a3c0ba6bb5b1": {
+          "type": "1",
+          "settings": {}
+        },
+        "b9fa77af-4041-42da-b41c-1df6ade5dbbd": {
+          "type": "2",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "cc30e06b-26b5-4d95-8a6d-a3c0ba6bb5b1",
+        "b9fa77af-4041-42da-b41c-1df6ade5dbbd"
+      ],
+      "settings": {
+        "shown": true,
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#000000",
+        "overlay": 54,
+        "padding": 50,
+        "paddingmb": 50,
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "bg_att": "scroll"
+      }
+    },
+    "95b9ca7b-dffc-4164-b8d0-5b6d6b72c5ef": {
+      "type": "ecom-breadpay-category-banner-section",
+      "settings": {}
+    },
+    "cat_shop": {
+      "type": "cat_shop",
+      "blocks": {
+        "4d85f166-7afb-4dd7-a8d8-3bcdb47db532": {
+          "type": "cat",
+          "settings": {
+            "collection": "heat-pumps-air-to-water",
+            "icon": ""
+          }
+        },
+        "5cde542f-48c3-49eb-ac54-38e463acee4f": {
+          "type": "cat",
+          "settings": {
+            "collection": "water-to-air-1",
+            "icon": ""
+          }
+        },
+        "561145e5-90ed-43f6-9b1d-a75191872ec2": {
+          "type": "cat",
+          "settings": {
+            "collection": "water-to-water",
+            "icon": ""
+          }
+        },
+        "382ffaf5-ddc8-4973-8f15-b142e9cedf41": {
+          "type": "cat",
+          "settings": {
+            "collection": "accessories",
+            "icon": "sitemap"
+          }
+        },
+        "fcc787ac-2bfa-49e8-886f-9fa206fd607b": {
+          "type": "cat",
+          "settings": {
+            "collection": "parts-all",
+            "icon": "tools"
+          }
+        }
+      },
+      "block_order": [
+        "4d85f166-7afb-4dd7-a8d8-3bcdb47db532",
+        "5cde542f-48c3-49eb-ac54-38e463acee4f",
+        "561145e5-90ed-43f6-9b1d-a75191872ec2",
+        "382ffaf5-ddc8-4973-8f15-b142e9cedf41",
+        "fcc787ac-2bfa-49e8-886f-9fa206fd607b"
+      ],
+      "disabled": true,
+      "settings": {
+        "shown": false,
+        "source": "2",
+        "sort": "alphabetical"
+      }
+    },
+    "des": {
+      "type": "main-des-collection",
+      "disabled": true,
+      "settings": {
+        "show_des": false
+      }
+    },
+    "sub": {
+      "type": "sub-collections",
+      "disabled": true,
+      "settings": {
+        "show_sub": false,
+        "layout": "default",
+        "cat_design": "5",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "3",
+        "col_mb": "6",
+        "pr_txt": "products",
+        "use_eq_height": true,
+        "image_ratio": "ratio1_1"
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "disabled": true,
+      "settings": {
+        "shop_layout": "default",
+        "shop_des": "default",
+        "limit": 4,
+        "space": 30,
+        "use_pagination": "default",
+        "use_bar_lm": true,
+        "col_pr": "4",
+        "col_pr_tb": "4",
+        "col_pr_mb": "12",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_contain",
+        "image_position": "8",
+        "isitd": "yes"
+      }
+    },
+    "1654824961fe5edba5": {
+      "type": "featured-product",
+      "blocks": {
+        "16548249614bd08adf-0": {
+          "type": "title",
+          "settings": {
+            "size": 24
+          }
+        },
+        "16548249614bd08adf-1": {
+          "type": "pricereview",
+          "settings": {
+            "price": "0",
+            "rating": true
+          }
+        },
+        "16548249614bd08adf-2": {
+          "type": "des",
+          "settings": {
+            "des": "1",
+            "page": "",
+            "length": 31
+          }
+        },
+        "16548249614bd08adf-3": {
+          "type": "frm",
+          "settings": {
+            "ani": "none",
+            "time": 6,
+            "btn_des": "1",
+            "btn_txt": "3",
+            "swatch_design": "2",
+            "style_color": "1",
+            "swatch_style": "1",
+            "swatch_size": "medium",
+            "show_qty": false,
+            "btn_atc_full": false,
+            "enable_payment_btn": false
+          }
+        },
+        "16548249614bd08adf-4": {
+          "type": "size",
+          "disabled": true,
+          "settings": {
+            "size_chart": "3",
+            "pos_sizeg": "1",
+            "sc_type": "1",
+            "page": "",
+            "size_ck": "",
+            "delivery": false,
+            "page_dr": "",
+            "ask": false
+          }
+        },
+        "16548249614bd08adf-5": {
+          "type": "meta",
+          "disabled": true,
+          "settings": {
+            "show_pr_vendor": true,
+            "show_sku": true,
+            "show_available": true,
+            "show_category_product": true,
+            "show_tag_product": true
+          }
+        },
+        "16548249614bd08adf-6": {
+          "type": "social",
+          "disabled": true,
+          "settings": {
+            "class": "tc"
+          }
+        }
+      },
+      "block_order": [
+        "16548249614bd08adf-0",
+        "16548249614bd08adf-1",
+        "16548249614bd08adf-2",
+        "16548249614bd08adf-3",
+        "16548249614bd08adf-4",
+        "16548249614bd08adf-5",
+        "16548249614bd08adf-6"
+      ],
+      "disabled": true,
+      "settings": {
+        "featured_product": "custom-hydronic-plans-for-your-project",
+        "vt_center": false,
+        "thumb_des": "none",
+        "thumb_col": "4",
+        "show_view": false,
+        "show_wis": false,
+        "ratio_img_main": "ratio_imgtrue",
+        "img_size_main": "nt_contain",
+        "img_pos_main": "8",
+        "ratio_img_thumb": "ratio_imgtrue",
+        "img_size_thumb": "nt_contain",
+        "img_pos_thumb": "8",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1654828282db89aacc": {
+      "type": "featured-product",
+      "blocks": {
+        "16548282820bc42215-0": {
+          "type": "title",
+          "settings": {
+            "size": 20
+          }
+        },
+        "16548282820bc42215-1": {
+          "type": "pricereview",
+          "settings": {
+            "price": "0",
+            "rating": true
+          }
+        },
+        "16548282820bc42215-2": {
+          "type": "des",
+          "settings": {
+            "des": "1",
+            "page": "",
+            "length": 31
+          }
+        },
+        "16548282820bc42215-3": {
+          "type": "frm",
+          "settings": {
+            "ani": "none",
+            "time": 6,
+            "btn_des": "1",
+            "btn_txt": "3",
+            "swatch_design": "2",
+            "style_color": "1",
+            "swatch_style": "1",
+            "swatch_size": "medium",
+            "show_qty": false,
+            "btn_atc_full": false,
+            "enable_payment_btn": false
+          }
+        },
+        "16548282820bc42215-4": {
+          "type": "size",
+          "disabled": true,
+          "settings": {
+            "size_chart": "3",
+            "pos_sizeg": "1",
+            "sc_type": "1",
+            "page": "",
+            "size_ck": "",
+            "delivery": false,
+            "page_dr": "",
+            "ask": false
+          }
+        },
+        "16548282820bc42215-5": {
+          "type": "meta",
+          "disabled": true,
+          "settings": {
+            "show_pr_vendor": true,
+            "show_sku": true,
+            "show_available": true,
+            "show_category_product": true,
+            "show_tag_product": true
+          }
+        },
+        "16548282820bc42215-6": {
+          "type": "social",
+          "disabled": true,
+          "settings": {
+            "class": "tc"
+          }
+        }
+      },
+      "block_order": [
+        "16548282820bc42215-0",
+        "16548282820bc42215-1",
+        "16548282820bc42215-2",
+        "16548282820bc42215-3",
+        "16548282820bc42215-4",
+        "16548282820bc42215-5",
+        "16548282820bc42215-6"
+      ],
+      "disabled": true,
+      "settings": {
+        "featured_product": "installation-assistance",
+        "vt_center": false,
+        "thumb_des": "none",
+        "thumb_col": "4",
+        "show_view": false,
+        "show_wis": false,
+        "ratio_img_main": "ratio_imgtrue",
+        "img_size_main": "nt_contain",
+        "img_pos_main": "8",
+        "ratio_img_thumb": "ratio_imgtrue",
+        "img_size_thumb": "nt_contain",
+        "img_pos_thumb": "8",
+        "layout": "container",
+        "cl_bg": "",
+        "mg": "100px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1654828116f44863a1": {
+      "type": "custom_html",
+      "settings": {
+        "code": "<p style=\"text-align:center\">No service offers at the moment.<br>Go back to <a href=\"mbtek.com\">homepage<\/a><\/p>\n\n<style>\n@media (min-width: 768px)\n{#nt_content .col-md-6 {\n    -ms-flex: 0 0 50%;\n    flex: 0 0 66%;\n    max-width: 66%;\n}\n#nt_content .col-12.col-md-6.pr.product-images.img_action_zoom.pr_sticky_img {\n    flex: 0 0 33%;}\n}\n\nh1.mb__5.cw {\n    padding-bottom: 15px;\n}\n<\/style>",
+        "layout": "container",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "cat_heading",
+    "95b9ca7b-dffc-4164-b8d0-5b6d6b72c5ef",
+    "cat_shop",
+    "des",
+    "sub",
+    "main",
+    "1654824961fe5edba5",
+    "1654828282db89aacc",
+    "1654828116f44863a1"
+  ]
+}

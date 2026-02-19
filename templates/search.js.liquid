@@ -1,0 +1,39 @@
+{%- liquid
+	layout none
+	assign limit = 5
+	assign results_count = search.results_count
+	assign only_search_prs = settings.only_search_prs
+	assign hidden_handles = 'architectural-service-calculated' | split: ','
+    if search.terms contains 'product_type:'
+     assign arr_terms = search.terms |remove:'product_type:' | replace_first: ' ', 'ntt4s' |split:'ntt4s'
+     assign search_terms = arr_terms[1] | strip |remove:'*'
+     assign product_type = arr_terms[0] | strip
+    endif
+    unless search_terms != blank 
+     assign search_terms = search.terms
+    endunless 
+   assign on_sale_txt = 'products.product.on_sale' | t
+   assign save_js = 'products.product.save_js' | t: saved_amount:'saved_amount' -%}
+ 
+{%- if results_count > 0 %}{% if results_count > 1 %}.h_results{% else %}.h_result{% endif %}||
+{%- paginate search.results by limit -%}
+	{%- for item in search.results %}
+    {% if item.object_type == 'product' and item.metafields.custom.hide_from_search == true %}
+    {% continue %}
+    {% endif %}{% if item.object_type == 'product' and hidden_handles contains item.handle %}
+    {% continue %}
+    {% endif %}{% comment %}start BSS Commerce Hide Price{% endcomment %}
+    {% assign bsshp = product | default: prod | default: item | default: recommendation %}{% assign collec = 0 %}{% assign collec_id_custom = 0 %}{% if collection %}{% assign collec = collection %}{% elsif block.settings.collection %}{% assign collec = block.settings.collection %}{% else if section.settings.collection %}{% assign collec = section.settings.collection %}{% endif %}{% capture hide_product %}{% render 'bsscommerce-hide-product', product: bsshp, collection: collec, collec_id_custom: collec_id_custom %}{% endcapture %}{% if hide_product contains "true" %}{% continue %}{% endif %}{% comment %}end BSS Commerce Hide Price{% endcomment %}{%- render 'pr_group_loop',product:item,on_sale_txt:on_sale_txt,save_js:save_js -%}{% endfor -%}
+	{%- if paginate.pages > 1 -%}
+	    <a href="{{ paginate.next.url | replace: '&page=2', '' | replace: '&view=jsfull', '' | replace: '&view=js', '' }}" class="btn db fwsb detail_link">{{ 'general.search.view_all' | t }}({{results_count}}) <i class="las la-arrow-right fs__18"></i></a>
+	{%- endif -%}
+     {%- if only_search_prs == false and product_type == '*' or product_type == blank -%}
+     <div class="results_article_blog lazyloadt4s mt__25" data-rendert4s='{{ routes.search_url }}?view=link&q={{search_terms| url_encode}}&type=article,page'></div>
+     {%- endif -%}
+{%- endpaginate -%}
+{%- else -%}
+.h_result||{{ 'general.search.no_prs_results' | t }}
+ {%- if only_search_prs == false and product_type == '*' or product_type == blank -%}
+ <div class="results_article_blog lazyloadt4s mt__25" data-rendert4s='{{ routes.search_url }}?view=link&q={{search_terms| url_encode}}&type=article,page'></div>
+ {%- endif -%}
+{%- endif -%}

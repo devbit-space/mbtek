@@ -1,0 +1,100 @@
+{% comment %}
+ EComposer (https://ecomposer.io)
+ You SHOULD NOT modify source code in this page because
+ It is automatically generated from EComposer
+ At 2024-06-28 20:20:45
+ {% endcomment %} 
+ 
+ {% assign ecom_root_url = routes.root_url %}
+ {% if ecom_root_url != '/'%}
+ {% assign ecom_root_url = routes.root_url | append: '/' %}
+ {% endif %}
+ <link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.6" /><noscript><link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.6" /></noscript>
+{%capture section_id %}ecom-thank-you-rebate-page{% endcapture%}{% if section and section_id == section.id and headless == true %}
+{{ content_for_header }}
+{% render 'ecom_header', ECOM_THEME: true %}{% endif %}<link href="https://fonts.googleapis.com/css?family=Epilogue:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/>
+{{'ecom-6620c6b01d3082ea8702ce52.css' | asset_url | stylesheet_tag }}
+<script src="{{'ecom-6620c6b01d3082ea8702ce52.js' | asset_url }}" defer="defer"></script>
+<script type="text/javascript" class="ecom-page-info">
+ window.EComposer = window.EComposer || {};
+ window.EComposer.TEMPLATE_ID="6620c6b01d3082ea8702ce52";
+ window.EComposer.PAGE = {"template_id":"6620c6b01d3082ea8702ce52","title":"Thank You","type":"page","slug":"ecom-thank-you-rebate","plan_id":5};
+ </script>
+<div class="ecom-builder" id="ecom-thank-you-rebate"><div class="ecom-sections" data-section-id="{{section.id}}"><section class="ecom-row ecom-core ecom-section ecom-5dzywhzt1vo" data-id="ecom-5dzywhzt1vo" style="z-index: inherit;"><div data-deep="1" class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-k55kqbh3p9b"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block ecom-76kpdmpvvjh" data-core-is="block"><div class="ecom__element ecom-element element__text" data-stopdrag="" deep="1"><div class="text-content ecom-html has-drop-cap-view-framed">Thank you<br></div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-0iu7p549uyj" data-core-is="block"><div class="ecom__element ecom-element element__text" data-stopdrag="" deep="1"><div class="text-content ecom-html has-drop-cap-view-framed">We'll redirect you to the relevant PAGE shortly.<br></div></div></div> <div class="ecom-block ecom-core core__block ecom-8k445hwq52" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="1">
+<div class="divider-container" style="position: relative; width: 95%; max-width: 768px; height: 48px; margin: 1rem auto; display: flex; justify-content: center; align-items: center;">
+ <div class="divider-img" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 48px; height: 48px; border-radius: 50%; background-color: white; box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.3); z-index: 1; display: flex; justify-content: center; align-items: center;">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/logo_symbol_only.webp" alt="Logo" style="width: 18px; height: auto; border-radius: 50%;">
+ </div>
+ <hr class="divider-line" style="width: 100%; height: 1px; background: linear-gradient(to left, transparent 0%, rgba(204, 204, 204, 0.6) 25%, #ccc 20%, rgba(204, 204, 204, 0.6) 80%, transparent 100%); border: none; z-index: 0;">
+</div>
+
+</div></div> <div class="ecom-block ecom-core core__block elmspace ecom-0i1407mumi8b" data-core-is="block"><div class="ecom-element ecom-shopify ecom-shopify__global-block" deep="1"><div class="ecom-element ecom-shopify ecom-shopify__global-block__wrapper">
+ 
+ {%- render 'ecom-white-centered-logos-for-heros-block' -%}
+ 
+ </div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-50kys7vd2jy" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="1"><script>
+ 
+ document.addEventListener("DOMContentLoaded", function() {
+ 
+ const widgets = [
+ "#shopify-block-12120936241911852800 > section > div",
+ ".needsclick",
+ "#shopify-block-10956798698494376089 > div > div.cta_group_preview.display_desktop.vertical.position_right.medium.style2.rotate_",
+ "body > div.doubly-float",
+ ];
+ 
+ function eliminarWidgets(widgets, counter = 5) {
+ if (counter <= 0) return; 
+ 
+ let remainingWidgets = [];
+ 
+ widgets.forEach(selector => {
+ const element = document.querySelector(selector);
+ if (element) {
+ element.parentNode.removeChild(element);
+ console.log(`Elemento eliminado: ${selector}`);
+ } else {
+ console.log(`No se encontró el elemento con el selector: ${selector}`);
+ remainingWidgets.push(selector); 
+ }
+ });
+ 
+ if (remainingWidgets.length > 0) {
+ setTimeout(() => eliminarWidgets(remainingWidgets, counter - 1), 500); 
+ }
+ }
+ 
+ eliminarWidgets(widgets);
+ 
+ 
+ });
+
+
+</script> 
+
+<style>
+
+ #tidio-chat-iframe, .needsclick.kl-teaser-RiNKJN {
+ display: none;
+ }
+
+</style></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </section>
+</div></div>
+{% schema %}
+{
+ "name": "Thank You",
+ "locales": {},
+ "settings": [
+ {
+ "type": "header",
+ "content": "The section was generated by [Ecomposer](https:\/\/ecomposer.io).",
+ "info": "\n EComposer is a Visual Page Builder app on Shopify AppStore.\n It provides 100+ pre-built templates in library,\n so you can build unlimited pages that you can imagine with it.\n Please don't add Shopify sections to EComposer's page in the theme customize. If you do this, Shopify sections will be deleted when you republish your page in EComposer\n "
+ },
+ {
+ "type": "header",
+ "content": "[EDIT WITH EComposer APP \u2192](https:\/\/ecomposer.app\/shop?open_builder=1&page=page&id=6620c6b01d3082ea8702ce52&utm_source=theme-customize)",
+ "info": "(*You must install the app to start editing this section [Learn more](https:\/\/help.ecomposer.io\/docs\/getting-started\/installation\/))"
+ }
+ ]
+}
+{% endschema %}

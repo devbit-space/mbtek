@@ -1,0 +1,300 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "cat_heading": {
+      "type": "cat_heading",
+      "blocks": {
+        "cc30e06b-26b5-4d95-8a6d-a3c0ba6bb5b1": {
+          "type": "1",
+          "settings": {}
+        },
+        "b9fa77af-4041-42da-b41c-1df6ade5dbbd": {
+          "type": "2",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "cc30e06b-26b5-4d95-8a6d-a3c0ba6bb5b1",
+        "b9fa77af-4041-42da-b41c-1df6ade5dbbd"
+      ],
+      "settings": {
+        "shown": true,
+        "use_specify_image": true,
+        "parallax": false,
+        "color": "#000000",
+        "overlay": 54,
+        "padding": 50,
+        "paddingmb": 50,
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "bg_att": "scroll"
+      }
+    },
+    "07f83b29-83ba-47d6-bab9-523e7385329a": {
+      "type": "ecom-breadpay-category-banner-section",
+      "disabled": true,
+      "settings": {}
+    },
+    "7209f016-50c9-49fe-a3be-b00835ac8032": {
+      "type": "custom_html",
+      "settings": {
+        "code": "<spacer> \n</spacer>",
+        "layout": "container",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "cat_shop": {
+      "type": "cat_shop",
+      "blocks": {
+        "4d85f166-7afb-4dd7-a8d8-3bcdb47db532": {
+          "type": "cat",
+          "settings": {
+            "collection": "air-to-water-heat-pumps",
+            "icon": ""
+          }
+        },
+        "cat_AEF7fk": {
+          "type": "cat",
+          "settings": {
+            "collection": "accessories-heat-pump",
+            "icon": "list"
+          }
+        },
+        "cat_mEjgqm": {
+          "type": "cat",
+          "settings": {
+            "collection": "parts-hp",
+            "icon": "tools"
+          }
+        }
+      },
+      "block_order": [
+        "4d85f166-7afb-4dd7-a8d8-3bcdb47db532",
+        "cat_AEF7fk",
+        "cat_mEjgqm"
+      ],
+      "settings": {
+        "shown": true,
+        "source": "2",
+        "sort": "alphabetical"
+      }
+    },
+    "des": {
+      "type": "main-des-collection",
+      "disabled": true,
+      "settings": {
+        "show_des": true
+      }
+    },
+    "sub": {
+      "type": "sub-collections",
+      "disabled": true,
+      "settings": {
+        "show_sub": false,
+        "layout": "default",
+        "cat_design": "5",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "3",
+        "col_mb": "6",
+        "pr_txt": "products",
+        "use_eq_height": true,
+        "image_ratio": "ratio1_1"
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "shop_layout": "default",
+        "shop_des": "default",
+        "limit": 12,
+        "space": 30,
+        "use_pagination": "default",
+        "use_bar_lm": true,
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_contain",
+        "image_position": "8",
+        "isitd": "no"
+      }
+    },
+    "collection_list_nnecWJ": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_DpekGV": {
+          "type": "collection",
+          "settings": {
+            "collection": "solid-fuel-boilers",
+            "image": "shopify://shop_images/pellet.jpg",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        },
+        "collection_9bqUfx": {
+          "type": "collection",
+          "settings": {
+            "collection": "heat-pumps-air-to-water",
+            "image": "shopify://shop_images/Copy_of_5T170.png",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        },
+        "collection_cRjN9F": {
+          "type": "collection",
+          "settings": {
+            "collection": "fan-coil-hp",
+            "image": "shopify://shop_images/main_wall_floor_fcu_600x600_d075c99c-8d70-4e53-b467-b19c9c1a1354.png",
+            "img_align": "center",
+            "title": "Fan Coil Units",
+            "url": ""
+          }
+        },
+        "collection_Fa63M7": {
+          "type": "collection",
+          "settings": {
+            "collection": "stainless-water-tank-hp",
+            "image": "shopify://shop_images/main_hotwatertank_600x600_9342e8c9-8b25-497b-8808-be5b764f4291.png",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        },
+        "collection_NrTrTC": {
+          "type": "collection",
+          "settings": {
+            "collection": "control-thermostats",
+            "image": "shopify://shop_images/Main_categories_accessories.jpg",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_DpekGV",
+        "collection_9bqUfx",
+        "collection_cRjN9F",
+        "collection_Fa63M7",
+        "collection_NrTrTC"
+      ],
+      "settings": {
+        "title": "Main Categories",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_3",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_layout": "1",
+        "hoverz": false,
+        "cat_design": "5",
+        "cat_space": "30",
+        "image_ratio": "ratio1_1",
+        "col": "15",
+        "col_md": "3",
+        "col_mb": "6",
+        "pr_txt": "",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": false,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "cp_code": false,
+        "layout": "wrap",
+        "cl_bg": "",
+        "hide_bgimg": false,
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16539564515778d484": {
+      "type": "custom_html",
+      "settings": {
+        "code": "<h3 style=\"text-align:center\">Apollo Multi-zones Heat Pump</h3>",
+        "layout": "container",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16542226946e03bc80": {
+      "type": "popup_video",
+      "custom_css": [
+        "div.mfp-wrap {z-index: 100580 !important;}"
+      ],
+      "settings": {
+        "se_height": "cus_h",
+        "h_des": "600px",
+        "h_tb": "500px",
+        "h_mb": "450px",
+        "image": "shopify://shop_images/apollo_video_img_d67b680c-a0d1-44d9-9629-c42e427e146f.jpg",
+        "img_align": "bottom",
+        "title": "Watch what Apollo can do for you",
+        "text": "Complete Air to Water Multi-zones Central Heat Pump",
+        "button_label": "WATCH OUR VIDEO >",
+        "url": "https://www.youtube.com/watch?v=8P37qDtEx2g",
+        "btn_style": "1",
+        "design": "2",
+        "text_size": "40,15",
+        "caption_w": "2",
+        "cap_v_pos": 50,
+        "cap_h_pos": 50,
+        "txt_align": "tc",
+        "use_shadow": false,
+        "cl_h": "#ffffff",
+        "cl_sub": "#ffffff",
+        "cl_btn": "#ffffff",
+        "cl_overlay": "#000000",
+        "cl_opacity": 56,
+        "layout": "nt_full",
+        "use_pr": false,
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "cat_heading",
+    "07f83b29-83ba-47d6-bab9-523e7385329a",
+    "7209f016-50c9-49fe-a3be-b00835ac8032",
+    "cat_shop",
+    "des",
+    "sub",
+    "main",
+    "collection_list_nnecWJ",
+    "16539564515778d484",
+    "16542226946e03bc80"
+  ]
+}

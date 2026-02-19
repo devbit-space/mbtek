@@ -1,0 +1,322 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": "div.mb__60",
+  "sections": {
+    "custom_liquid_NnjPYU": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% unless customer.tags contains \"TEST\" %}\n    <script>\n        window.downpay = window.downpay || {};\n        window.downpay.disabledOnFirstLoad = true;\n    </script>\n{%  endunless  %}",
+        "layout": "nt_full",
+        "cl_bg": "#ffffff",
+        "mg": "50px,,20px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "17249694056c9b66e0": {
+      "type": "apps",
+      "settings": {}
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "f21bd6ed-aecb-4d9b-a41e-212698790649": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "title": "📦  Product ETA: {{ product.metafields.custom.product_eta | metafield_text }}",
+            "content": "<p>*** Given the high demand for certain products, we may be already sold-out by the time our next shipment arrives. <span style=\"text-decoration:underline\">We strongly recommend that you secure your order now if you want to be on the actual batch arrival.</span> Availability based on first come - first served. ***</p>",
+            "page": ""
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "size": 25
+          }
+        },
+        "7addbc93-6474-4098-9c13-aba956a7b4e0": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<h4>📦  Product ETA: {{ product.metafields.custom.product_eta | metafield_text }}</h4>"
+          }
+        },
+        "pricereview": {
+          "type": "pricereview",
+          "settings": {
+            "price": "0",
+            "txt_sale": "0",
+            "rating": true,
+            "review_liquid": ""
+          }
+        },
+        "c78c01ff-6a36-4ed6-a13d-55be1224443d": {
+          "type": "shopify://apps/bread-pay-messaging/blocks/app-block-product/17f8811a-68d5-4aab-a4c3-0c2b49a4e68b",
+          "settings": {
+            "shopId": "752e97a5-e4f5-49ed-987a-628dc0024393",
+            "placementId": "",
+            "showPlaceholder": false
+          }
+        },
+        "des": {
+          "type": "des",
+          "settings": {
+            "des": "2",
+            "text": "{{ product.metafields.custom.textdescriptionunit | metafield_tag }}",
+            "length": 35,
+            "readm": false,
+            "readm_txt": "Read more"
+          }
+        },
+        "custom_liquid_6H4eVF": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "{% render 'shopify-countdown-timer',\n  title: \"FREE SHIPPING ENDS IN:\",\n  start_date: \"June 1, 2024\",\n  end_date: \"July 15, 2024\"\n%}"
+          }
+        },
+        "fe6d0c2f-5a2a-400d-a3c7-2a679ca86010": {
+          "type": "img",
+          "settings": {
+            "mess": "",
+            "size": 16,
+            "source": "1",
+            "image": "shopify://shop_images/90days.png",
+            "al": "tl",
+            "wimg": 60,
+            "svg": "",
+            "height": 100
+          }
+        },
+        "5cf6bfa6-dc14-4636-ae48-907f0e8a43fd": {
+          "type": "time",
+          "settings": {
+            "icon": "2",
+            "icon_name": "eye",
+            "fade": false,
+            "min": 1,
+            "max": 10,
+            "time": 20,
+            "text": "[count] <span class=\"cd fwm\">People</span> watching this item right now"
+          }
+        },
+        "frm": {
+          "type": "frm",
+          "settings": {
+            "ani": "none",
+            "time": 6,
+            "btn_des": "2",
+            "btn_txt": "3",
+            "swatch_design": "8",
+            "style_color": "2",
+            "swatch_style": "1",
+            "swatch_size": "medium",
+            "show_qty": false,
+            "btn_atc_full": true,
+            "enable_payment_btn": false
+          }
+        }
+      },
+      "block_order": [
+        "f21bd6ed-aecb-4d9b-a41e-212698790649",
+        "title",
+        "7addbc93-6474-4098-9c13-aba956a7b4e0",
+        "pricereview",
+        "c78c01ff-6a36-4ed6-a13d-55be1224443d",
+        "des",
+        "custom_liquid_6H4eVF",
+        "fe6d0c2f-5a2a-400d-a3c7-2a679ca86010",
+        "5cf6bfa6-dc14-4636-ae48-907f0e8a43fd",
+        "frm"
+      ],
+      "custom_css": [
+        ".pr.oh.nt_bg_lz img {background: white;}",
+        ".metafield-rich_text_field ul li strong {color: #4a4a4a;}"
+      ],
+      "settings": {
+        "pr_layout": "default",
+        "design_products": "4",
+        "size_img_pr": "2",
+        "nav_img_pr": "large",
+        "use_sticky_des": false,
+        "ratio_img_main": "ratio_imgtrue",
+        "img_size_main": "nt_contain",
+        "img_pos_main": "8",
+        "ratio_img_thumb": "ratio_img1",
+        "img_size_thumb": "nt_contain",
+        "img_pos_thumb": "8",
+        "pr_sidebar": "none",
+        "pr_size_sidebar": "2",
+        "breadcrumb_pr": true,
+        "back_next_pr": true,
+        "auto": false
+      }
+    },
+    "eko_duo_hybrid_boiler_Gy4GHy": {
+      "type": "eko-duo-hybrid-boiler",
+      "name": "EKO DUO Hybrid Boiler",
+      "settings": {
+        "inline_richtext_1": ""
+      }
+    },
+    "product-description": {
+      "type": "pr_description",
+      "blocks": {
+        "des": {
+          "type": "des",
+          "settings": {
+            "title": "Description"
+          }
+        },
+        "add": {
+          "type": "add",
+          "disabled": true,
+          "settings": {
+            "title": "Additional Information"
+          }
+        },
+        "rivui": {
+          "type": "rivui",
+          "settings": {
+            "title": "Reviews",
+            "review_liquid": "{% render 'judgeme_widgets', widget_type: 'judgeme_review_widget', concierge_install: false, product: product %}"
+          }
+        },
+        "53e99c01-295d-4c96-bbaa-2c827d698880": {
+          "type": "html",
+          "disabled": true,
+          "settings": {
+            "title": "Shipping / Payment / Refund",
+            "page": "faq-inside-products"
+          }
+        }
+      },
+      "block_order": [
+        "des",
+        "add",
+        "rivui",
+        "53e99c01-295d-4c96-bbaa-2c827d698880"
+      ],
+      "disabled": true,
+      "settings": {
+        "des_pr_design": "1",
+        "show": true,
+        "bgcl": "#ffffff",
+        "bgclmb": "#ffffff",
+        "des_w": "1",
+        "des_mb": "2",
+        "auto": true,
+        "mg": "30px,,30px,",
+        "mg_mb": "0,,0,"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "show": true,
+        "title": "You may also like",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "display_type": "1",
+        "limit": 6,
+        "space": 30,
+        "col_pr": "2",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": false,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8"
+      }
+    },
+    "bb328e5a-6fd8-41ea-959b-6e1b0ee60817": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<script src=\"https://static.elfsight.com/platform/platform.js\" data-use-service-core defer></script>\n<div class=\"elfsight-app-9c527530-addd-4a18-b951-d511f2e9278e\"></div>",
+        "layout": "nt_full",
+        "cl_bg": "#ffffff",
+        "mg": "20px,,20px,",
+        "pd": "0,5%,0,5%",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "recently-viewed-products": {
+      "type": "recently_viewed",
+      "settings": {
+        "show": true,
+        "unavailable_prs": "show",
+        "title": "Recently viewed products",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "limit": 6,
+        "sortby": "3",
+        "space": 30,
+        "col_pr": "2",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": false,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8"
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_NnjPYU",
+    "17249694056c9b66e0",
+    "main",
+    "eko_duo_hybrid_boiler_Gy4GHy",
+    "product-description",
+    "product-recommendations",
+    "bb328e5a-6fd8-41ea-959b-6e1b0ee60817",
+    "recently-viewed-products"
+  ]
+}

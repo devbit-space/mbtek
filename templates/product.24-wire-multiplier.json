@@ -1,0 +1,316 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": "div.mb__60",
+  "sections": {
+    "custom_liquid_RccAA4": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% unless customer.tags contains \"TEST\" %}\n    <script>\n        window.downpay = window.downpay || {};\n        window.downpay.disabledOnFirstLoad = true;\n    </script>\n{%  endunless  %}",
+        "layout": "nt_full",
+        "cl_bg": "#ffffff",
+        "mg": "50px,,20px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "1724966846cbfafdae": {
+      "type": "apps",
+      "settings": {}
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "8affa375-77cb-449c-9275-6916112d20c2": {
+          "type": "order",
+          "settings": {
+            "hide_pre": false,
+            "icon": "1",
+            "icon_name": "",
+            "fade": false,
+            "txt": "<div style=\"padding: 10px 0;margin-bottom:20px;\">📦 We ship the next business day via UPS. If ordered today, you should get it between [date_start] and [date_end]</div>",
+            "ds": 5,
+            "de": 10,
+            "mode": "1",
+            "cut": "SAT,SUN",
+            "frm": "1",
+            "time": "16:00:00",
+            "hr": "hours",
+            "min": "minutes"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "size": 25
+          }
+        },
+        "pricereview": {
+          "type": "pricereview",
+          "settings": {
+            "price": "0",
+            "txt_sale": "0",
+            "rating": true,
+            "review_liquid": ""
+          }
+        },
+        "bread_pay_messaging_app_block_product_EcQL9i": {
+          "type": "shopify://apps/bread-pay-messaging/blocks/app-block-product/17f8811a-68d5-4aab-a4c3-0c2b49a4e68b",
+          "settings": {
+            "shopId": "shopId",
+            "placementId": "",
+            "showPlaceholder": false
+          }
+        },
+        "des": {
+          "type": "des",
+          "settings": {
+            "des": "1",
+            "text": "",
+            "length": 35,
+            "readm": false,
+            "readm_txt": "Read more"
+          }
+        },
+        "custom_liquid_hHp83b": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "{% render 'shopify-countdown-timer',\n  title: \"FREE SHIPPING ENDS IN:\",\n  start_date: \"June 1, 2024\",\n  end_date: \"July 15, 2024\"\n%}"
+          }
+        },
+        "5cf6bfa6-dc14-4636-ae48-907f0e8a43fd": {
+          "type": "time",
+          "settings": {
+            "icon": "2",
+            "icon_name": "eye",
+            "fade": false,
+            "min": 1,
+            "max": 10,
+            "time": 20,
+            "text": "[count] <span class=\"cd fwm\">People</span> watching this item right now"
+          }
+        },
+        "fe6d0c2f-5a2a-400d-a3c7-2a679ca86010": {
+          "type": "img",
+          "settings": {
+            "mess": "",
+            "size": 16,
+            "source": "1",
+            "image": "shopify://shop_images/90days.png",
+            "al": "tl",
+            "wimg": 100,
+            "svg": "",
+            "height": 50
+          }
+        },
+        "frm": {
+          "type": "frm",
+          "settings": {
+            "ani": "none",
+            "time": 6,
+            "btn_des": "2",
+            "btn_txt": "3",
+            "swatch_design": "8",
+            "style_color": "2",
+            "swatch_style": "1",
+            "swatch_size": "medium",
+            "show_qty": true,
+            "btn_atc_full": false,
+            "enable_payment_btn": false
+          }
+        },
+        "size": {
+          "type": "size",
+          "disabled": true,
+          "settings": {
+            "size_chart": "3",
+            "pos_sizeg": "1",
+            "sc_type": "1",
+            "page": "",
+            "size_ck": "",
+            "delivery": false,
+            "page_dr": "",
+            "ask": false
+          }
+        },
+        "meta": {
+          "type": "meta",
+          "disabled": true,
+          "settings": {
+            "show_pr_vendor": false,
+            "show_sku": false,
+            "show_barcode": false,
+            "show_available": false,
+            "show_category_product": false,
+            "show_tag_product": false
+          }
+        },
+        "social": {
+          "type": "social",
+          "disabled": true,
+          "settings": {
+            "class": "tc"
+          }
+        }
+      },
+      "block_order": [
+        "8affa375-77cb-449c-9275-6916112d20c2",
+        "title",
+        "pricereview",
+        "bread_pay_messaging_app_block_product_EcQL9i",
+        "des",
+        "custom_liquid_hHp83b",
+        "5cf6bfa6-dc14-4636-ae48-907f0e8a43fd",
+        "fe6d0c2f-5a2a-400d-a3c7-2a679ca86010",
+        "frm",
+        "size",
+        "meta",
+        "social"
+      ],
+      "settings": {
+        "pr_layout": "default",
+        "design_products": "4",
+        "size_img_pr": "2",
+        "nav_img_pr": "large",
+        "use_sticky_des": false,
+        "ratio_img_main": "ratio_imgtrue",
+        "img_size_main": "nt_contain",
+        "img_pos_main": "8",
+        "ratio_img_thumb": "ratio_img1",
+        "img_size_thumb": "nt_contain",
+        "img_pos_thumb": "8",
+        "pr_sidebar": "none",
+        "pr_size_sidebar": "2",
+        "breadcrumb_pr": true,
+        "back_next_pr": true,
+        "auto": false
+      }
+    },
+    "product-description": {
+      "type": "pr_description",
+      "blocks": {
+        "53e99c01-295d-4c96-bbaa-2c827d698880": {
+          "type": "html",
+          "disabled": true,
+          "settings": {
+            "title": "Shipping / Payment / Refund",
+            "page": "faq-inside-products"
+          }
+        }
+      },
+      "block_order": [
+        "53e99c01-295d-4c96-bbaa-2c827d698880"
+      ],
+      "disabled": true,
+      "settings": {
+        "des_pr_design": "1",
+        "show": true,
+        "bgcl": "#ffffff",
+        "bgclmb": "#ffffff",
+        "des_w": "1",
+        "des_mb": "2",
+        "auto": true,
+        "mg": "30px,,30px,",
+        "mg_mb": "0,,0,"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "show": true,
+        "title": "You may also like",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "display_type": "1",
+        "limit": 6,
+        "space": 30,
+        "col_pr": "2",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": false,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8"
+      }
+    },
+    "ecom_66593bc8d66f3888360b4273_section_QgtXbN": {
+      "type": "ecom-66593bc8d66f3888360b4273-section",
+      "settings": {}
+    },
+    "recently-viewed-products": {
+      "type": "recently_viewed",
+      "settings": {
+        "show": true,
+        "unavailable_prs": "show",
+        "title": "Recently viewed products",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "limit": 6,
+        "sortby": "3",
+        "space": 30,
+        "col_pr": "2",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": false,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8"
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_RccAA4",
+    "1724966846cbfafdae",
+    "main",
+    "product-description",
+    "product-recommendations",
+    "ecom_66593bc8d66f3888360b4273_section_QgtXbN",
+    "recently-viewed-products"
+  ]
+}

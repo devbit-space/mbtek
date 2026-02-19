@@ -1,0 +1,8 @@
+{% layout none %}
+{% assign hidden_handles = 'architectural-service-calculated' | split: ',' %}
+{% capture results %}{% paginate search.results by 50 %}{% capture next_page %}{% if paginate.next.is_link %}{{paginate.current_page | plus: 1}}{%else%}-1{%endif%}{% endcapture %}{% for product in search.results %}{% comment %}start BSS Commerce Hide Price{% endcomment %}{% assign bsshp = product | default: prod | default: item | default: recommendation %}{% assign collec = 0 %}{% assign collec_id_custom = 0 %}{% if collection %}{% assign collec = collection %}{% elsif block.settings.collection %}{% assign collec = block.settings.collection %}{% else if section.settings.collection %}{% assign collec = section.settings.collection %}{% endif %}{% capture hide_product %}{% render 'bsscommerce-hide-product', product: bsshp, collection: collec, collec_id_custom: collec_id_custom %}{% endcapture %}{% if hide_product contains "true" %}{% continue %}{% endif %}{% comment %}end BSS Commerce Hide Price{% endcomment %}{% if product.object_type == 'product' and hidden_handles contains product.handle %}{% continue %}{% endif %}"{{ product.id | json }}":{{ product.handle | json }}{% unless forloop.last %},{% endunless %}{% endfor %}{% endpaginate %}{% endcapture %}{% capture script %}SECOMAPP.productidCallback({"next_page":{{next_page}},"results_count":{{ search.results_count }},"terms":{{search.terms|json}}, "results":{ {{ results }} } });
+{% endcapture %}{{script}}
+{% comment %}
+Do not remove or edit this file, this file need for Freegifts Application searching products
+http://www.secomapp.com
+{%endcomment %}

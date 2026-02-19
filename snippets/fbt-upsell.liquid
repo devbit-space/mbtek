@@ -1,0 +1,249 @@
+<style>
+.fbt-container-all {
+  display: block;
+  margin: 1rem auto;
+}
+.fbt-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-areas:
+    "a b c"
+    "d e e";
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.fbt-item {
+  position: relative;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 250px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.fbt-item:nth-child(1) { grid-area: a; }
+.fbt-item:nth-child(2) { grid-area: b; }
+.fbt-item:nth-child(3) { grid-area: c; }
+.fbt-item:nth-child(4) { grid-area: d; }
+
+.fbt-summary {
+  grid-area: e;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.fbt-item img {
+  width: 100%;
+}
+
+.fbt-item input[type="checkbox"] {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  transform: scale(1.2);
+}
+
+p.fbt-title {
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-top: 4px;
+  margin-bottom: 0 !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* Número de líneas que querés mostrar */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.fbt-total {
+  font-weight: bold;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.fbt-button {
+  background-color: #ff6700;
+  border: none;
+  padding: 12px 24px;
+  font-weight: bold;
+  border-radius: 25px !important;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.fbt-button:hover {
+  background-color: #ff6700;
+}
+@media (max-width: 1145px) {
+  .fbt-container-all {
+    display: block;
+  }
+  .fbt-container {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "a b"
+      "c d"
+      "e e";
+    display: grid;
+    gap: 0.5rem;
+    width: 100%;
+    align-items: stretch;
+  }
+  .fbt-item {
+    width: 100% !important;
+    height: auto;
+    min-height: 250px;
+    box-sizing: border-box;
+    max-width: none;
+    display: flex;
+    flex-direction: column;
+  }
+  .fbt-info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+}
+</style>
+{% assign product1 = all_products['apollo-dhw120-max'] %}
+{% assign product2 = all_products['apollo-hydro-smart-station'] %}
+{% assign product3 = all_products['apollo-radiant-floor-thermostat'] %}
+{% assign product4 = all_products['manifold-station-all-in-one'] %}
+<section class="fbt-section">
+  <div class="fbt-header">
+    <h2>Frequently Bought Together</h2>
+  </div>
+  <div class="fbt-container-all"  data-section-id="{{ section.id }}">
+    <div class="fbt-container" id="fbt-products">
+      <!-- Product 1 -->
+      <a href="{{ product1.url }}" class="fbt-item" data-price="{{ product1.price | divided_by: 100.0 }}" data-variant-id="{{ product1.variants.first.id }}">
+        <input type="checkbox" class="fbt-checkbox" checked />
+        <img width="auto" height="auto"
+          src="{{ product1.featured_image | image_url: width: 400 }}"
+          alt="Product 1"
+        />
+        <div class="fbt-info">
+          <p class="fbt-title">{{  product1.title  }}</p>
+          <div id="priceProduct1">{{  product1.price | money  }}</div>
+        </div>
+      </a>
+
+      <!-- Product 2 -->
+      <a href="{{ product2.url }}" class="fbt-item" data-price="{{ product2.price | divided_by: 100.0 }}" data-variant-id="{{ product2.variants.first.id }}">
+        <input type="checkbox" class="fbt-checkbox" checked />
+        <img width="auto" height="auto"
+          src="{{ product2.featured_image | image_url: width: 400 }}"
+          alt="Product 2"
+        />
+        <div class="fbt-info">
+          <p class="fbt-title">{{  product2.title  }}</p>
+          <div id="priceProduct2">{{  product2.price | money  }}</div>
+        </div>
+      </a>
+
+      <!-- Product 3 -->
+      <a href="{{ product3.url }}" class="fbt-item" data-price="{{ product3.price | divided_by: 100.0 }}" data-variant-id="{{ product3.variants.first.id }}">
+        <input type="checkbox" class="fbt-checkbox" checked />
+        <img width="auto" height="auto"
+          src="{{ product3.featured_image | image_url: width: 400 }}"
+          alt="Product 3"
+        />
+        <div class="fbt-info">
+          <p class="fbt-title">{{  product3.title  }}</p>
+          <div id="priceProduct3">{{  product3.price | money  }}</div>
+        </div>
+      </a>
+
+      <!-- Product 4 -->
+      <a href="{{ product4.url }}" class="fbt-item" data-price="{{ product4.price | divided_by: 100.0 }}" data-variant-id="{{ product4.variants.first.id }}">
+        <input type="checkbox" class="fbt-checkbox" checked />
+        <img width="auto" height="auto"
+          src="{{ product4.featured_image | image_url: width: 400 }}"
+          alt="Product 4"
+        />
+        <div class="fbt-info">
+          <p class="fbt-title">{{  product4.title  }}</p>
+          <div id="priceProduct4">{{  product4.price | money  }}</div>
+        </div>
+      </a>
+      <div class="fbt-summary">
+        <p class="fbt-total">
+          Total price: <span id="fbt-total-price">$0.00</span>
+        </p>
+        <button class="fbt-button" id="fbt-add-to-cart">
+          Add selected to cart
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  // console.log("FBT script loaded"); // Este está bien
+  // const checkboxes = document.querySelectorAll(".fbt-checkbox");
+  // const totalEl = document.getElementById("fbt-total-price");
+  // const button = document.getElementById("fbt-add-to-cart");
+
+  // function updateTotal() {
+  //   let total = 0;
+  //   checkboxes.forEach((cb) => {
+  //     if (cb.checked) {
+  //       const item = cb.closest(".fbt-item");
+  //       const price = parseFloat(item.dataset.price);
+  //       total += price;
+  //     }
+  //   });
+
+  //   totalEl.textContent = `$${total.toFixed(2)}`;
+  // }
+
+  // function addUpsellSelectedToCart() {
+  //   const items = [];
+
+  //   checkboxes.forEach((cb) => {
+  //     if (cb.checked) {
+  //       const item = cb.closest(".fbt-item");
+  //       const variantId = item.dataset.variantId;
+  //       if (variantId) {
+  //         items.push({
+  //           quantity: 1,
+  //           id: parseInt(variantId),
+  //         });
+  //       }
+  //     }
+  //   });
+
+  //   console.log("Items to add:", items); // Este también está bien
+
+  //   fetch("/cart/add.js", {
+  //     method: "POST",
+  //     headers: { "Content-Type": "application/json" },
+  //     body: JSON.stringify({ items })
+  //   })
+  //     .then((res) => res.json())
+  //     .then((data) => {
+  //       console.log("Added to cart:", data);
+  //       if (typeof geckoShopify !== "undefined" && geckoShopify.CartDrawer) {
+  //         geckoShopify.CartDrawer.open();
+  //       } else {
+  //         window.location.href = "/cart";
+  //       }
+  //     })
+  //     .catch((err) => {
+  //       console.error("Error adding to cart:", err);
+  //       alert("There was an error adding the products to your cart.");
+  //     });
+  // }
+
+  // checkboxes.forEach((cb) => cb.addEventListener("change", updateTotal));
+  // button.addEventListener("click", addUpsellSelectedToCart);
+  // updateTotal();
+</script>

@@ -1,0 +1,163 @@
+{% comment %}
+ EComposer (https://ecomposer.io)
+ You SHOULD NOT modify source code in this page because
+ It is automatically generated from EComposer
+ At 2024-04-30 03:18:48
+ {% endcomment %} 
+ 
+ {% assign ecom_root_url = routes.root_url %}
+ {% if ecom_root_url != '/'%}
+ {% assign ecom_root_url = routes.root_url | append: '/' %}
+ {% endif %}
+ <link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.6" /><noscript><link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.6" /></noscript>
+{%capture section_id %}ecom-rebate-not-available-page{% endcapture%}{% if section and section_id == section.id and headless == true %}
+{{ content_for_header }}
+{% render 'ecom_header', ECOM_THEME: true %}{% endif %}<link href="https://fonts.googleapis.com/css?family=Epilogue:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/>
+{{'ecom-661d6447c909c90b1100dfa4.css' | asset_url | stylesheet_tag }}
+<script src="{{'ecom-661d6447c909c90b1100dfa4.js' | asset_url }}" defer="defer"></script>
+<script type="text/javascript" class="ecom-page-info">
+ window.EComposer = window.EComposer || {};
+ window.EComposer.TEMPLATE_ID="661d6447c909c90b1100dfa4";
+ window.EComposer.PAGE = {"template_id":"661d6447c909c90b1100dfa4","title":"Rebate Not Available","type":"page","slug":"ecom-rebate-not-available","plan_id":5};
+ </script>
+<div class="ecom-builder" id="ecom-rebate-not-available"><div class="ecom-sections" data-section-id="{{section.id}}"><section class="ecom-row ecom-core ecom-section ecom-huiqk966xmt" data-id="ecom-huiqk966xmt" style="z-index: inherit;"><div data-deep="1" class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-emx13snc5yi"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__column--wrapper" style=""><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block ecom-yf1d2466mwk" data-core-is="block"><div class="ecom__element ecom-element element__text" data-stopdrag="" deep="1"><div class="text-content ecom-html has-drop-cap-view-framed">Thank you<br></div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-nql7opu1gpd" data-core-is="block"><div class="ecom__element ecom-element element__text" data-stopdrag="" deep="1"><div class="text-content ecom-html has-drop-cap-view-framed">At this time we do not have a rebate program available for your state.</div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-x8x4yyinau" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="1">
+<div class="divider-container" style="position: relative; width: 95%; max-width: 768px; height: 48px; margin: 1rem auto; display: flex; justify-content: center; align-items: center;">
+ <div class="divider-img" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 48px; height: 48px; border-radius: 50%; background-color: white; box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.3); z-index: 1; display: flex; justify-content: center; align-items: center;">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/logo_symbol_only.webp" alt="Logo" style="width: 18px; height: auto; border-radius: 50%;">
+ </div>
+ <hr class="divider-line" style="width: 100%; height: 1px; background: linear-gradient(to left, transparent 0%, rgba(204, 204, 204, 0.6) 25%, #ccc 20%, rgba(204, 204, 204, 0.6) 80%, transparent 100%); border: none; z-index: 0;">
+</div>
+
+</div></div> <div class="ecom-block ecom-core core__block ecom-vcjlyv7g6oj" data-core-is="block"><div class="ecom__element ecom-element element__text" data-stopdrag="" deep="1"><div class="text-content ecom-html has-drop-cap-view-framed">We’re constantly expanding the availability of our Apollo Products to be participant of these rebate programs. 
+Please enter your email below and let us know if you’d like to be notified when our Apollo Products are participant for rebate program within your area</div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-x7auzpa8nqk" data-core-is="block"><div class="ecom-element ecom-shopify ecom-shopify__global-block" deep="1"><div class="ecom-element ecom-shopify ecom-shopify__global-block__wrapper">
+ 
+ {%- render 'ecom-white-centered-logos-for-heros-block' -%}
+ 
+ </div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-q1lm7q5j0w" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="1"><script>
+ 
+ document.addEventListener("DOMContentLoaded", function() {
+ 
+ const widgets = [
+ "#shopify-block-12120936241911852800 > section > div",
+ ".needsclick",
+ "#shopify-block-10956798698494376089 > div > div.cta_group_preview.display_desktop.vertical.position_right.medium.style2.rotate_",
+ "body > div.doubly-float",
+ ];
+ 
+ function eliminarWidgets(widgets, counter = 5) {
+ if (counter <= 0) return; 
+ 
+ let remainingWidgets = [];
+ 
+ widgets.forEach(selector => {
+ const element = document.querySelector(selector);
+ if (element) {
+ element.parentNode.removeChild(element);
+ console.log(`Elemento eliminado: ${selector}`);
+ } else {
+ console.log(`No se encontró el elemento con el selector: ${selector}`);
+ remainingWidgets.push(selector); 
+ }
+ });
+ 
+ if (remainingWidgets.length > 0) {
+ setTimeout(() => eliminarWidgets(remainingWidgets, counter - 1), 500); 
+ }
+ }
+ 
+ eliminarWidgets(widgets);
+ 
+ 
+ });
+
+
+</script> 
+
+<style>
+
+ #tidio-chat-iframe, .needsclick.kl-teaser-RiNKJN {
+ display: none;
+ }
+
+</style></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </section><section class="ecom-row ecom-core ecom-section ecom-bum6h9lhyes" data-id="ecom-bum6h9lhyes" style="z-index: inherit;"><div data-deep="1" class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-b5c55gdhibt"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__column--wrapper" style=""><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-re8lfg4lz5f" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-ecrtw61sjyu" data-id="ecom-ecrtw61sjyu" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-fi0ew6wcdb"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__column--wrapper" style=""><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-mv1kbd8h1n" data-core-is="block"><div class="ecom__element ecom-element element__text" data-stopdrag="" deep="2"><div class="text-content ecom-html has-drop-cap-view-framed">Notify me when it's available</div></div></div> <div class="ecom-block ecom-core core__block ecom-66w4vxgk327" data-core-is="block"><div class="ecom__element ecom-element element__text" data-stopdrag="" deep="2"><div class="text-content ecom-html has-drop-cap-view-framed">Be the first to know about rebates in your state! Leave your email below to receive updates.</div></div></div> <div class="ecom-block ecom-core core__block ecom-dpaewvb1e1" data-core-is="block"><div class="ecom-element ecom-shopify-elements ecom-shopify__newsletter-form" deep="2"><div class="ecom-shopify__newsletter-form-wrapper ecom-w__full"><div class="ecom-shopify__newsletter-form-container"><div>
+ {% form 'customer', action:'/contact', class: 'ecom-shopify__newsletter-form' ,data-ec-tracking-id:'waiting_rebate_form',id:'newsletter-form-ecom-dpaewvb1e1' %}
+ <input type="hidden" name="contact[tags]" value="waiting-rebate" />
+ <div class="ecom-newsletter-form-content-wrap">
+ <div class="ecom-newsletter-form-content">
+ <input
+ id="ECom-NewsletterForm-ecom-dpaewvb1e1"
+ type="email"
+ name="contact[email]"
+ class="ecom-shopify__newsletter-form-field--input"
+ value="{{ form.email }}"
+ aria-required="true"
+ autocorrect="off"
+ autocapitalize="off"
+ autocomplete="email"
+ {% if form.errors %}
+ aria-invalid="true"
+ {% endif %}
+ placeholder="Your Email Here"
+ required
+ >
+ <button type="submit" class="ecome-shopify__newsletter__button" name="commit">
+ <span> Subscribe </span>
+ <span class="ecom-shopify__newsletter__button-icon"> </span>
+ </button>
+ </div>
+ 
+ </div>
+ 
+ 
+ {%- if form.posted_successfully? or EComBuilderMode == true and false -%}
+ <div class="ecom-shopify__newsletter-form-success" {% unless EComBuilderMode %}tabindex="-1"{% endunless %}>
+ Subscribed successfully!
+ </div>
+ {%- endif -%}
+ {%- if form.errors or EComBuilderMode == true and false -%}
+ <div class="ecom-shopify__newsletter-form-message">
+ <h2 class="ecom-shopify__newsletter-form-status-error" role="alert" {% unless EComBuilderMode %}tabindex="-1"{% endunless %}>
+ Opps!. An error has occurred
+ </h2>
+ <p class="ecom-shopify__newsletter-form-detail-error">
+ {% if EComBuilderMode %}
+ This is example error text when missing email field
+ {% endif %}
+ {{ form.errors.translated_fields['email'] | capitalize }} {{ form.errors.messages['email'] }}
+ </p>
+ </div>
+ {%- endif -%}
+ <div class="ecom-shopify__newsletter-form-message ecom-dn">
+ <p class="ecom-shopify__newsletter-form-detail-error">
+ Email have already subscribed!
+ </p>
+ </div>
+ {% endform %}
+ </div></div></div></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </section><section class="ecom-row ecom-core ecom-section ecom-a5bez78719k" data-id="ecom-a5bez78719k" style="z-index: inherit;"><div data-deep="1" class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-tlaeigp6p1"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__column--wrapper" style=""><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-qxam32wpkii" data-core-is="block"><div class="ecom-element ecom-shopify ecom-shopify__global-block" deep="1"><div class="ecom-element ecom-shopify ecom-shopify__global-block__wrapper">
+ 
+ {%- render 'ecom-rebate-partners-block' -%}
+ 
+ </div></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </section><section class="ecom-row ecom-core ecom-section ecom-yvq1awnm0d" data-id="ecom-yvq1awnm0d" style="z-index: inherit;"><div data-deep="1" class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-ajk50rbgfn"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__column--wrapper" style=""><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-pwhhf1ghsy" data-core-is="block"><div class="ecom-element ecom-shopify ecom-shopify__global-block" deep="1"><div class="ecom-element ecom-shopify ecom-shopify__global-block__wrapper">
+ 
+ {%- render 'ecom-global-contact-form-section-block' -%}
+ 
+ </div></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </section>
+</div></div>
+{% schema %}
+{
+ "name": "Rebate Not Available",
+ "locales": {},
+ "settings": [
+ {
+ "type": "header",
+ "content": "The section was generated by [Ecomposer](https:\/\/ecomposer.io).",
+ "info": "\n EComposer is a Visual Page Builder app on Shopify AppStore.\n It provides 100+ pre-built templates in library,\n so you can build unlimited pages that you can imagine with it.\n Please don't add Shopify sections to EComposer's page in the theme customize. If you do this, Shopify sections will be deleted when you republish your page in EComposer\n "
+ },
+ {
+ "type": "header",
+ "content": "[EDIT WITH EComposer APP \u2192](https:\/\/ecomposer.app\/shop?open_builder=1&page=page&id=661d6447c909c90b1100dfa4&utm_source=theme-customize)",
+ "info": "(*You must install the app to start editing this section [Learn more](https:\/\/help.ecomposer.io\/docs\/getting-started\/installation\/))"
+ }
+ ]
+}
+{% endschema %}

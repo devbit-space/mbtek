@@ -1,0 +1,145 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "cat_heading": {
+      "type": "cat_heading",
+      "blocks": {
+        "cc30e06b-26b5-4d95-8a6d-a3c0ba6bb5b1": {
+          "type": "1",
+          "settings": {}
+        },
+        "b9fa77af-4041-42da-b41c-1df6ade5dbbd": {
+          "type": "2",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "cc30e06b-26b5-4d95-8a6d-a3c0ba6bb5b1",
+        "b9fa77af-4041-42da-b41c-1df6ade5dbbd"
+      ],
+      "settings": {
+        "shown": true,
+        "image": "shopify://shop_images/main-background-banner.jpg",
+        "use_specify_image": false,
+        "parallax": false,
+        "color": "#000000",
+        "overlay": 54,
+        "padding": 50,
+        "paddingmb": 50,
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "bg_att": "scroll"
+      }
+    },
+    "5a0a5fa2-243a-4037-9111-70cb712de18e": {
+      "type": "custom_html",
+      "settings": {
+        "code": "<spacer> </spacer>",
+        "layout": "container",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "cat_shop": {
+      "type": "cat_shop",
+      "blocks": {
+        "f716f3b6-92e6-4798-9385-72a9a20e58b3": {
+          "type": "cat",
+          "settings": {
+            "collection": "air-to-water-heat-pumps",
+            "icon": ""
+          }
+        },
+        "cat_Y4MPYP": {
+          "type": "cat",
+          "settings": {
+            "collection": "accessories-boilers",
+            "icon": "list"
+          }
+        },
+        "cat_MgeqMU": {
+          "type": "cat",
+          "settings": {
+            "collection": "parts-hp",
+            "icon": "tools"
+          }
+        }
+      },
+      "block_order": [
+        "f716f3b6-92e6-4798-9385-72a9a20e58b3",
+        "cat_Y4MPYP",
+        "cat_MgeqMU"
+      ],
+      "settings": {
+        "shown": true,
+        "source": "2",
+        "sort": "alphabetical"
+      }
+    },
+    "des": {
+      "type": "main-des-collection",
+      "settings": {
+        "show_des": true
+      }
+    },
+    "sub": {
+      "type": "sub-collections",
+      "disabled": true,
+      "settings": {
+        "show_sub": false,
+        "layout": "default",
+        "cat_design": "5",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "3",
+        "col_mb": "6",
+        "pr_txt": "products",
+        "use_eq_height": true,
+        "image_ratio": "ratio1_1"
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "shop_layout": "default",
+        "shop_des": "default",
+        "limit": 12,
+        "space": 50,
+        "use_pagination": "default",
+        "use_bar_lm": true,
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_contain",
+        "image_position": "8",
+        "isitd": "yes"
+      }
+    }
+  },
+  "order": [
+    "cat_heading",
+    "5a0a5fa2-243a-4037-9111-70cb712de18e",
+    "cat_shop",
+    "des",
+    "sub",
+    "main"
+  ]
+}

@@ -1,0 +1,28 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "layout": "theme",
+  "sections": {
+    "appointments_iframe": {
+      "type": "appointments-iframe",
+      "settings": {
+        "iframe_src": "https://mbtek-forms.vercel.app/forms/general-lead-form",
+        "height": "1400px",
+        "layout": "nt_full",
+        "cl_bg": "#ffffff",
+        "mg": "0,,,",
+        "pd": "0,,,",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": ["appointments_iframe"]
+}

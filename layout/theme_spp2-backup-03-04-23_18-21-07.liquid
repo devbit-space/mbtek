@@ -1,0 +1,311 @@
+<!doctype html>
+<html class="no-js" lang="{{ request.locale.iso_code }}">
+  <head>
+  <script src="//scripts.iconnode.com/105403.js"></script>
+  <meta name="ahrefs-site-verification" content="2281cf5c72fd33f6f4cd6986fd4883ff3eba2aac836e0873d55be49131f1460e">
+    {% unless template contains 'cart' %}
+    {{ 'prefetch.js' | asset_url | script_tag }}
+    {% endunless %}
+    {% include 'dataLayer-allPages' %}
+    <meta name="google-site-verification" content="59Ah5ThRc1dOW85jpUM8fqoq6cJKvuLJuLECnSv2rXQ">
+    {%- render 'ecom_header' -%}
+    <!-- Microsoft Bing Advertising -->
+    <script>
+      function uet_report_conversion() {
+        window.uetq = window.uetq || [];
+        window.uetq.push("event", "purchase", {"revenue_value":"1","currency":"USD"});
+      }
+    </script>
+    <!-- End of Microsoft Bing Advertising -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1, shrink-to-fit=no, user-scalable=no">
+    <!-- <meta name="theme-color" content="{{ settings.color_primary }}"> -->
+    <meta name="format-detection" content="telephone=no">
+    <link rel="canonical" href="{{ canonical_url }}">
+    <link rel="prefetch" as="document" href="https://{{shop.domain}}">
+    <link rel="dns-prefetch" href="https://cdn.shopify.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+    <link rel="preconnect" href="https://monorail-edge.shopifysvc.com">
+    {%- if settings.font_source == '1' %}
+      {%- assign header_font = settings.fnt_heading -%}
+      {%- assign base_font = settings.fnt_bd -%}
+      {%- assign base_font_bold = base_font | font_modify: 'weight', 'bold' -%}
+      <link rel="dns-prefetch" href="https://fonts.shopifycdn.com" crossorigin>
+      <link rel="preconnect" href="https://fonts.shopify.com" crossorigin>
+      <link rel="preload" as="font" href="{{ header_font | font_url }}" type="font/woff2" crossorigin>
+      <link rel="preload" as="font" href="{{ base_font | font_url }}" type="font/woff2" crossorigin>
+      <link rel="preload" as="font" href="{{ base_font_bold | font_url }}" type="font/woff2" crossorigin>
+    {%- else -%}
+      <link rel="dns-prefetch" href="https://fonts.googleapis.com" crossorigin>
+      <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+      <link rel="dns-prefetch" href="https://fonts.gstatic.com" crossorigin>
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    {%- endif -%}
+    <link rel="preload" as="style" href="{{ 'pre_theme.min.css' | asset_url }}">
+    <link rel="preload" as="style" href="{%- render 'enable_minify' with 'css' ,nameFile:'theme.css' -%}">
+    {%- capture seo_title -%}
+    {%- if template == 'search' and search.performed == true -%}{{ 'general.search.heading' | t: count: search.results_count }}: {{ 'general.search.results_with_count' | t: terms: search.terms, count: search.results_count }}{%- elsif template == 'search.wish' %}{{ 'general.meta.wishlist' | t }}{%- elsif template == 'search.compe' %}{{ 'general.meta.compare' | t }}{%- else -%}{{ page_title }}{%- endif -%}
+    {%- if current_tags -%}{%- assign meta_tags = current_tags | join: ', ' %} &ndash; {{ 'general.meta.tags' | t: tags: meta_tags -}}{%- endif -%}
+    {%- if current_page != 1 %} &ndash; {{ 'general.meta.page' | t: page: current_page }}{%- endif -%}
+    {%- assign escaped_page_title = page_title | escape -%}
+    {%- unless escaped_page_title contains shop.name %} &ndash; {{ shop.name }}{%- endunless -%}
+  {%- endcapture -%}
+    <title>{{ seo_title | strip }}</title>
+    {%- if page_description -%}
+      <meta name="description" content="{{ page_description | escape }}">
+    {%- elsif collection.current_type or collection.current_vendor -%}
+      <meta name="description" content="{{ shop.description | default: shop.name | escape }}">
+    {%- endif -%}
+    {%- if settings.favicon != blank -%}
+      <link rel="shortcut icon" type="image/png" href="{{ settings.favicon | img_url: '32x' }}">
+    {%- endif -%}
+    {%- if settings.favicon_apple != blank -%}
+      <link
+        rel="apple-touch-icon-precomposed"
+        type="image/png"
+        sizes="152x152"
+        href="{{ settings.favicon_apple | img_url: '152x' }}"
+      >
+    {%- endif -%}
+    {%- liquid
+      assign t_name = request.page_type
+      assign body_img = settings.body_bg_image
+      render 'social-meta-tags', t_name: t_name
+      render 'head_assets', t_name: t_name
+      capture class_body_theme
+        render 'class_body_theme', t_name: t_name, body_img: body_img
+      endcapture
+    -%}
+
+    {{ content_for_header }}
+
+    <style>
+
+          @media (max-width: 786px){
+      .cat_toolbar.fl_center.al_center.mt__30 {
+          position: absolute;
+          width: 48%;
+          left: 0;
+          top: -62px;
+      }
+            div#cat_shopify {
+          position: absolute;
+          top: 48px;
+          background: #fff;
+          z-index: 99;
+          right: 3%;
+          border: 1px solid darkgrey;
+          padding: 0 12px;
+          border-radius: 20px;
+      }
+            .cat_toolbar.fl_center.al_center.mt__30.default-col{
+            	top: -102px !important;
+            }
+
+            .cat_sortby.cat_sortby_js.dn {
+                display: block;
+              position: relative;
+          top: -16px;
+            }
+
+            .not-default .pr_grid_item.product:first-child{
+            		margin-top: 50px;
+            	}
+
+            .not-default .pr_grid_item.product:nth-child(2){
+            		margin-top: 50px;
+            	}
+
+      }
+          #w3-product-accessories {
+            order: -2;
+          }
+          #availablefromGS {
+            order: -1;
+            margin-bottom: 0 !important;
+          }
+
+          .gPreorderClone.gPreorderBtn {
+            width: auto;
+            max-width: 100%;
+            text-transform: uppercase;
+            height: fit-content;
+            border-radius: 40px!important;
+            margin-top: 0;
+            order: 2;
+            cursor: pointer;
+            padding: 5px 25px;
+            font-size: 14px;
+            font-weight: 600;
+            min-height: 40px;
+            display: flex;
+            align-items: center;
+          }
+    </style>
+
+    <script>
+      function new_ftn(el){
+
+
+
+              $(el).next().slideToggle("fast");
+
+
+      }
+
+      console.log("check " + "{{ collection.template_suffix }}");
+    </script>
+    <style>
+      {% if template contains 'collection'%}
+
+        {% if collection.template_suffix == 'eko-duo' or collection.template_suffix == 'pellet' or collection.template_suffix == 'uni-and-pro' or collection.template_suffix == 'solid-fuel-boilers' %}
+
+        @media (max-width: 786px){
+          .cat_toolbar.fl_center.al_center.mt__30 {
+              top: -62px;
+          }
+          .pr_grid_item.product:first-child{
+          		margin-top: 50px;
+          	}
+
+          .pr_grid_item.product:nth-child(2){
+          		margin-top: 50px;
+          	}
+
+        }
+
+        {% endif %}
+
+      {% endif %}
+    </style>
+
+    {% render 'gsf-conversion-pixels' %}
+    <!-- GSSTART Coming Soon code start. Do not change -->
+    <script type="text/javascript">
+      gsProductByVariant = {}; {% if product.id > 1 %}{% for variant in product.variants %} gsProductByVariant[{{variant.id}}] = {% if variant.available %} 1 {% else %} 0 {% endif %}; {% endfor %}{% endif %}  gsProductCSID = "{{ product.id }}"; gsDefaultV = "{{ product.selected_or_first_available_variant.id }}";
+    </script>
+    <script
+      type="text/javascript"
+      src="https://gravity-software.com/js/shopify/pac_shop34465.js?v=58f90fc3a02fc01dc7428ab54653c2c4"
+    ></script>
+    <!-- Coming Soon code end. Do not change GSEND -->
+    {% render 'saleboost_st' %}
+
+    <style>
+      @media (max-width: 1024px){
+        .des_style_1.des_mb_2.ul_tabs {
+            display: block !important;
+              opacity: 0;
+       height: 0;
+        }
+      }
+    </style>
+
+<meta name="facebook-domain-verification" content="lurovceq5gjydw4lkww2lwgnaqvqwz" />
+
+    
+  {% include 'scapp-customerinfo' %} 
+</head>
+  <body {{ class_body_theme | strip_newlines- }}>
+    {%- render 'lazypreload' -%}
+    <div id="nt_wrapper">
+      {%- render 'header', t_name: t_name -%}
+      <div id="nt_content">
+        {{ content_for_layout }}
+        {%- if request.design_mode %}{% render 'render_temp' %}{% endif -%}
+      </div>
+
+      {% if template == 'index' %}
+        {% render 'judgeme_widgets', widget_type: 'judgeme_featured_carousel', concierge_install: true %}
+      {% endif %}
+      <footer id="nt_footer" class="bgbl footer-1">
+        {%- section 'footer_top' -%}
+        {%- section 'footer_bot' -%}
+      </footer>
+    </div>
+    {%- render 'div_html', t_name: t_name -%}
+
+    {%- render 'ecom_footer' -%}
+    {% comment %}  {% endcomment %}
+
+    {% render 'globo.preorder.script' %}
+    <script>
+      window.GloboPreorderParams = window.GloboPreorderParams || {};
+
+      window.GloboPreorderParams.advancedSettings = window.GloboPreorderParams.advancedSettings || {};
+      window.GloboPreorderParams.advancedSettings.isDuplicateBtn = false;
+
+      document.addEventListener("globo.preorder.show.preorder", function(e) {
+        e.detail.form.find('.gPreorderMessageClone').length == 0 && e.detail.form.find('.gPreorderBottomMessage').clone().addClass('gPreorderMessageClone').insertBefore(e.detail.form.find('.gPreorderClone').length ? e.detail.form.find('.gPreorderClone') : e.detail.form.find('.gPreorderBtn'));
+        e.detail.form.find('.gPreorderBottomMessage').not('.gPreorderMessageClone').remove();
+      });
+
+      document.addEventListener("globo.preorder.form.payment", function(e) {
+        const form = e.detail.form;
+        console.log(form.find('.gPreorderBtn').first())
+        form.find('.gPreorderClone').length == 0 && $('<div class="gPreorderClone ' + form.find('.gPreorderBtn').first().attr('class') + '">' + '<span>' + form.find('.gPreorderBtn').first().text() + '</span>' + '</div>').insertAfter(form.find('.gPreorderBtn').first().not('.gPreorderClone')).removeClass('single_add_to_cart_button button js_frm_cart')
+        form.find('.gPreorderBtn').first().not('.gPreorderClone').addClass('gPreorderHidden')
+      });
+
+      document.addEventListener("globo.preorder.form.default", function(e) {
+        const form = e.detail.form;
+        form.find('.gPreorderBtn').not('.gPreorderClone').removeClass('gPreorderHidden').addClass('single_add_to_cart_button button js_frm_cart')
+        form.find('.gPreorderClone').remove();
+      });
+    </script>
+
+    <!-- sh-ssp-added -->
+    {% render 'sh-ssp-theme-snippet' %}
+    <!-- /sh-ssp-added -->
+
+    {{ '//cdn.shopify.com/s/files/1/0194/1736/6592/t/1/assets/booster-page-speed-optimizer.js?23' | script_tag }}
+    {{ 'footer.js' | asset_url | script_tag | replace: 'src', 'defer src' }}
+
+
+<script>window[['CHIPBOT','DOMAIN','ID'].join('_')] = 'dom_hlLbPxVQNttj';!function(c,h,i,p,b,o,t){o=h.createElement(i),t=h.getElementsByTagName(i)[0],o.async=1,o.src="https://static.getchipbot.com/edge/p/chipbot.js",t.parentNode.insertBefore(o,t)}(window,document,"script");</script>
+
+    <!-- Start of HubSpot Embed Code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/24467819.js"></script>
+<!-- End of HubSpot Embed Code -->
+    
+  </body>
+</html>
+
+<style>
+  #purchase_codet4:not(.hidden):not(.hide) {
+  display: none !important;
+  }
+  #purchase_codet4{
+  display: none !important;
+  }
+</style>
+
+<script>
+  if (window.innerWidth > 640) {
+    document.querySelector(".jdgm-preview-badge").addEventListener("click", function() {
+      var reviewsTab = document.querySelectorAll(".tabs__navs--items .tabs__nav")[2];
+      var isOpen = reviewsTab.getAttribute("aria-expanded") == "true" ? true : false;
+      if (!isOpen) {
+        reviewsTab.click();
+      }
+    });
+  }
+  if (window.innerWidth < 640) {
+  document.querySelector(".jdgm-preview-badge").addEventListener("click", function() {
+      var reviewsTab = document.querySelector(".panel entry-content sp-tab des_mb_2 des_style_1 dn clicked_accordion active");
+      var isOpen = reviewsTab.getAttribute("aria-expanded") == "true" ? true : false;
+      if (!isOpen) {
+        reviewsTab.click();
+      }
+    });
+  }
+</script>
+
+<script>
+  	function scrollToWid() {
+  setTimeout(function(){ $(".jdgm-all-reviews-text").on('click', function() {
+        $('.jdgm-carousel-wrapper')[0].scrollIntoView({behavior: "smooth", inline: "nearest"});
+      }); }, 500);
+  }
+  window.onload = scrollToWid;
+</script>

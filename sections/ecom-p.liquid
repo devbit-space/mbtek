@@ -1,0 +1,306 @@
+            {% assign ecom_root_url = routes.root_url %}
+            {% if ecom_root_url != '/'%}
+                {% assign ecom_root_url = routes.root_url | append: '/' %}
+            {% endif %}
+        <link rel="stylesheet" id="ecom-vendors-slider_css" href="https://cdn.ecomposer.app/vendors/css/ecom-swiper-bundle.min.css" /><link rel="stylesheet" id="ecom-vendors-popup_css" href="https://cdn.ecomposer.app/vendors/css/ecom-popup.css" /><link rel="stylesheet" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.0.1" />{%capture section_id %}ecom-p{% endcapture%}{% if section and section_id == section.id and headless != true %}
+{{ content_for_header }}
+{% render 'ecom_header', ECOM_THEME: true %}{% endif %}<link href="https://fonts.googleapis.com/css?family=Jost:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Nunito+Sans:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/>
+{{'ecom-62b23db5f903362bbd7426c6.css'  | asset_url | stylesheet_tag }}
+<script type="text/javascript" id="ecom-page-info">
+                    window.EComposer = window.EComposer || {};
+                    window.EComposer.TEMPLATE_ID="62b23db5f903362bbd7426c6";
+                    window.EComposer.TEMPLATE = {"template_id":"62b23db5f903362bbd7426c6","title":"Phoenix","type":"product","slug":"ecom-p","plan_id":1};
+            </script>
+{% render "ecom_template_product_before", product:product %}<div class="ecom-builder" id="ecom-p"><div class="ecom-sections">
+                    {% comment %}
+                        // Reactive
+                        * this.data.settings.product
+                    {% endcomment  %}
+                    {% liquid
+                        if request.page_type != 'product' or product == blank
+                            assign selected_product = 'pellet-95'
+                            if selected_product == blank or selected_product == '' or all_products[selected_product] == blank
+                                assign product = collections['all'].products.first
+                            else
+                                assign product = all_products[selected_product]
+                                if product.id == blank
+                                    assign product = collections['all'].products.last
+                                endif
+                            endif
+                        endif
+                    %}
+                    {%- if product != blank -%}
+                        {%- form 'product', product,class: "ecom-product-form ecom-product-form--single ecom-click", product_id: product.id, data-product_id: product.id,data-product-id: product.id, data-handle: product.handle-%}
+
+                 <section class="ecom-row ecom-core ecom-section ecom-tkzp20en" data-id="ecom-tkzp20en" style="z-index: 0;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-gf7vmoip"><div class="core__column--wrapper"><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-c915befv" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-j7xhb1ba" data-id="ecom-j7xhb1ba" style="z-index: 0;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first ecom-m52efl6j"><div class="core__column--wrapper"><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-gffzkrs3" data-core-is="block"><div class="ecom-element ecom-product-single ecom-product-single__media" deep="2"><div class="ecom-product-single__media-wrapper"><div class="ecom-product-single__media-container ecom-product-single__media--slider ecom-product-single__media--horizontal"><div class="ecom-product-single__media--featured ecom-swiper-container" data-breakpoints="{&quot;0&quot;:{&quot;__screen_name&quot;:&quot;mobile&quot;},&quot;768&quot;:{&quot;__screen_name&quot;:&quot;tablet&quot;},&quot;1025&quot;:{&quot;__screen_name&quot;:&quot;desktop&quot;}}" data-priority="variant">
+                    {% comment %}
+                        Reactivity
+                        *this.data.settings.image_action
+                        *this.data.settings.enable_zoom
+                    {% endcomment %}
+                    <div class="ecom-swiper-wrapper ecom-product-single__media--images">
+                        {% for image in product.images%}
+                            <div class="ecom-product-single__media--image ecom-swiper-slide ecom-image-align ecom-product-single__media--image"  data-index="{{forloop.index0}}"  data-variant_id="{{ image.variants | map:'id' | join: ','  }}">
+                                <img class="ecom-image-default"  src="{{ image | img_url: "2048x2048"}}" alt="{{ image.alt | escape }}" {% unless forloop.first %} {% unless EComBuilderMode %} loading="lazy" {% endunless %} {% endunless%} />
+                            </div>
+                        {% endfor %}
+                        {%- for media in product.media -%}
+                            {% case media.media_type %}
+                                {% when 'image' %}
+                                    {% continue %}
+                                {% when 'external_video'%}
+                                    <div class="ecom-product-single__media--image ecom-swiper-slide ecom-image-align ecom-product-single__media---external-video ecom-product-single__media--full" data-position="{{media.position}}" style="padding-top: {{ 1 | divided_by: media.aspect_ratio | times: 100 }}%;">
+                                        {{ media | external_video_tag: image_size:'master' }}
+                                    </div>
+                                {% when 'video' %}
+                                    <div data-stopdrag="true" class="ecom-product-single__media--image ecom-swiper-slide ecom-image-align ecom-product-single__media--video ecom-product-single__media--full ecom-swiper-no-swiping" data-position="{{media.position}}" {% comment %}style="padding-top: {{ 1 | divided_by: media.aspect_ratio | times: 100 }}%;"{% endcomment %}>
+                                        {{ media | video_tag: image_size:'master', class: 'media-video', controls: undefined, autoplay: undefined, mute: undefined }}
+                                        
+                                                <button  class="ecom-product-single__media--play-control" type="button">
+                                                    <span class="ecom-product-single__media--play-control-wrapper">
+                                                        <span class="visually-hidden">Play video</span>
+                                                        
+                                                    </span>
+                                                </button>
+                                            
+                                    </div>
+                                {% when 'model' %}
+                                    <div class="ecom-product-single__media--image ecom-swiper-slide ecom-image-align ecom-swiper-no-swiping  ecom-product-single__media--model ecom-product-single__media--full" data-stopdrag="true" data-position="{{media.position}}">
+                                        <div class="ecom-product-single__media--model-wrapper" style="padding-top: 100%">
+                                            {{ media | model_viewer_tag: image_size:'master', reveal: 'interaction', toggleable: true, data-model-id: media.id }}
+                                        </div>
+                                    </div>
+                                {% else %}
+                                    <div data-media-type="{{media.media_type}}" class="ecom-product-single__media--image ecom-swiper-slide ecom-image-align ecom-swiper-no-swiping ecom-product-single__media--full" data-position="{{media.position}}">
+                                        <div class="ecom-product-single__media" style="padding-top: {{ 1 | divided_by: media.aspect_ratio | times: 100 }}%;">
+                                            {{ media | media_tag: image_size:'master', class: 'ecom-product-single__media--item' }}
+                                        </div>
+                                    </div>
+                                {% endcase %}
+                            {%- endfor -%}
+                        </div>
+
+                        
+                <div class="ecom-swiper-pagination"></div>
+                <div class="ecom-swiper-button-next ecom-swiper-controls" style="display: flex">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                </div>
+                <div class="ecom-swiper-button-prev ecom-swiper-controls" style="display: flex">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                    </svg>
+                </div>
+                
+                    </div><div class="ecom-product-single__media--thumbs ecom-swiper-container" data-breakpoints="{&quot;0&quot;:{&quot;__screen_name&quot;:&quot;mobile&quot;,&quot;slidesPerView&quot;:4,&quot;thumbnail_position&quot;:&quot;column&quot;},&quot;768&quot;:{&quot;__screen_name&quot;:&quot;tablet&quot;,&quot;slidesPerView&quot;:4,&quot;thumbnail_position&quot;:&quot;column&quot;},&quot;1025&quot;:{&quot;__screen_name&quot;:&quot;desktop&quot;,&quot;slidesPerView&quot;:4,&quot;thumbnail_position&quot;:&quot;column&quot;}}">
+                    <div class="ecom-swiper-wrapper">
+                        {% for image in product.images%}
+                            <div class="ecom-product-single__media--thumbnail ecom-swiper-slide"  data-variant_id="{{ image.variants | map:'id' | join:','  }}">
+                                <img
+                                    class="ecom-product-thumbnail"
+                                    src="{{ image | img_url: 'x'  }}"
+                                    alt="{{ image.alt  }}"
+                                />
+                            </div>
+                        {% endfor %}
+                        {%- for media in product.media -%}
+                            {% if media.media_type != 'image' %}
+                                <div class="ecom-product-single__media--thumbnail ecom-swiper-slide">
+                                    <div class="ecom-product-single__media--thumbnail--icon">
+                                        {% if media.media_type == 'model' %}
+                                             
+                                        {% else %}
+                                            
+                                        {% endif %}
+                                    </div>
+                                    <img src="{{ media.preview_image | img_url: 'x'  }}"   alt="{{ media.alt }}" />
+                                </div>
+                            {% endif %}
+                        {%- endfor -%}
+                        </div>
+                        
+                <div class="ecom-swiper-button-next ecom-swiper-controls-thumb" style="display: none">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                </div>
+                <div class="ecom-swiper-button-prev ecom-swiper-controls-thumb" style="display: none">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                    </svg>
+                </div>
+                
+                    </div></div></div><div class="ecom-hidden-content">
+                        <script type="application/json" id="Product-model-{{ product.id }}">
+                            {{ product.media | where: 'media_type', 'model' | json }}
+                        </script>
+                    </div></div></div></div></div></div></div><div class="ecom-column ecom-core core__column--last ecom-a5pppmuf"><div class="core__column--wrapper"><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-jhrdf11l" data-core-is="block"><div class="ecom-element ecom-product-single ecom-product-single__title" deep="2"><div class="ecom-product-single__title-wrapper"><div class="ecom-product-single__title-container"><h2 class="ecom-product__heading" href="{{ product.url }}" title="{{ product.title }}">{{ product.title }}</h2></div></div></div></div><div class="ecom-block ecom-core core__block elmspace ecom-8urdw49a" data-core-is="block"><div class="ecom-element ecom-product-single ecom-product-single__price" deep="2"><div class="ecom-product-single__price-wrapper"><div class="ecom-product-single__price-container"><div class="ecom-product-single__price-container-grid"><div class="ecom-product-single ecom-product-single__price--prices">
+                    {% assign target = product.selected_or_first_available_variant %}
+                    <div class="ecom-product-single__price--sale">{{target.price| money }}</div>
+                    <div class="ecom-product-single__price--regular" {% unless product.price_varies %} style="display:none" {% endunless %}>
+                        {{target.compare_at_price | money }}
+                    </div>
+
+                </div><div class="ecom-product-single__price--badges"><span class="ecom-product-single__price--badges-sale" data-text="{{ 'sections.ecom-p.product_single_sale_text_8urdw49a_html' | t }}"></span><span class="ecom-product-single__price--badges-sold-out">{{ 'sections.ecom-p.product_single_sold_text_8urdw49a_html' | t }}</span></div></div><div class="ecom-product-single-afterpay">
+                    
+                    </div></div></div></div></div><div class="ecom-block ecom-core core__block elmspace ecom-oy3xlg3d" data-core-is="block"><div class="ecom-element ecom-product-single ecom-product-single__add-to-cart" deep="2"><div class="ecom-product-single__add-to-cart-wrapper"><div class="ecom-product-single__add-to-cart-container"><div class="ecom-product-single__add-to-cart-buttons"><div class="ecom-product-single__add-to-cart-buttons-wrapper"><button type="submit" class="ecom-product-single__add-to-cart--submit ecom-flex animated" data-text-add-cart="{{ 'sections.ecom-p.add_to_cart_oy3xlg3d_html' | t }}" data-text-unavailable="{{ 'sections.ecom-p.product_unavailable_oy3xlg3d_html' | t }}" data-text-outstock="{{ 'sections.ecom-p.out_stock_oy3xlg3d_html' | t }}" data-text-added-cart="{{ 'sections.ecom-p.added_cart_text_oy3xlg3d_html' | t }}" data-message-added-cart="{{ 'sections.ecom-p.added_cart_message_oy3xlg3d_html' | t }}" data-href="#" data-target="" data-action="popup" data-variant-id="{{product.first_available_variant.id}}"><span class="ecom-add-to-cart-text">{{ 'sections.ecom-p.add_to_cart_oy3xlg3d_html' | t }}</span><span class="ecom__element--button-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" fill="currentColor"><!--! Font Awesome Pro 6.1.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. --><path d="M423.3 440.7c0 25.3-20.3 45.6-45.6 45.6s-45.8-20.3-45.8-45.6 20.6-45.8 45.8-45.8c25.4 0 45.6 20.5 45.6 45.8zm-253.9-45.8c-25.3 0-45.6 20.6-45.6 45.8s20.3 45.6 45.6 45.6 45.8-20.3 45.8-45.6-20.5-45.8-45.8-45.8zm291.7-270C158.9 124.9 81.9 112.1 0 25.7c34.4 51.7 53.3 148.9 373.1 144.2 333.3-5 130 86.1 70.8 188.9 186.7-166.7 319.4-233.9 17.2-233.9z"></path></svg></span></button></div></div></div></div></div></div><div class="ecom-block ecom-core core__block elmspace ecom-ya7hrvg5" data-core-is="block"><div class="ecom-element ecom-base-iconlist" deep="2"><ul class="ecom-iconlist--list" data-layout="inline"><li class="ecom-iconlist--item ecom-html"><div><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="currentColor"><path d="M 0 6 L 0 8 L 19 8 L 19 23 L 12.84375 23 C 12.398438 21.28125 10.851563 20 9 20 C 7.148438 20 5.601563 21.28125 5.15625 23 L 4 23 L 4 18 L 2 18 L 2 25 L 5.15625 25 C 5.601563 26.71875 7.148438 28 9 28 C 10.851563 28 12.398438 26.71875 12.84375 25 L 21.15625 25 C 21.601563 26.71875 23.148438 28 25 28 C 26.851563 28 28.398438 26.71875 28.84375 25 L 32 25 L 32 16.84375 L 31.9375 16.6875 L 29.9375 10.6875 L 29.71875 10 L 21 10 L 21 6 Z M 1 10 L 1 12 L 10 12 L 10 10 Z M 21 12 L 28.28125 12 L 30 17.125 L 30 23 L 28.84375 23 C 28.398438 21.28125 26.851563 20 25 20 C 23.148438 20 21.601563 21.28125 21.15625 23 L 21 23 Z M 2 14 L 2 16 L 8 16 L 8 14 Z M 9 22 C 10.117188 22 11 22.882813 11 24 C 11 25.117188 10.117188 26 9 26 C 7.882813 26 7 25.117188 7 24 C 7 22.882813 7.882813 22 9 22 Z M 25 22 C 26.117188 22 27 22.882813 27 24 C 27 25.117188 26.117188 26 25 26 C 23.882813 26 23 25.117188 23 24 C 23 22.882813 23.882813 22 25 22 Z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">{{ 'sections.ecom-p.ecomiconlisttitle0_ecomya7hrvg5_ya7hrvg5_html' | t }}</p><div class="ecom-iconlist--des">{{ 'sections.ecom-p.ecomiconlistdes_0_ecomya7hrvg5_ya7hrvg5_html' | t }}</div></div></div></div></li><li class="ecom-iconlist--item ecom-html"><div><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon"><svg version="1.1" id="lni_lni-support" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 64 64" style="enable-background:new 0 0 64 64;" xml:space="preserve" fill="currentColor">
+<g>
+	<path d="M30.6,18.8H13.8c-1,0-1.8,0.8-1.8,1.8s0.8,1.8,1.8,1.8h16.8c1,0,1.8-0.8,1.8-1.8S31.5,18.8,30.6,18.8z"></path>
+	<path d="M13.8,30.2h7.7c1,0,1.8-0.8,1.8-1.8s-0.8-1.8-1.8-1.8h-7.7c-1,0-1.8,0.8-1.8,1.8S12.8,30.2,13.8,30.2z"></path>
+	<path d="M26.7,34.6h-13c-1,0-1.8,0.8-1.8,1.8s0.8,1.8,1.8,1.8h13c1,0,1.8-0.8,1.8-1.8S27.7,34.6,26.7,34.6z"></path>
+	<path d="M48.4,17.3c-2.3-0.3-4.4,0.8-5.5,2.8c-0.5,0.9-0.1,1.9,0.7,2.4c0.9,0.5,1.9,0.1,2.4-0.7c0.4-0.7,1.2-1.1,2-1
+		c0.9,0.1,1.6,0.8,1.7,1.6c0.1,0.8-0.3,1.5-1,1.8c-1.5,0.7-2.6,2.5-2.6,4.2v1.3c0,1,0.8,1.8,1.8,1.8s1.8-0.8,1.8-1.8v-1.3
+		c0-0.3,0.4-0.9,0.7-1c2-1,3.2-3.1,2.9-5.4C52.9,19.5,50.9,17.6,48.4,17.3z"></path>
+	<path d="M47.8,34.9c-1.5,0-2.6,1.2-2.6,2.6c0,1.5,1.2,2.6,2.6,2.6c1.5,0,2.6-1.2,2.6-2.6C50.5,36.1,49.3,34.9,47.8,34.9z"></path>
+	<path d="M55.3,9.4H8.7c-4.1,0-7.4,3.3-7.4,7.4v33.3c0,1.6,0.8,3,2.2,3.8c0.7,0.4,1.4,0.6,2.2,0.6c0.8,0,1.5-0.2,2.2-0.6l11.6-6.7
+		c0.1-0.1,0.3-0.1,0.4-0.1h35.5c4.1,0,7.4-3.3,7.4-7.4V16.9C62.8,12.8,59.4,9.4,55.3,9.4z M59.3,39.8c0,2.2-1.8,3.9-3.9,3.9H19.8
+		c-0.8,0-1.5,0.2-2.2,0.6L6.1,51c-0.4,0.2-0.8,0.1-0.9,0s-0.4-0.3-0.4-0.8V16.9c0-2.2,1.8-3.9,3.9-3.9h46.6c2.2,0,3.9,1.8,3.9,3.9
+		V39.8z"></path>
+</g>
+</svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">{{ 'sections.ecom-p.ecomiconlisttitle1_ecomya7hrvg5_ya7hrvg5_html' | t }}</p><div class="ecom-iconlist--des">{{ 'sections.ecom-p.ecomiconlistdes_1_ecomya7hrvg5_ya7hrvg5_html' | t }}</div></div></div></div></li><li class="ecom-iconlist--item ecom-html"><div><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon"><svg version="1.1" id="lni_lni-money-protection" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 64 64" style="enable-background:new 0 0 64 64;" xml:space="preserve" fill="currentColor">
+<g>
+	<path d="M54.3,7.2L33.2,1.4c-0.8-0.2-1.5-0.2-2.3,0L9.7,7.2c-1.9,0.5-3.2,2.3-3.2,4.3v15.4c0,15.8,9.4,29.7,23.8,35.6
+		c0.5,0.2,1.1,0.3,1.7,0.3s1.1-0.1,1.7-0.3c14.5-5.9,23.8-19.9,23.8-35.7V11.4C57.5,9.5,56.2,7.7,54.3,7.2z M54,26.7
+		c0,14.2-8.7,27.2-21.6,32.4c-0.2,0.1-0.5,0.1-0.7,0C18.5,53.9,10,41.2,10,26.8V11.4c0-0.4,0.3-0.8,0.7-0.9l21.1-5.8
+		c0.1,0,0.2,0,0.2,0s0.2,0,0.2,0l21.1,5.8c0.4,0.1,0.7,0.5,0.7,0.9V26.7z"></path>
+	<path d="M35.6,27.6h-7.3c-1.9,0-3.5-1.6-3.5-3.6s1.6-3.6,3.5-3.6h11.6c1,0,1.8-0.8,1.8-1.8s-0.8-1.8-1.8-1.8h-6.2v-2.2
+		c0-1-0.8-1.8-1.8-1.8s-1.8,0.8-1.8,1.8v2.2h-1.9c-3.9,0-7,3.2-7,7.1s3.2,7.1,7,7.1h7.3c1.9,0,3.5,1.6,3.5,3.6c0,2-1.6,3.6-3.5,3.6
+		H24.1c-1,0-1.8,0.8-1.8,1.8s0.8,1.8,1.8,1.8h6.2v2.2c0,1,0.8,1.8,1.8,1.8s1.8-0.8,1.8-1.8v-2.2h1.9c3.9,0,7-3.2,7-7.1
+		C42.7,30.8,39.5,27.6,35.6,27.6z"></path>
+</g>
+</svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">{{ 'sections.ecom-p.ecomiconlisttitle2_ecomya7hrvg5_ya7hrvg5_html' | t }}</p><div class="ecom-iconlist--des">{{ 'sections.ecom-p.ecomiconlistdes_2_ecomya7hrvg5_ya7hrvg5_html' | t }}</div></div></div></div></li></ul></div></div></div></div></div></div></div></div></div><div class="ecom-block ecom-core core__block elmspace ecom-h9p7mk43" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-m75b9idq" data-id="ecom-m75b9idq" style="z-index: 0;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first core__column--last ecom-pn74xxhf"><div class="core__column--wrapper"><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-g9nmd565" data-core-is="group"><div class="ecom-core ecom-group core__block ecom-9f1sn7jo"><div class="core__group--wrapper tabs__wrapper ecom__element ecom__tabs tabs__wrapper--horizontal" data-r="" style=""><div class="tabs__navs tabs__navs--horizontal"><div class="tabs__navs--items"><div class="ecom-items tabs__nav ecom-item-active" data-target=""><h3 class="tabs_nav--text ecom-items--text">Description</h3></div><div class="ecom-items tabs__nav" data-target=""><h3 class="tabs_nav--text ecom-items--text">Highlights</h3></div><div class="ecom-items tabs__nav" data-target=""><h3 class="tabs_nav--text ecom-items--text">Technical Specs</h3></div><div class="ecom-items tabs__nav" data-target=""><h3 class="tabs_nav--text ecom-items--text">Download</h3></div><div class="ecom-items tabs__nav" data-target=""><h3 class="tabs_nav--text ecom-items--text">Requiered</h3></div></div></div><div class="core__group--items"><div id="" class="core__group--item tab__item ecom-item-active" data-id="ecom-pem4opao"><div class="core__group--body tabs__body"><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-8amymdbg" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" deep="2"><h3 class="ecom__heading">{{ 'sections.ecom-p.s001p0f4fDf2l2cr00br22dwui_8amymdbg_html' | t }}</h3></div></div><div class="ecom-block ecom-core core__block elmspace ecom-0xraph27" data-core-is="block"><div class="ecom__element ecom-element element__text" deep="2"><div class="text-content ecom-html has-drop-cap-view-default">{{ 'sections.ecom-p.IialeftarwbdbtrcoapwlailTpouLIitihamndolaotuhchmil_0xraph27_html' | t }}</div></div></div></div></div></div></div><div id="" class="core__group--item tab__item" data-id="ecom-30vs1uq6"><div class="core__group--body tabs__body"><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-bovjozbp" data-core-is="block"><div class="ecom__element ecom-element element__text" deep="2"><div class="text-content ecom-html has-drop-cap-view-default">{{ 'sections.ecom-p.LIisdtotpatiLIhbtisdtest1LIisdtotpatiLIhbtisdtest1_bovjozbp_html' | t }}</div></div></div></div></div></div></div><div id="" class="core__group--item tab__item" data-id="ecom-umifmtpi"><div class="core__group--body tabs__body"><div class="core__blocks" index="2"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-mroyk5p0" data-core-is="block"><div class="ecom__element ecom-element element__text" deep="2"><div class="text-content ecom-html has-drop-cap-view-default">{{ 'sections.ecom-p.CtpbLIinsrtIhriapocLlf4Bmio2yoRMaLpaHCiVluootmoLwc_mroyk5p0_html' | t }}</div></div></div><div class="ecom-block ecom-core core__block elmspace ecom-9dcwbipq" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-d9r50r6r" data-id="ecom-d9r50r6r" style="z-index: 0;"><div class="core__row--columns"><div class="ecom-column ecom-core core__column--first ecom-36zn0our"><div class="core__column--wrapper"><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-re0x50al" data-core-is="block"><div class="ecom__element ecom-element-table ecom-flex" deep="3"><table><thead><tr><th data-index="column-0">PERFORMANCES</th><th data-index="column-1">HEADING 2</th></tr></thead><tbody><tr data-row="row-0"><td data-col="0" data-row="0" data-index="column-00">Rated efficiency&nbsp;</td><td data-col="1" data-row="0" data-index="column-01">94%</td></tr><tr data-row="row-1"><td data-col="0" data-row="1" data-index="column-10">Maximum power&nbsp;</td><td data-col="1" data-row="1" data-index="column-11">102,000 BTU (30KW)</td></tr><tr data-row="row-2"><td data-col="0" data-row="2" data-index="column-20">Heated area&nbsp;</td><td data-col="1" data-row="2" data-index="column-21">3500 ft2&nbsp;(325 m2)</td></tr><tr data-row="row-3"><td data-col="0" data-row="3" data-index="column-30"></td><td data-col="1" data-row="3" data-index="column-31"></td></tr></tbody></table></div></div></div></div></div></div><div class="ecom-column ecom-core core__column--last ecom-3bjr77yk"><div class="core__column--wrapper"><div class="core__blocks" index="1"></div></div></div></div></div></div></div></div></div></div><div id="" class="core__group--item tab__item" data-id="ecom-000ha28h"><div class="core__group--body tabs__body"><div class="core__blocks" index="3"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-d1d8jcyq" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" deep="2"><h3 class="ecom__heading">{{ 'sections.ecom-p.s001p0f4fDf2l2cr00br22dicf_d1d8jcyq_html' | t }}</h3></div></div><div class="ecom-block ecom-core core__block elmspace ecom-41i9e6z1" data-core-is="block"><div class="ecom__element ecom-element element__text" deep="2"><div class="text-content ecom-html has-drop-cap-view-default">{{ 'sections.ecom-p.CtpbLIinsrtIhriapocLlf4Bmio2yoRMaLpaHCiVluootmoLwc_41i9e6z1_html' | t }}</div></div></div></div></div></div></div><div id="" class="core__group--item tab__item" data-id="ecom-hws1xaxa"><div class="core__group--body tabs__body"><div class="core__blocks" index="4"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-8k7gm2bd" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" deep="2"><h3 class="ecom__heading">{{ 'sections.ecom-p.s001p0f4fDf2l2cr00br22dicf_8k7gm2bd_html' | t }}</h3></div></div><div class="ecom-block ecom-core core__block elmspace ecom-zlpqw4ob" data-core-is="block"><div class="ecom__element ecom-element element__text" deep="2"><div class="text-content ecom-html has-drop-cap-view-default">{{ 'sections.ecom-p.CtpbLIinsrtIhriapocLlf4Bmio2yoRMaLpaHCiVluootmoLwc_zlpqw4ob_html' | t }}</div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div></section>
+
+                    {% unless ecom_has_variant_picker %}
+                    {%- capture ecom_product_json -%}
+                        {
+                        "id":  {{ product.id }},
+                        "title":  {{ product.title | json }},
+                        "handle":  {{ product.handle | json }},
+                        "price":  {{ product.price| json }},
+                        "price_min":  {{ product.price_min| json }},
+                        "price_max":  {{ product.price_max| json }},
+                        "available":  {{ product.available | json }},
+                        "price_varies":  {{ product.price_varies| json }},
+                        "compare_at_price":  {{ product.compare_at_price| json }},
+                        "compare_at_price_min":  {{ product.compare_at_price_min| json }},
+                        "compare_at_price_max":  {{ product.compare_at_price_max| json }},
+                        "compare_at_price_varies":  {{ product.compare_at_price_varies| json }},
+                        "variants": [
+                            {%- for variant in product.variants -%}
+                                {
+                                "id":  {{ variant.id }},
+                                "title": " {{ variant.option1 | handleize }}{%- if product.options.size == 2 -%} / {%- endif -%} {{ variant.option2 | handleize }}{%- if product.options.size == 3 -%} / {%- endif -%} {{ variant.option3 | handleize }}",
+                                "option1":  {{ variant.option1  | json }},
+                                "option2": {%- if product.options.size == 1 -%}null{%-else-%} {{ variant.option2  | json }}{%-endif-%},
+                                "option3": {%- if product.options.size == 1 or product.options.size == 2 -%}null{%-else-%} {{ variant.option3  | json }}{%-endif-%},
+                                "sku":  {{ variant.sku | json }},
+                                "requires_shipping":  {{ variant.requires_shipping }},
+                                "taxable":  {{ variant.taxable |json }},
+                                "selling_plan_allocations":{{variant.selling_plan_allocations | json }},
+                                "featured_image": {%- if variant.image.id != blank -%}{
+                                        "id":  {{ variant.image.id | json }},
+                                        "product_id":  {{ product.id | json }},
+                                        "width":  {{ variant.image.width | json }},
+                                        "height":  {{ variant.image.height | json }},
+                                        "src":  {{ variant.image.src | json }},
+                                        "position": {{ variant.image.position }}
+                                    }{%- else-%}null{%-endif-%},
+                                "available":  {{ variant.available }},
+                                "public_title": " {{ variant.option1 | handleize }}{%- if product.options.size == 2 -%} / {%- endif -%} {{ variant.option2 | handleize }}{%- if product.options.size == 3 -%} / {%- endif -%} {{ variant.option3 | handleize }}",
+                                "options":   {{ variant.options | json }},
+                                "price":  {{ variant.price| json }},
+                                "weight":  {{ variant.weight| json }},
+                                "compare_at_price":  {{ variant.compare_at_price | json }},
+                                "inventory_quantity":  {{ variant.inventory_quantity | json }},
+                                "inventory_management":  {{ variant.inventory_management | json }},
+                                "inventory_policy":  {{ variant.inventory_policy | json }},
+                                "next_incoming_date": {% if variant.next_incoming_date %}{{variant.next_incoming_date | time_tag | json }}{% else%}null{% endif %},
+                                "barcode":  {{ variant.barcode | json }}
+                                }{%- if forloop.last == false -%},{%- endif -%}
+                                {%- endfor -%}
+                                ],
+                                "featured_image":  {{ product.featured_image | json }},
+                                "options": [
+                                {%- for option in product.options -%}
+                                {{ option | json }}{%- if forloop.last == false -%},{%- endif -%}
+                                {%-endfor -%}
+                            ]
+                        }
+                    {%- endcapture -%}
+                        <input type="hidden" name="id" value="{{product.selected_or_first_available_variant.id}}" />
+                        <script type="application/json" id="product-json-{{product.id}}-ecom-tkzp20en">
+                                {{ ecom_product_json}}
+                        </script>
+                    {% endunless %}
+                    {%- endform -%}
+                    {% assign ecom_has_variant_picker = false %}
+                    <!-- Begin Shopify-Afterpay JavaScript Snippet (v1.0.10) -->
+                    <script type="text/javascript">
+                        // Overrides:
+                        // var afterpay_min = 0.04;            // As per your Afterpay contract.
+                        // var afterpay_max = 2000.00;         // As per your Afterpay contract.
+                        // var afterpay_cbt_enabled = false;   // As per your Afterpay contract; change to true to display Cross-Border Trade artwork (for AU/NZ).
+                        // var afterpay_logo_theme = 'colour'; // Can be 'colour', 'black' or 'white'.
+                        var afterpay_product_selector = 'afterpay-placement.ecom-afterpay-integrate';
+                         var afterpay_cart_integration_enabled  = window.afterpay_cart_integration_enabled ||  true;
+                        // var afterpay_cart_static_selector = '#cart-subtotal-selector';
+
+                        // Non-editable fields:
+                        var afterpay_shop_currency = {{ shop.currency | json }};
+                        var afterpay_cart_currency = {{ cart.currency.iso_code | json }};
+                        var afterpay_shop_money_format = {{ shop.money_format | json }};
+                        var afterpay_shop_permanent_domain = {{ shop.permanent_domain | json }};
+                        var afterpay_theme_name = {{ theme.name | json }};
+                        var afterpay_product = {% if ecom_product_json%}{{ecom_product_json}}{% else %}{{ product | json }}{% endif %};
+                        var afterpay_current_variant = {{ product.selected_or_first_available_variant | json }};
+                        var afterpay_cart_total_price = {{ cart.total_price | json }};
+                        var afterpay_js_snippet_version = '1.0.10';
+                    </script>
+                    {%- endif -%}
+                <!---This page has been built by EComposer Builder (www.ecomposer.io)--->
+</div></div><script  type="text/javascript" id="ecom-vendors-slider_js" src="https://cdn.ecomposer.app/vendors/js/ecom-swiper-bundle.min.js" ></script><script  type="text/javascript" id="ecom-vendors-popup_js" src="https://cdn.ecomposer.app/vendors/js/ecom-popup.js" ></script><script  type="text/javascript" id="ecom-vendors-zoom_js" src="https://cdn.ecomposer.app/vendors/js/ecom-zoom.js" ></script>
+<script src="{{'ecom-62b23db5f903362bbd7426c6.js'  | asset_url }}" defer="defer"></script>
+{% render "ecom_template_product_after", product:product %}
+{% schema %}
+{
+    "name": "Phoenix",
+    "locales": {
+        "en": {
+            "product_single_sale_text_8urdw49a_html": "Sale",
+            "product_single_sold_text_8urdw49a_html": "Sold out",
+            "add_to_cart_oy3xlg3d_html": "Add to cart",
+            "product_unavailable_oy3xlg3d_html": "Unavailable",
+            "out_stock_oy3xlg3d_html": "Out stock",
+            "added_cart_text_oy3xlg3d_html": "Added to cart",
+            "added_cart_message_oy3xlg3d_html": "Added to cart",
+            "ecomiconlisttitle0_ecomya7hrvg5_ya7hrvg5_html": "Free Shipping and Return",
+            "ecomiconlistdes_0_ecomya7hrvg5_ya7hrvg5_html": "Lorem ipsum dolor sit amet, consectetur iscing elit, sed do eiusmod\u00a0",
+            "ecomiconlisttitle1_ecomya7hrvg5_ya7hrvg5_html": "Customer Support",
+            "ecomiconlistdes_1_ecomya7hrvg5_ya7hrvg5_html": "Lorem ipsum dolor sit amet, consectetur iscing elit, sed do eiusmod\u00a0",
+            "ecomiconlisttitle2_ecomya7hrvg5_ya7hrvg5_html": " Moneyback Guarantee ",
+            "ecomiconlistdes_2_ecomya7hrvg5_ya7hrvg5_html": "Lorem ipsum dolor sit amet, consectetur iscing elit, sed do eiusmod\u00a0",
+            "s001p0f4fDf2l2cr00br22dwui_8amymdbg_html": "<h2 style=\"margin: 0px 0px 10px; padding: 0px; font-weight: 400; font-family: DauphinPlain; font-size: 24px; line-height: 24px; color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);\">Why do we use it?<\/h2>",
+            "IialeftarwbdbtrcoapwlailTpouLIitihamndolaotuhchmil_0xraph27_html": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).",
+            "LIisdtotpatiLIhbtisdtest1LIisdtotpatiLIhbtisdtest1_bovjozbp_html": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
+            "CtpbLIinsrtIhriapocLlf4Bmio2yoRMaLpaHCiVluootmoLwc_mroyk5p0_html": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of \"de Finibus Bonorum et Malorum\" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, \"Lorem ipsum dolor sit amet..\", comes from a line in section 1.10.32.",
+            "s001p0f4fDf2l2cr00br22dicf_d1d8jcyq_html": "<h2 style=\"margin: 0px 0px 10px; padding: 0px; font-weight: 400; font-family: DauphinPlain; font-size: 24px; line-height: 24px; color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);\">Where does it come from?<\/h2>",
+            "CtpbLIinsrtIhriapocLlf4Bmio2yoRMaLpaHCiVluootmoLwc_41i9e6z1_html": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of \"de Finibus Bonorum et Malorum\" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, \"Lorem ipsum dolor sit amet..\", comes from a line in section 1.10.32.",
+            "s001p0f4fDf2l2cr00br22dicf_8k7gm2bd_html": "<h2 style=\"margin: 0px 0px 10px; padding: 0px; font-weight: 400; font-family: DauphinPlain; font-size: 24px; line-height: 24px; color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);\">Where does it come from?<\/h2>",
+            "CtpbLIinsrtIhriapocLlf4Bmio2yoRMaLpaHCiVluootmoLwc_zlpqw4ob_html": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of \"de Finibus Bonorum et Malorum\" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, \"Lorem ipsum dolor sit amet..\", comes from a line in section 1.10.32."
+        }
+    },
+    "settings": [
+        {
+            "type": "header",
+            "content": "The section was generated by [Ecomposer](https:\/\/ecomposer.io).",
+            "info": "\n                    EComposer is a Visual Page Builder app on Shopify AppStore.\n                    It provides 100+ pre-built templates in library,\n                    so you can build unlimited pages that you can imagine with it.\n                    "
+        },
+        {
+            "type": "header",
+            "content": "[EDIT WITH EComposer APP \u2192](https:\/\/ecomposer.app\/shop\/builder?page=product&id=62b23db5f903362bbd7426c6&utm_source=theme-customize)",
+            "info": "(*You must install the app to start editing this section [Learn more](https:\/\/help.ecomposer.io\/docs\/getting-started\/installation\/))"
+        }
+    ]
+}
+{% endschema %}

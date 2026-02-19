@@ -1,0 +1,204 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "cat_heading": {
+      "type": "cat_heading",
+      "blocks": {
+        "cc30e06b-26b5-4d95-8a6d-a3c0ba6bb5b1": {
+          "type": "1",
+          "settings": {}
+        },
+        "a0995c70-eb34-402a-b068-6aadd8feb5b8": {
+          "type": "2",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "cc30e06b-26b5-4d95-8a6d-a3c0ba6bb5b1",
+        "a0995c70-eb34-402a-b068-6aadd8feb5b8"
+      ],
+      "settings": {
+        "shown": true,
+        "use_specify_image": true,
+        "parallax": true,
+        "color": "#000000",
+        "overlay": 75,
+        "padding": 50,
+        "paddingmb": 50,
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "bg_att": "scroll"
+      }
+    },
+    "4738f3f9-25c8-4692-9409-2a0ce23a9cd4": {
+      "type": "ecom-breadpay-category-banner-section",
+      "disabled": true,
+      "settings": {}
+    },
+    "sub": {
+      "type": "sub-collections",
+      "disabled": true,
+      "settings": {
+        "show_sub": true,
+        "layout": "default",
+        "cat_design": "5",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "3",
+        "col_mb": "6",
+        "pr_txt": "products",
+        "use_eq_height": true,
+        "image_ratio": "ratio1_1"
+      }
+    },
+    "des": {
+      "type": "main-des-collection",
+      "disabled": true,
+      "settings": {
+        "show_des": false
+      }
+    },
+    "cc756d07-c949-4d4a-8039-34f9ee76dcf7": {
+      "type": "custom_html",
+      "settings": {
+        "code": "<spacer> \n<\/spacer>",
+        "layout": "container",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "cat_shop": {
+      "type": "cat_shop",
+      "blocks": {
+        "2563da75-ae45-4fb5-a61e-85fa9dc12b66": {
+          "type": "cat",
+          "settings": {
+            "collection": "solid-fuel-boilers",
+            "icon": ""
+          }
+        },
+        "3a195585-e842-4ff0-893c-ab2f6ccf79ae": {
+          "type": "cat",
+          "settings": {
+            "collection": "wood-boiler",
+            "icon": ""
+          }
+        },
+        "0ff446b5-2c45-4748-a884-17a3e57df422": {
+          "type": "cat",
+          "settings": {
+            "collection": "pellets",
+            "icon": ""
+          }
+        },
+        "fcc69f2f-5ff0-4166-a5e9-d4e2e1f5a8c6": {
+          "type": "cat",
+          "settings": {
+            "collection": "woodchips",
+            "icon": ""
+          }
+        },
+        "f44c0ed9-844e-46e5-b027-9ee062461af0": {
+          "type": "cat",
+          "settings": {
+            "collection": "coal",
+            "icon": ""
+          }
+        },
+        "31034e8a-b17c-499b-a1ab-57cd7b7c1d96": {
+          "type": "cat",
+          "settings": {
+            "collection": "industrial-boilers",
+            "icon": ""
+          }
+        },
+        "4d85f166-7afb-4dd7-a8d8-3bcdb47db532": {
+          "type": "cat",
+          "settings": {
+            "collection": "accessories-boilers",
+            "icon": "list"
+          }
+        },
+        "c276a534-4357-4418-9f15-3025041c1d28": {
+          "type": "cat",
+          "settings": {
+            "collection": "parts-boilers",
+            "icon": "tools"
+          }
+        }
+      },
+      "block_order": [
+        "2563da75-ae45-4fb5-a61e-85fa9dc12b66",
+        "3a195585-e842-4ff0-893c-ab2f6ccf79ae",
+        "0ff446b5-2c45-4748-a884-17a3e57df422",
+        "fcc69f2f-5ff0-4166-a5e9-d4e2e1f5a8c6",
+        "f44c0ed9-844e-46e5-b027-9ee062461af0",
+        "31034e8a-b17c-499b-a1ab-57cd7b7c1d96",
+        "4d85f166-7afb-4dd7-a8d8-3bcdb47db532",
+        "c276a534-4357-4418-9f15-3025041c1d28"
+      ],
+      "settings": {
+        "shown": true,
+        "source": "2",
+        "sort": "products_high"
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "shop_layout": "default",
+        "shop_des": "default",
+        "limit": 8,
+        "space": 30,
+        "use_pagination": "default",
+        "use_bar_lm": true,
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "isitd": "no"
+      }
+    },
+    "b20dd54d-2ded-41ea-bb56-c567a41eb86c": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<script src=\"https:\/\/static.elfsight.com\/platform\/platform.js\" data-use-service-core defer><\/script>\n<div class=\"elfsight-app-1ee631ee-e8d1-4683-8fb6-a0951a09e5d6\"><\/div>",
+        "layout": "nt_full",
+        "cl_bg": "#ffffff",
+        "mg": "20px,,20px,",
+        "pd": "0,5%,0,5%",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "cat_heading",
+    "4738f3f9-25c8-4692-9409-2a0ce23a9cd4",
+    "sub",
+    "des",
+    "cc756d07-c949-4d4a-8039-34f9ee76dcf7",
+    "cat_shop",
+    "main",
+    "b20dd54d-2ded-41ea-bb56-c567a41eb86c"
+  ]
+}

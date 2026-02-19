@@ -1,0 +1,373 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": "div.mb__60",
+  "sections": {
+    "custom_liquid_9XGV6r": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% unless customer.tags contains \"TEST\" %}\n    <script>\n        window.downpay = window.downpay || {};\n        window.downpay.disabledOnFirstLoad = true;\n    </script>\n{%  endunless  %}",
+        "layout": "nt_full",
+        "cl_bg": "#ffffff",
+        "mg": "50px,,20px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "17249713915f059a87": {
+      "type": "apps",
+      "settings": {}
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "40df709e-4411-40ae-8838-dcaa71afb052": {
+          "type": "order",
+          "disabled": true,
+          "settings": {
+            "hide_pre": true,
+            "icon": "2",
+            "icon_name": "truck",
+            "fade": true,
+            "txt": "Order in the next [hour] to get it between [date_start] and [date_end]",
+            "ds": 10,
+            "de": 15,
+            "mode": "1",
+            "cut": "SAT,SUN",
+            "frm": "1",
+            "time": "16:00:00",
+            "hr": "hours",
+            "min": "minutes"
+          }
+        },
+        "f21bd6ed-aecb-4d9b-a41e-212698790649": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "title": "📦  Product ETA: {{ product.metafields.custom.product_eta | metafield_text }}",
+            "content": "<p>*** Given the high demand for certain products, we may be already sold-out by the time our next shipment arrives. <span style=\"text-decoration:underline\">We strongly recommend that you secure your order now if you want to be on the actual batch arrival.</span> Availability based on first come - first served. ***</p>",
+            "page": ""
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "size": 25
+          }
+        },
+        "34df668c-cac3-4c65-a20b-28770ff7a7bf": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<h4>📦  Product ETA: {{ product.metafields.custom.product_eta | metafield_text }}</h4>"
+          }
+        },
+        "pricereview": {
+          "type": "pricereview",
+          "settings": {
+            "price": "0",
+            "txt_sale": "0",
+            "rating": true,
+            "review_liquid": ""
+          }
+        },
+        "bread_pay_messaging_app_block_product_FcPwxL": {
+          "type": "shopify://apps/bread-pay-messaging/blocks/app-block-product/17f8811a-68d5-4aab-a4c3-0c2b49a4e68b",
+          "settings": {
+            "shopId": "752e97a5-e4f5-49ed-987a-628dc0024393",
+            "placementId": "",
+            "showPlaceholder": false
+          }
+        },
+        "des": {
+          "type": "des",
+          "settings": {
+            "des": "2",
+            "text": "<ul><li><strong>Power Supply</strong>: 8-38 VDC </li><li><strong>Operating Conditions</strong>: 40-70 °C, &lt;90% rH non-condensing </li><li><strong>Storage Conditions</strong>: -40-70 °C, &lt;90% rH non-condensing </li><li><strong>Interface</strong>: RS485 (functional insulation 1500 V) </li><li><strong>Protocols</strong>: BACnet MS/TP </li><li><strong>Baud Rate</strong>: 115200, 38400 (default), 19200, 9600 </li><li><strong>Operating System</strong>: Limmer 4.1.12</li><li><strong>Configuration Tool</strong>: BACset</li><li><strong>Receiver Load</strong>: 1/8 (96 kOhm)</li><li><strong>Application</strong>: Connects pCO controllers to a BACnet MS/TP network </li></ul>",
+            "length": 35,
+            "readm": false,
+            "readm_txt": "Read more"
+          }
+        },
+        "custom_liquid_JPAGYw": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": ""
+          }
+        },
+        "5cf6bfa6-dc14-4636-ae48-907f0e8a43fd": {
+          "type": "time",
+          "settings": {
+            "icon": "2",
+            "icon_name": "eye",
+            "fade": false,
+            "min": 1,
+            "max": 10,
+            "time": 20,
+            "text": "[count] <span class=\"cd fwm\">People</span> watching this item right now"
+          }
+        },
+        "fe6d0c2f-5a2a-400d-a3c7-2a679ca86010": {
+          "type": "img",
+          "settings": {
+            "mess": "",
+            "size": 16,
+            "source": "1",
+            "image": "shopify://shop_images/90days.png",
+            "al": "tl",
+            "wimg": 60,
+            "svg": "",
+            "height": 100
+          }
+        },
+        "frm": {
+          "type": "frm",
+          "settings": {
+            "ani": "none",
+            "time": 6,
+            "btn_des": "2",
+            "btn_txt": "3",
+            "swatch_design": "8",
+            "style_color": "2",
+            "swatch_style": "1",
+            "swatch_size": "medium",
+            "show_qty": false,
+            "btn_atc_full": true,
+            "enable_payment_btn": false
+          }
+        },
+        "98b55a50-1ca6-435b-b6ab-faad041c9bd7": {
+          "type": "size",
+          "disabled": true,
+          "settings": {
+            "size_chart": "3",
+            "pos_sizeg": "1",
+            "sc_type": "1",
+            "page": "",
+            "size_ck": "",
+            "delivery": false,
+            "page_dr": "",
+            "ask": false
+          }
+        },
+        "c2fa7c09-2c1c-4c4d-b290-405b8a4c62c5": {
+          "type": "meta",
+          "disabled": true,
+          "settings": {
+            "show_pr_vendor": true,
+            "show_sku": true,
+            "show_barcode": false,
+            "show_available": true,
+            "show_category_product": true,
+            "show_tag_product": true
+          }
+        },
+        "d5362526-b166-4ecb-8be1-f2f31aa41385": {
+          "type": "social",
+          "disabled": true,
+          "settings": {
+            "class": "tc"
+          }
+        }
+      },
+      "block_order": [
+        "40df709e-4411-40ae-8838-dcaa71afb052",
+        "f21bd6ed-aecb-4d9b-a41e-212698790649",
+        "title",
+        "34df668c-cac3-4c65-a20b-28770ff7a7bf",
+        "pricereview",
+        "bread_pay_messaging_app_block_product_FcPwxL",
+        "des",
+        "custom_liquid_JPAGYw",
+        "5cf6bfa6-dc14-4636-ae48-907f0e8a43fd",
+        "fe6d0c2f-5a2a-400d-a3c7-2a679ca86010",
+        "frm",
+        "98b55a50-1ca6-435b-b6ab-faad041c9bd7",
+        "c2fa7c09-2c1c-4c4d-b290-405b8a4c62c5",
+        "d5362526-b166-4ecb-8be1-f2f31aa41385"
+      ],
+      "custom_css": [
+        ".pr.oh.nt_bg_lz img {background: white;}"
+      ],
+      "settings": {
+        "pr_layout": "default",
+        "design_products": "4",
+        "size_img_pr": "2",
+        "nav_img_pr": "large",
+        "use_sticky_des": false,
+        "ratio_img_main": "ratio_imgtrue",
+        "img_size_main": "nt_contain",
+        "img_pos_main": "8",
+        "ratio_img_thumb": "ratio_img1",
+        "img_size_thumb": "nt_contain",
+        "img_pos_thumb": "8",
+        "pr_sidebar": "none",
+        "pr_size_sidebar": "2",
+        "breadcrumb_pr": true,
+        "back_next_pr": true,
+        "auto": false
+      }
+    },
+    "commercial_fan_coil_fcu_Bxaekk": {
+      "type": "commercial-fan-coil-fcu",
+      "disabled": true,
+      "name": "Commercial Fan Coil FCU",
+      "settings": {
+        "inline_richtext_1": ""
+      }
+    },
+    "bacnet_expansion_card_GnqCgC": {
+      "type": "bacnet-expansion-card",
+      "name": "BACnet Expansion Card",
+      "settings": {
+        "inline_richtext_1": ""
+      }
+    },
+    "product-description": {
+      "type": "pr_description",
+      "blocks": {
+        "des": {
+          "type": "des",
+          "settings": {
+            "title": "Description"
+          }
+        },
+        "add": {
+          "type": "add",
+          "disabled": true,
+          "settings": {
+            "title": "Additional Information"
+          }
+        },
+        "rivui": {
+          "type": "rivui",
+          "settings": {
+            "title": "Reviews",
+            "review_liquid": "{% render 'judgeme_widgets', widget_type: 'judgeme_review_widget', concierge_install: false, product: product %}"
+          }
+        },
+        "53e99c01-295d-4c96-bbaa-2c827d698880": {
+          "type": "html",
+          "disabled": true,
+          "settings": {
+            "title": "Shipping / Payment / Refund",
+            "page": "faq-inside-products"
+          }
+        }
+      },
+      "block_order": [
+        "des",
+        "add",
+        "rivui",
+        "53e99c01-295d-4c96-bbaa-2c827d698880"
+      ],
+      "disabled": true,
+      "settings": {
+        "des_pr_design": "1",
+        "show": true,
+        "bgcl": "#ffffff",
+        "bgclmb": "#ffffff",
+        "des_w": "1",
+        "des_mb": "2",
+        "auto": true,
+        "mg": "30px,,30px,",
+        "mg_mb": "0,,0,"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "show": true,
+        "title": "You may also like",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "display_type": "1",
+        "limit": 6,
+        "space": 30,
+        "col_pr": "2",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": false,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8"
+      }
+    },
+    "recently-viewed-products": {
+      "type": "recently_viewed",
+      "settings": {
+        "show": true,
+        "unavailable_prs": "show",
+        "title": "Recently viewed products",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "limit": 6,
+        "sortby": "3",
+        "space": 30,
+        "col_pr": "2",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": false,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8"
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_9XGV6r",
+    "17249713915f059a87",
+    "main",
+    "commercial_fan_coil_fcu_Bxaekk",
+    "bacnet_expansion_card_GnqCgC",
+    "product-description",
+    "product-recommendations",
+    "recently-viewed-products"
+  ]
+}

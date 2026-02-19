@@ -1,0 +1,389 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "cat_heading": {
+      "type": "cat_heading",
+      "blocks": {
+        "cc30e06b-26b5-4d95-8a6d-a3c0ba6bb5b1": {
+          "type": "1",
+          "settings": {}
+        },
+        "a0995c70-eb34-402a-b068-6aadd8feb5b8": {
+          "type": "2",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "cc30e06b-26b5-4d95-8a6d-a3c0ba6bb5b1",
+        "a0995c70-eb34-402a-b068-6aadd8feb5b8"
+      ],
+      "settings": {
+        "shown": true,
+        "use_specify_image": true,
+        "parallax": true,
+        "color": "#000000",
+        "overlay": 75,
+        "padding": 50,
+        "paddingmb": 50,
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "bg_att": "scroll"
+      }
+    },
+    "2aa379d7-a091-4de1-99ae-9ed9f5c764c3": {
+      "type": "custom_html",
+      "settings": {
+        "code": "<spacer> \n</spacer>",
+        "layout": "container",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "799f53d5-1cd3-469d-b170-7093badeff7c": {
+      "type": "ecom-breadpay-category-banner-section",
+      "disabled": true,
+      "settings": {}
+    },
+    "3b108597-3dc0-43e8-aa0c-3bbb6b2ed852": {
+      "type": "image_text",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/220301_OT_BreadF_SMBMarketingTemp_WebBanner_468x60_Finance_B_FA.jpg",
+        "img_align": "center",
+        "img_position": "1",
+        "image_ratio": "auto",
+        "text_size": "60,18",
+        "title": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "shopify://pages/financing-with-breadpay™",
+        "open_link": "_blank",
+        "txt_align": "tc",
+        "use_shadow": false,
+        "cl_txt": "dark",
+        "layout": "container",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "cat_shop": {
+      "type": "cat_shop",
+      "blocks": {
+        "2563da75-ae45-4fb5-a61e-85fa9dc12b66": {
+          "type": "cat",
+          "settings": {
+            "collection": "solid-fuel-boilers",
+            "icon": ""
+          }
+        },
+        "3a195585-e842-4ff0-893c-ab2f6ccf79ae": {
+          "type": "cat",
+          "settings": {
+            "collection": "wood-boiler",
+            "icon": ""
+          }
+        },
+        "0ff446b5-2c45-4748-a884-17a3e57df422": {
+          "type": "cat",
+          "settings": {
+            "collection": "pellets",
+            "icon": ""
+          }
+        },
+        "fcc69f2f-5ff0-4166-a5e9-d4e2e1f5a8c6": {
+          "type": "cat",
+          "settings": {
+            "collection": "woodchips",
+            "icon": ""
+          }
+        },
+        "f44c0ed9-844e-46e5-b027-9ee062461af0": {
+          "type": "cat",
+          "settings": {
+            "collection": "coal",
+            "icon": ""
+          }
+        },
+        "31034e8a-b17c-499b-a1ab-57cd7b7c1d96": {
+          "type": "cat",
+          "settings": {
+            "collection": "industrial-boilers",
+            "icon": ""
+          }
+        },
+        "4d85f166-7afb-4dd7-a8d8-3bcdb47db532": {
+          "type": "cat",
+          "settings": {
+            "collection": "accessories-boilers",
+            "icon": "list"
+          }
+        },
+        "838cc07b-9a13-48c3-97bf-b774c0a732e7": {
+          "type": "cat",
+          "settings": {
+            "collection": "parts-all",
+            "icon": "tools"
+          }
+        }
+      },
+      "block_order": [
+        "2563da75-ae45-4fb5-a61e-85fa9dc12b66",
+        "3a195585-e842-4ff0-893c-ab2f6ccf79ae",
+        "0ff446b5-2c45-4748-a884-17a3e57df422",
+        "fcc69f2f-5ff0-4166-a5e9-d4e2e1f5a8c6",
+        "f44c0ed9-844e-46e5-b027-9ee062461af0",
+        "31034e8a-b17c-499b-a1ab-57cd7b7c1d96",
+        "4d85f166-7afb-4dd7-a8d8-3bcdb47db532",
+        "838cc07b-9a13-48c3-97bf-b774c0a732e7"
+      ],
+      "settings": {
+        "shown": true,
+        "source": "2",
+        "sort": "products_high"
+      }
+    },
+    "des": {
+      "type": "main-des-collection",
+      "settings": {
+        "show_des": false
+      }
+    },
+    "sub": {
+      "type": "sub-collections",
+      "settings": {
+        "show_sub": true,
+        "layout": "default",
+        "cat_design": "5",
+        "cat_space": "30",
+        "col": "3",
+        "col_md": "3",
+        "col_mb": "6",
+        "pr_txt": "products",
+        "use_eq_height": true,
+        "image_ratio": "ratio1_1"
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "shop_layout": "default",
+        "shop_des": "default",
+        "limit": 12,
+        "space": 30,
+        "use_pagination": "default",
+        "use_bar_lm": true,
+        "col_pr": "3",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8",
+        "isitd": "no"
+      }
+    },
+    "16539564515778d484": {
+      "type": "custom_html",
+      "settings": {
+        "code": "<h3 class=\"title_4\" style=\"text-align:center\"><span class=\"mr__10 ml__10\">Videos from our customers</span></h3>",
+        "layout": "nt_full",
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "16539560224ed1a384": {
+      "type": "prs_group",
+      "blocks": {
+        "6c3b0ad0-e7c3-4ddb-a151-cafb0ec6ceec": {
+          "type": "html",
+          "settings": {
+            "title": "Overview",
+            "code": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/EK1x74DlLtc\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe>",
+            "order": "1",
+            "cl": "3",
+            "cl_tb": "6",
+            "cl_mb": "12"
+          }
+        },
+        "cc2b4cc8-5ef0-4340-9697-c84590b3f7de": {
+          "type": "html",
+          "settings": {
+            "title": "UNI Boilers reviews (9)",
+            "code": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/videoseries?list=PLozscy5T0K9KzkUbFroV9h4450fFpxoR3\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe>",
+            "order": "1",
+            "cl": "3",
+            "cl_tb": "6",
+            "cl_mb": "12"
+          }
+        },
+        "e320253b-fd9e-4846-a31f-8e6262ce65f6": {
+          "type": "html",
+          "settings": {
+            "title": "PELLET Boilers reviews (10)",
+            "code": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/videoseries?list=PLozscy5T0K9ILdFFbbq9h1RaxqSadXtyB\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe>",
+            "order": "1",
+            "cl": "3",
+            "cl_tb": "6",
+            "cl_mb": "12"
+          }
+        },
+        "3883c35a-0e1b-4a0b-a3da-a921aaa5ec24": {
+          "type": "html",
+          "settings": {
+            "title": "EKO DUO Boilers reviews (12)",
+            "code": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/videoseries?list=PLozscy5T0K9IKHZfaquwjHxIQhuC9rKPU\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe>",
+            "order": "1",
+            "cl": "3",
+            "cl_tb": "6",
+            "cl_mb": "12"
+          }
+        }
+      },
+      "block_order": [
+        "6c3b0ad0-e7c3-4ddb-a151-cafb0ec6ceec",
+        "cc2b4cc8-5ef0-4340-9697-c84590b3f7de",
+        "e320253b-fd9e-4846-a31f-8e6262ce65f6",
+        "3883c35a-0e1b-4a0b-a3da-a921aaa5ec24"
+      ],
+      "settings": {
+        "layout": "nt_full",
+        "cl_bg": "#ffffff",
+        "mg": "30px,30px,30px,30px",
+        "pd": "0,1%,0,1%",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "collection_list_Ehwwnp": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_mkAEpQ": {
+          "type": "collection",
+          "settings": {
+            "collection": "solid-fuel-boilers",
+            "image": "shopify://shop_images/main_solidfuelboiler_400x400_1e582cca-9ab2-4949-bdf6-9543dba4b1f0.jpg",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        },
+        "collection_JtPrqe": {
+          "type": "collection",
+          "settings": {
+            "collection": "heat-pumps-air-to-water",
+            "image": "shopify://shop_images/Main_categories_hydronics.jpg",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        },
+        "collection_zGHdkp": {
+          "type": "collection",
+          "settings": {
+            "collection": "fan-coil-hp",
+            "image": "shopify://shop_images/main_wall_floor_fcu_600x600_d075c99c-8d70-4e53-b467-b19c9c1a1354.png",
+            "img_align": "center",
+            "title": "Fan Coil Units",
+            "url": ""
+          }
+        },
+        "collection_YFfwQm": {
+          "type": "collection",
+          "settings": {
+            "collection": "stainless-water-tank-hp",
+            "image": "shopify://shop_images/main_hotwatertank_600x600_9342e8c9-8b25-497b-8808-be5b764f4291.png",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        },
+        "collection_KmhAqC": {
+          "type": "collection",
+          "settings": {
+            "collection": "control-thermostats",
+            "image": "shopify://shop_images/Main_categories_accessories.jpg",
+            "img_align": "center",
+            "title": "",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_mkAEpQ",
+        "collection_JtPrqe",
+        "collection_zGHdkp",
+        "collection_YFfwQm",
+        "collection_KmhAqC"
+      ],
+      "settings": {
+        "title": "Main Categories",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_3",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "cat_layout": "1",
+        "hoverz": true,
+        "cat_design": "5",
+        "cat_space": "30",
+        "image_ratio": "ratio1_1",
+        "col": "15",
+        "col_md": "3",
+        "col_mb": "6",
+        "pr_txt": "",
+        "loop": true,
+        "autoplay": false,
+        "au_time": 6,
+        "au_hover": false,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": true,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "cp_code": false,
+        "layout": "wrap",
+        "cl_bg": "",
+        "hide_bgimg": false,
+        "mg": "50px,,50px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "cat_heading",
+    "2aa379d7-a091-4de1-99ae-9ed9f5c764c3",
+    "799f53d5-1cd3-469d-b170-7093badeff7c",
+    "3b108597-3dc0-43e8-aa0c-3bbb6b2ed852",
+    "cat_shop",
+    "des",
+    "sub",
+    "main",
+    "16539564515778d484",
+    "16539560224ed1a384",
+    "collection_list_Ehwwnp"
+  ]
+}

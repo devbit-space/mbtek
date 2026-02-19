@@ -1,0 +1,396 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": "div.mb__60",
+  "sections": {
+    "custom_liquid_GYTUJj": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "{% unless customer.tags contains \"TEST\" %}\n    <script>\n        window.downpay = window.downpay || {};\n        window.downpay.disabledOnFirstLoad = true;\n    </script>\n{%  endunless  %}",
+        "layout": "nt_full",
+        "cl_bg": "#ffffff",
+        "mg": "50px,,20px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "17249646005d27dca4": {
+      "type": "apps",
+      "settings": {}
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "pricereview": {
+          "type": "pricereview",
+          "settings": {
+            "price": "0",
+            "txt_sale": "0",
+            "rating": true,
+            "review_liquid": ""
+          }
+        },
+        "8affa375-77cb-449c-9275-6916112d20c2": {
+          "type": "order",
+          "disabled": true,
+          "settings": {
+            "hide_pre": false,
+            "icon": "1",
+            "icon_name": "",
+            "fade": false,
+            "txt": "📦  <b>If ordered today, you will get this unit for Oct 2022</b> <!--<i><br>Next batch arrival is planned for Dec 2022.</i><br><br><b style=\"color:red;\">HURRY UP! We are currently finalizing the order taking <br class=\"mobile_none\">for our next arrival (ETA Oct 2022).  You have until <u>August 1st to order your unit</u> and have it delivered for Octobter 2022.</b><br><br>*** Given the high demand for certain products, we may be already sold-out by the time our next shipment arrives. <u>We strongly recommend that you secure your order now if you want to be on the actual batch arrival.</u> Availability based on first come - first served. ***-->",
+            "ds": 5,
+            "de": 10,
+            "mode": "1",
+            "cut": "SAT,SUN",
+            "frm": "1",
+            "time": "16:00:00",
+            "hr": "hours",
+            "min": "minutes"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "size": 25
+          }
+        },
+        "462d0e34-5982-4ac2-b31f-f0ee02ee8e8b": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Simply the best air to water heat pump on the market. Designed in the USA.</strong></p>"
+          }
+        },
+        "des_k9JQrP": {
+          "type": "des",
+          "settings": {
+            "des": "1",
+            "text": "",
+            "length": 31,
+            "readm": false,
+            "readm_txt": "Read more"
+          }
+        },
+        "2ade710c-b355-4a3c-ab47-b5ad9393f53c": {
+          "type": "shopify://apps/bread-pay-messaging/blocks/app-block-product/17f8811a-68d5-4aab-a4c3-0c2b49a4e68b",
+          "settings": {
+            "shopId": "752e97a5-e4f5-49ed-987a-628dc0024393",
+            "placementId": "",
+            "showPlaceholder": false
+          }
+        },
+        "5cf6bfa6-dc14-4636-ae48-907f0e8a43fd": {
+          "type": "time",
+          "settings": {
+            "icon": "2",
+            "icon_name": "eye",
+            "fade": false,
+            "min": 1,
+            "max": 10,
+            "time": 20,
+            "text": "[count] <span class=\"cd fwm\">People</span> watching this item right now"
+          }
+        },
+        "custom_liquid_JqPxPJ": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'shopify-countdown-timer',\n  title: \"FREE SHIPPING ENDS IN:\",\n  start_date: \"August 19, 2024\",\n  end_date: \"September 8, 2024\"\n%}"
+          }
+        },
+        "fe6d0c2f-5a2a-400d-a3c7-2a679ca86010": {
+          "type": "img",
+          "settings": {
+            "mess": "",
+            "size": 16,
+            "source": "1",
+            "image": "shopify://shop_images/90days.svg",
+            "al": "tl",
+            "wimg": 100,
+            "svg": "",
+            "height": 100
+          }
+        },
+        "f8dc9126-9ca0-437e-a8ff-0ee95a81f62e": {
+          "type": "stock",
+          "disabled": true,
+          "settings": {
+            "icon": "2",
+            "icon_name": "hourglass-half",
+            "fade": false,
+            "st": "1",
+            "qty": 100,
+            "total_items": 100,
+            "stock_from": 12,
+            "stock_to": 20,
+            "al": "tl",
+            "mess": "<b>[stock_number] UNITS </b>LEFT IN STOCK or IN THE NEXT ARRIVAL.",
+            "size": 16,
+            "reduce": true,
+            "progress": false,
+            "wbar": 100,
+            "stock_bg_process": "#1a1a1a",
+            "bgten": "#1a1a1a",
+            "stock_bg": "#1a1a1a"
+          }
+        },
+        "frm": {
+          "type": "frm",
+          "settings": {
+            "ani": "none",
+            "time": 6,
+            "btn_des": "2",
+            "btn_txt": "3",
+            "swatch_design": "8",
+            "style_color": "2",
+            "swatch_style": "2",
+            "swatch_size": "large",
+            "show_qty": false,
+            "btn_atc_full": true,
+            "enable_payment_btn": false
+          }
+        },
+        "size": {
+          "type": "size",
+          "disabled": true,
+          "settings": {
+            "size_chart": "3",
+            "pos_sizeg": "1",
+            "sc_type": "1",
+            "page": "",
+            "size_ck": "",
+            "delivery": false,
+            "page_dr": "",
+            "ask": true
+          }
+        },
+        "meta": {
+          "type": "meta",
+          "disabled": true,
+          "settings": {
+            "show_pr_vendor": false,
+            "show_sku": false,
+            "show_barcode": false,
+            "show_available": false,
+            "show_category_product": false,
+            "show_tag_product": false
+          }
+        },
+        "social": {
+          "type": "social",
+          "disabled": true,
+          "settings": {
+            "class": "tc"
+          }
+        },
+        "4b425d47-4c3e-4870-a023-c6dfb78810c5": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "<p style=\"color:#ea002a\"> {% assign variant = product.variants.first %}\n\nNext incoming date {{ variant.next_incoming_date | date: \"Expected %a, %b %d, 20%y\"}} </p>"
+          }
+        },
+        "text_YWaLQ9": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<ul><li>Heat: 2,500 sq. ft</li><li>Use with Radiant Floor,Fan coil Unit FCU, Central Air Handler AHU</li><li>All-in-One Solution for heating, cooling, DHW & Pool</li><li>Wifi Controller Included</li></ul>"
+          }
+        },
+        "html_6HrXdV": {
+          "type": "html",
+          "disabled": true,
+          "settings": {
+            "page": "bundle"
+          }
+        }
+      },
+      "block_order": [
+        "pricereview",
+        "8affa375-77cb-449c-9275-6916112d20c2",
+        "title",
+        "462d0e34-5982-4ac2-b31f-f0ee02ee8e8b",
+        "des_k9JQrP",
+        "2ade710c-b355-4a3c-ab47-b5ad9393f53c",
+        "5cf6bfa6-dc14-4636-ae48-907f0e8a43fd",
+        "custom_liquid_JqPxPJ",
+        "fe6d0c2f-5a2a-400d-a3c7-2a679ca86010",
+        "f8dc9126-9ca0-437e-a8ff-0ee95a81f62e",
+        "frm",
+        "size",
+        "meta",
+        "social",
+        "4b425d47-4c3e-4870-a023-c6dfb78810c5",
+        "text_YWaLQ9",
+        "html_6HrXdV"
+      ],
+      "custom_css": [
+        ".pr.oh.nt_bg_lz img {background: white;}"
+      ],
+      "settings": {
+        "pr_layout": "default",
+        "design_products": "4",
+        "size_img_pr": "2",
+        "nav_img_pr": "large",
+        "use_sticky_des": false,
+        "ratio_img_main": "ratio_imgtrue",
+        "img_size_main": "nt_contain",
+        "img_pos_main": "8",
+        "ratio_img_thumb": "ratio_img1",
+        "img_size_thumb": "nt_contain",
+        "img_pos_thumb": "8",
+        "pr_sidebar": "none",
+        "pr_size_sidebar": "2",
+        "breadcrumb_pr": true,
+        "back_next_pr": true,
+        "auto": false
+      }
+    },
+    "product-description": {
+      "type": "pr_description",
+      "blocks": {
+        "des": {
+          "type": "des",
+          "disabled": true,
+          "settings": {
+            "title": "Description"
+          }
+        },
+        "add": {
+          "type": "add",
+          "settings": {
+            "title": "Additional Information"
+          }
+        },
+        "rivui": {
+          "type": "rivui",
+          "settings": {
+            "title": "Reviews",
+            "review_liquid": ""
+          }
+        },
+        "53e99c01-295d-4c96-bbaa-2c827d698880": {
+          "type": "html",
+          "settings": {
+            "title": "Shipping / Payment / Refund",
+            "page": "faq-inside-products"
+          }
+        }
+      },
+      "block_order": [
+        "des",
+        "add",
+        "rivui",
+        "53e99c01-295d-4c96-bbaa-2c827d698880"
+      ],
+      "disabled": true,
+      "settings": {
+        "des_pr_design": "1",
+        "show": true,
+        "bgcl": "#ffffff",
+        "bgclmb": "#ffffff",
+        "des_w": "1",
+        "des_mb": "2",
+        "auto": true,
+        "mg": "30px,,30px,",
+        "mg_mb": "0,,0,"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "show": true,
+        "title": "You may also like",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "display_type": "1",
+        "limit": 6,
+        "space": 30,
+        "col_pr": "2",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": false,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8"
+      }
+    },
+    "ecom_apollo_air_to_water_test_section_8yJ88P": {
+      "type": "ecom-apollo-air-to-water-test-section",
+      "settings": {}
+    },
+    "recently-viewed-products": {
+      "type": "recently_viewed",
+      "settings": {
+        "show": true,
+        "unavailable_prs": "show",
+        "title": "Recently viewed products",
+        "sub_title": "",
+        "sub_font": "2",
+        "style_title": "title_1",
+        "ic_tt": "gem",
+        "show_clpr": false,
+        "limit": 6,
+        "sortby": "3",
+        "space": 30,
+        "col_pr": "2",
+        "col_pr_tb": "3",
+        "col_pr_mb": "6",
+        "pr_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "round_cd": false,
+        "cdt_des": "1",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "button": false,
+        "btn_vi": "1",
+        "btn_owl": "1",
+        "btn_color": "0",
+        "dot": false,
+        "dot_owl": "1",
+        "dot_color": "1",
+        "use_eq_height": true,
+        "image_ratio": "ratio_nt",
+        "image_size": "nt_cover",
+        "image_position": "8"
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_GYTUJj",
+    "17249646005d27dca4",
+    "main",
+    "product-description",
+    "product-recommendations",
+    "ecom_apollo_air_to_water_test_section_8yJ88P",
+    "recently-viewed-products"
+  ]
+}

@@ -1,0 +1,99 @@
+{%- liquid
+	layout none
+	assign collection = collections[settings.search_prs_suggest]
+	assign limit = 16 
+	assign search_pr_type = search.terms
+	assign check = true 
+    assign show_search_suggest = settings.show_search_suggest
+	assign on_sale_txt = 'products.product.on_sale' | t
+	assign save_js = 'products.product.save_js' | t: saved_amount:'saved_amount' -%}
+
+<div class="nt_mini_cart flex column h__100">
+	<div class="mini_cart_wrap">
+		<form action="{{ routes.search_url }}" method="get" class="search_header mini_search_frm js_frm_search pr" role="search">
+			<input type="hidden" name="type" value="product">
+			<input type="hidden" name="options[unavailable_products]" value="{{settings.unavailable_prs}}">
+			<input type="hidden" name="options[prefix]" value="last">
+			<div class="row">
+			{%- if shop.types[0] == blank and shop.types.size == 1 %}{% assign check = false %}{% endif -%}
+			{%- if settings.filter_type_search and shop.types.size > 0 and check -%} 
+	         <div class="frm_search_cat col-auto">
+	             <select name="product_type">
+	               <option value="*">{{ 'general.search.all_cat' | t }}</option>
+	               {%- for product_type in shop.types -%}{%- if product_type == blank %}{% continue-%}{% endif -%}<option value="{{product_type}}"{% if search_pr_type == product_type %} selected="selected"{% endif %}>{{product_type}}</option>{%- endfor -%}
+	             </select>
+	         </div>
+	         {%- endif -%}
+			  <div class="frm_search_input pr oh col">
+				  <input class="search_header__input js_iput_search" autocomplete="off" type="text" name="q" placeholder="{{ 'general.search.placeholder' | t }}">
+				  <button class="search_header__submit js_btn_search use_jsfull hide_ {% if settings.ajax_search %} pe_none{% endif %}" type="submit"><i class="iccl iccl-search"></i></button>
+			     {%- assign list_hotkey = settings.list_hotkey -%}
+			     {%- if settings.show_search_hotkey and list_hotkey != blank -%}
+				     {%- capture link_suggest -%}
+				     {{ routes.search_url }}?type=product&options%5Bunavailable_products%5D={{settings.unavailable_prs}}&options%5Bprefix%5D=last&q=
+				     {%- endcapture -%}
+				     {%- assign arr_keys = list_hotkey  | replace: ' ,', ',' | replace: ', ', ',' | split:',' -%}
+				     {%- assign arr_keys2 = arr_keys | join:',|nt'  | split:'|nt' -%}
+				     <div class="search_header_keys mt__10 ml__20 fs__12 flex wrap">
+				     	<p class="search_header_keys__label cd mg__0 mr__5">{{'general.quick_search' | t}}</p>
+				     	<ul class="ul_none dib">
+				     		{%- for key in arr_keys %}{% assign key_strip = key | strip -%}
+				     		<li class="dib"><a data-key='{{key_strip | escape }}' class="cg fwb4" href="{{link_suggest}}{{key_strip | url_encode }}">{{arr_keys2[forloop.index0]}} </a></li>
+				         {% endfor -%}
+				     	</ul>
+				     </div>
+				  {%- endif -%}
+			  </div>
+			</div>
+          
+		  <i class="close_pp pegk pe-7s-close ts__03 cd pa r__0"></i>
+		  <div class="ld_bar_search"></div>
+		</form>
+		<div class="search_header__prs fwsb cd tc{% if collection == blank or show_search_suggest == false %} dn{% endif %}">
+			{%- if collection != blank and show_search_suggest %}<span class="h_suggest">{{ 'general.search.suggest' | t }}</span>{% endif %}<span class="h_result{% if show_search_suggest and collection != blank %} dn{% endif %}">{{ 'general.search.result' | t }}</span><span class="h_results dn">{{ 'general.search.results' | t }}</span>
+		</div> 
+      <div class="search_header__content mini_cart_content fixcl-scroll widget{% if collection == blank or show_search_suggest == false %} dn{% endif %}">
+         <div class="fixcl-scroll-content product_list_widget">
+         	<div class="skeleton_wrap skeleton_js row fl_center dn">
+         		{%- for i in (1..4) -%}
+         		<div class="col-auto tc">
+         		<div class="row mb__10 pb__10">
+         			<div class="col-12"><div class="skeleton_img"></div></div>
+         			<div class="col-12 mt__10"><div class="skeleton_txt1"></div><div class="skeleton_txt2"></div></div>
+         		</div>
+         	    </div>
+         		{%- endfor -%}
+         	</div>
+         	<div class="js_prs_search row fl_center">
+            {%- if collection != blank and show_search_suggest -%}
+               {%- for product in collection.products limit:limit -%}
+
+               {% assign sca_product = product %}{% assign sca_product_id_text = "," | append : sca_product.id | append : "," %}{% assign sca_price = sca_product.price %}{% assign sca_price_min = sca_product.price_min %}{% assign sca_price_max = sca_product.price_max %}{% assign sca_compare_at_price = sca_product.compare_at_price %}{% assign sca_compare_at_price_min = sca_product.compare_at_price_min %}{% assign sca_compare_at_price_max = sca_product.compare_at_price_max %}{% assign sca_product_available = sca_product.available %}{% assign sca_product_variantCount = sca_product.variants.size %}{% assign sca_compare_at_price_varies = sca_product.compare_at_price_varies %}{% assign sca_price_varies = sca_product.price_varies %}{% assign sca_has_only_default_variant = false %}{% capture sca_product_variants_json %}{{sca_product.variants | json }}{% endcapture %} {% capture sca_product_json %}{ {% if sca_all_gift_products_ids == null or sca_all_gift_products_ids contains sca_product_id_text %}{% assign sca_product_available = false %}{% assign sca_product_variantCount = 0 %}{% assign sca_has_only_default_variant = true %}{% assign sca_is_first_variant = true %}{% capture sca_variants_json %} [{% for variant in sca_product.variants %}{% unless variant.metafields.secomapp.freegifts %}{% unless variant.title contains '(Freegifts)' %}{% unless variant.title contains '% Off' %}{% unless variant.metafields.shappify_qb.qb_hide == "1" %}{% unless variant.metafields.shappify_bundle.is_bundle == "true" %}{% unless variant.metafields.brodev_scn.hide == "true" %}{% unless variant.metafields.wholesaler2.wholesale %}{% unless variant.metafields.Wholesaler.level %}{% unless variant.title contains '(Wholesale' %}{% if sca_is_first_variant%} {{ variant | json }}{% assign sca_price = variant.price %} {% assign sca_price_min = variant.price %} {% assign sca_price_max = variant.price %} {% assign sca_compare_at_price = variant.compare_at_price %} {% assign sca_compare_at_price_min = variant.compare_at_price %} {% assign sca_compare_at_price_max = variant.compare_at_price %} {% assign sca_product_available = variant.available %} {% assign sca_product_variantCount = 1 %} {% assign sca_is_first_variant = false%}{% else %},{{variant | json }} {% if sca_price_min >= variant.price %} {% assign sca_price_min = variant.price %} {% assign sca_price = variant.price %}{% endif %} {% if sca_price_max <= variant.price %} {% assign sca_price_max = variant.price %} {% endif %} {% if variant.compare_at_price %} {% if sca_compare_at_price_min==null or sca_compare_at_price_min >= variant.compare_at_price %} {% assign sca_compare_at_price_min = variant.compare_at_price %} {% assign sca_compare_at_price = variant.compare_at_price %} {% endif %} {% if sca_compare_at_price_max==null or sca_compare_at_price_max < variant.compare_at_price %} {% assign sca_compare_at_price_max = variant.compare_at_price %} {% endif %} {% endif %} {% if variant.available == true %} {% assign sca_product_available = true %} {% endif %} {% assign sca_product_variantCount = sca_product_variantCount | plus: 1 %}{% endif %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{% endunless %}{%endfor%} ]{% endcapture %}{% if sca_price_min < sca_price_max %}{% assign sca_price_varies = true %}{% else %}{% assign sca_price_varies = false %}{% endif %}{% if sca_compare_at_price_min < sca_compare_at_price_max %}{% assign sca_compare_at_price_varies = true %}{% else %}{% assign sca_compare_at_price_varies = false %}{% endif %}{% if sca_product_variantCount > 1 %}{% assign sca_has_only_default_variant = false %}{% endif %}{% if sca_product_variantCount == sca_product.variants.size %} "variants":{{ sca_product.variants }},{% else %}{%assign sca_product_variants_json = sca_variants_json %} "variants":{{ sca_variants_json }},{% endif %}{% else %} "variants":{{ sca_product_variants_json }},{% endif %} "id": {{sca_product.id}}, "title": {{sca_product.title | json}}, "handle": {{sca_product.handle | json}}, "description": {{sca_product.description | json}}, "published_at": "{{sca_product.published_at | date: "%Y-%m-%dT%H-%M-%S%:z" }}", "created_at": "{{sca_product.created_at | date: "%Y-%m-%dT%H-%M-%S%:z" }}", "vendor": {{sca_product.vendor | json}}, "type": {{sca_product.type | json}}, "tags": {{sca_product.tags | json}}, "price": {{sca_price}}, "price_min": {{sca_price_min}}, "price_max": {{sca_price_max}}, "available": {{sca_product.available}}, "price_varies": {{sca_price_varies}}, "compare_at_price": {{sca_compare_at_price}}, "compare_at_price_min": {{sca_compare_at_price_min}}, "compare_at_price_max": {{sca_compare_at_price_max}}, "compare_at_price_varies": {{sca_compare_at_price_varies}}, "images": {{sca_product.images | json}}, "featured_image": {{sca_product.featured_image | json }}, "options": {{sca_product.options | json}}, "media": {{sca_product.media | json }}, "content": {{sca_product.content | json }}} {% endcapture sca_product_json %}
+               
+					{%- assign on_sale = false -%}{%- assign image = product.images[0] -%}{%- if sca_compare_at_price_min > sca_price_min -%}{%- assign on_sale = true -%}{%- endif -%}
+					<div class="col-auto tc">
+						<div class="row mb__10 pb__10">
+							<div class="col-12">
+							    {%- if image != blank %}{% assign img_url = image | img_url: '1x1' | replace: '_1x1.', '_{width}x.' -%}
+							    <div class="img_fix_search"><a class="db pr oh" href="{{product.url}}"><img src="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20{{image.width}}%20{{image.height}}%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3C%2Fsvg%3E" data-src="{{ img_url }}" data-widths="[85, 170, 340, 680, 1360]" data-sizes="auto" class="w__100 lazyloadt4s lz_op_ef" class="w__100 lz_op_ef lazyloadt4s" alt="{{image.alt | escape }}"></a></div>
+							    {%- endif -%}
+							</div>
+							<div class="col-12 mt__10">
+								 <a class="product-title db" href="{{product.url | within: c}}">{{ product.title }}</a>
+							   {%- if sca_price_varies -%}
+								{{ sca_price_min | money }}–{{ sca_price_max | money }}
+								{%- elsif on_sale -%}<del>{{ sca_compare_at_price  | money }}</del> <ins>{{ sca_price | money }}</ins>{%- if settings.label_sale_style == '1' -%}<span class="nt_label onsale">{{ on_sale_txt }}</span>{%- else-%}{%- assign save = sca_compare_at_price | minus: sca_price | times: 100.0 | divided_by: sca_compare_at_price | round -%}<span class="onsale nt_label">{{ save_js | replace: 'saved_amount':save }}</span>{% endif -%}
+								{%- else -%}
+								{{ sca_price | money }}
+								{%- endif -%}
+							</div>
+						</div>
+					</div>
+               {%- endfor -%}
+               {%- if collection.all_products_count > limit -%}<a href="{{collection.url}}" class="btn fwsb detail_link col-12">{{ 'general.search.view_all' | t }} <i class="las la-arrow-right fs__18"></i></a>{%- endif -%}
+            {%- endif -%}
+            </div>
+         </div>
+      </div>
+	</div>
+</div>

@@ -1,0 +1,1001 @@
+{% comment %}
+ EComposer (https://ecomposer.io)
+ You SHOULD NOT modify source code in this page because
+ It is automatically generated from EComposer
+ At 2025-09-23 17:40:32
+ {% endcomment %} 
+ 
+ {% assign ecom_root_url = routes.root_url %}
+ 
+ {% if ecom_root_url != '/'%}
+ {% assign ecom_root_url = routes.root_url | append: '/' %}
+ {% endif %}
+ <link rel="stylesheet" media="print" onload="this.media='all'" id="ecom-vendors-modal_css" href="https://cdn.ecomposer.app/vendors/css/ecom_modal.css" /><link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.9" /><noscript><link rel="stylesheet" media="all" onload="this.media='all'" id="ecom-vendors-modal_css" href="https://cdn.ecomposer.app/vendors/css/ecom_modal.css" /><link rel="stylesheet" media="all" id="ecom-vendors-css_ecomposer_base" href="https://cdn.ecomposer.app/vendors/css/ecom-base.css?v=1.9" /></noscript><script type="text/javascript" asyc="async" id="ecom-vendors-modal_js" src="https://cdn.ecomposer.app/vendors/js/ecom_modal_new.js" ></script>
+{%capture section_id %}ecom-apollo-8-zone-valve-control-section{% endcapture%}{% if section and section_id == section.id and headless == true %}
+{{ content_for_header }}
+{% render 'ecom_header', ECOM_THEME: true %}{% endif %}<link href="https://fonts.googleapis.com/css?family=Jost:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Open+Sans:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Epilogue:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css?family=Nunito+Sans:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet"/>
+{{'ecom-66178b597f9bddc7c30d8de2.css' | asset_url | stylesheet_tag }}
+<script src="{{'ecom-66178b597f9bddc7c30d8de2.js' | asset_url }}" defer="defer"></script>
+<script type="text/javascript" class="ecom-page-info">
+ window.EComposer = window.EComposer || {};
+ window.EComposer.TEMPLATE_ID="66178b597f9bddc7c30d8de2";
+ window.EComposer.SECTION = {"template_id":"66178b597f9bddc7c30d8de2","title":"apollo 8 zone valve control","type":"section","slug":"ecom-apollo-8-zone-valve-control","plan_id":5};
+ </script>
+<div class="ecom-builder" id="ecom-apollo-8-zone-valve-control"><div class="ecom-sections" data-section-id="{{section.id}}">
+ {% comment %}
+ // Reactive
+ * this.data.settings.product
+ {% endcomment %}
+ {% liquid
+ unless recommendations.performed
+ if request.page_type != 'product' or product == blank
+ assign selected_product = ''
+ if selected_product == blank or selected_product == '' or all_products[selected_product] == blank
+ assign product = collections['all'].products.first
+ else
+ assign product = all_products[selected_product]
+ if product.id == blank
+ assign product = collections['all'].products.last
+ endif
+ endif
+ endif
+ endunless
+ %}
+ {%- if product != blank -%}
+ {%- capture ec_form_id -%}product_form_{{ product.id }}_ecom-a2btu7z9x1n{%- endcapture -%}
+ {%- form 'product', product, id: ec_form_id, class: "ecom-product-form ecom-product-form--single ecom-click", product_id: product.id, data-product_id: product.id,data-product-id: product.id, data-handle: product.handle-%}
+ <section class="ecom-row ecom-core ecom-section ecom-a2btu7z9x1n" data-id="ecom-a2btu7z9x1n" style="z-index: inherit;"><div data-deep="1" class="core__row--columns"><div class="ecom-column ecom-core ecom-3v42bsodm2v"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-8sh3k2dj4cg" data-core-is="group"><div class="ecom-core ecom-group core__block ecom-sliupvnn9z"> <div class="core__group--wrapper tabs__wrapper ecom__element ecom__tabs tabs__wrapper--horizontal" data-r="" style=""><div class="tabs__navs tabs__navs--horizontal"><div class="tabs__navs--items"><div class="ecom-items tabs__nav ecom-item-active" data-target=""><div class="tabs_nav--content_right"><div class="tabs_nav--content"><h3 class="tabs_nav--text ecom-items--text">Features</h3></div><div class="tabs_nav--sub-text"></div></div></div><div class="ecom-items tabs__nav" data-target=""><div class="tabs_nav--content_right"><div class="tabs_nav--content"><h3 class="tabs_nav--text ecom-items--text">Specs</h3></div><div class="tabs_nav--sub-text"></div></div></div><div class="ecom-items tabs__nav" data-target=""><div class="tabs_nav--content_right"><div class="tabs_nav--content"><h3 class="tabs_nav--text ecom-items--text">Reviews / Q&amp;A</h3></div><div class="tabs_nav--sub-text"></div></div></div><div class="ecom-items tabs__nav" data-target=""><div class="tabs_nav--content_right"><div class="tabs_nav--content"><div class="tabs_nav--text ecom-items--text">Manual</div></div><div class="tabs_nav--sub-text"></div></div></div></div></div><div class="core__group--items"><div id="ecom-c9ivofclj9e" class="core__group--item tab__item ecom-item-active ecom-item-group-init" data-id="ecom-c9ivofclj9e"><div class="core__group--body tabs__body"><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block ecom-3m332hhcdn" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="1"><div
+ style="display: flex; align-items: center; background-color: #fafafa; padding: 0.5rem 1rem;border-top: 1px solid #ededed; border-bottom: 1px solid #ededed;">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/USA_480x480.png?v=1621902004" alt="USA Flag" width="78"
+ height="48" style="margin-right: 10px;">
+ <p style="margin: 0; font-weight: bold; color: #4a4a4a; font-family: 'Nunito Sans', sans-serif; font-size: 18px;">
+ Simply the best all-in-one solution on the market.<br> Designed in the USA.</p>
+</div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-6qh4jeznrl8" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-7bgsxwnme9f" data-id="ecom-7bgsxwnme9f" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core ecom-9kgisqtguus"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-4oey0wni1e" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="2"><h3 class="ecom__heading ecom-db"><div>APOLLO 8&nbsp;<font color="#ff2f00">Zone Valve Control</font></div><div><font color="#ff2f00">Main Features</font></div></h3></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-pjq3bnti95a" data-core-is="block"><div class="ecom-row ecom-core core__block ecom-nhwkj2xo1xi" data-id="ecom-nhwkj2xo1xi" style="z-index: inherit;"><div data-deep="3" class="core__row--columns"><div class="ecom-column ecom-core ecom-3tgqbojo0ov"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-f9xaagszi26" data-core-is="block"><div class="ecom-element ecom-base-iconlist" deep="3"><ul class="ecom-iconlist--list" data-layout="default"><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM320 352h-48V144c0-5.906-3.25-11.31-8.453-14.09c-5.172-2.812-11.5-2.5-16.42 .7813l-48 32C191.8 167.6 189.8 177.5 194.7 184.9c4.875 7.344 14.8 9.312 22.19 4.438L240 173.9V352H192c-8.844 0-16 7.156-16 16S183.2 384 192 384h128c8.844 0 16-7.156 16-16S328.8 352 320 352z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Superior Interoperability</p><div class="ecom-iconlist--des">Readily integrates with Apollo Actuator &amp; Thermostat!<br></div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM336 352H218.5l87.27-76.5c34.63-30.38 38.64-81.88 9.172-117.2c-14.66-17.56-35.28-28.22-58.08-30c-22.95-2-44.84 5.5-62.02 20.56L177.6 163.9C170.1 169.8 170.3 179.8 176.1 186.5C181.9 193.2 192 193.8 198.7 188l17.27-15.09C226.6 163.6 240.2 159.3 254.4 160.2c14.12 1.125 26.91 7.719 36 18.62c18.27 21.91 15.77 53.81-5.688 72.66l-119.3 104.5c-5.016 4.406-6.781 11.44-4.422 17.66C163.4 379.9 169.3 384 176 384h160c8.844 0 16-7.156 16-16S344.8 352 336 352z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Neat, Dead-Simple Wiring</p><div class="ecom-iconlist--des"><div>
+Installed above the manifold to centralize your wiring connections.
+</div></div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM272 224H251.3l79.16-67.84c5.094-4.375 6.922-11.44 4.594-17.72C332.7 132.2 326.7 128 320 128H176C167.2 128 160 135.2 160 144S167.2 160 176 160h100.8L197.6 227.8C192.5 232.2 190.7 239.3 193 245.6C195.3 251.8 201.3 256 208 256h64C298.5 256 320 277.5 320 304S298.5 352 272 352H217.5c-11.97 0-22.55-7.625-26.33-19c-2.797-8.344-11.8-12.94-20.25-10.12c-8.375 2.812-12.91 11.88-10.12 20.25C168.1 367.6 191.8 384 217.5 384H272c44.11 0 80-35.88 80-80S316.1 224 272 224z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Expand Your Reach</p><div class="ecom-iconlist--des">
+ Connect up to 8 zone actuators, 8 thermostats, and 1 pump at once!</div></div></div></li></ul></div></div> </div></div></div></div> <div class="ecom-column ecom-core ecom-udc89dquzr"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-1opv7ijyrh2" data-core-is="block"><div class="ecom-element ecom-base-iconlist" deep="3"><ul class="ecom-iconlist--list" data-layout="default"><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM336 288H320V208C320 199.2 312.8 192 304 192S288 199.2 288 208V288H183.6l55.23-138.1c3.281-8.188-.7187-17.5-8.922-20.78C221.8 125.9 212.4 129.8 209.1 138.1l-64 160C143.2 303 143.8 308.6 146.8 312.1C149.7 317.4 154.7 320 160 320h128v48c0 8.844 7.156 16 16 16s16-7.156 16-16V320h16c8.844 0 16-7.156 16-16S344.8 288 336 288z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Real-Time Monitoring</p><div class="ecom-iconlist--des"> LED Display for Quick Monitoring and instant feedback.<br></div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM285.9 233.5L204 223.6L220.4 160H320c8.844 0 16-7.156 16-16S328.8 128 320 128H208C200.7 128 194.3 132.9 192.5 140l-24 93.31C167.4 237.8 168.2 242.6 170.8 246.4C173.4 250.2 177.5 252.7 182.1 253.2l99.86 12C303.6 268 320 286.6 320 308.4C320 332.5 300.5 352 276.4 352H218.4c-12.36 0-23.28-7.875-27.2-19.59C188.4 324 179.3 319.4 170.9 322.3c-8.391 2.812-12.91 11.88-10.11 20.25C169.1 367.3 192.2 384 218.4 384h58.06C318.1 384 352 350.1 352 308.4C352 270.5 323.6 238.3 285.9 233.5z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Power Up with Confidence</p><div class="ecom-iconlist--des">CSA/UL Certified. Prevent headaches and stay compliant.</div></div></div></li><li class="ecom-iconlist--item ecom-html"><div class="ecom-iconlist--container"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM265.4 192.1l48.19-36.14c7.062-5.312 8.5-15.34 3.219-22.41C313.7 130.2 308.8 128 304 128c-3.344 0-6.719 1.031-9.594 3.188L204.8 198.4C163.2 229.6 160 277.7 160 288c0 52.94 43.06 96 96 96s96-43.06 96-96C352 238.3 313.9 197.8 265.4 192.1zM256 352c-35.35 0-64-28.65-64-64c0-35.35 28.65-64 64-64s64 28.65 64 64C320 323.3 291.3 352 256 352z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">Easy Installation</p><div class="ecom-iconlist--des">We include a 5A transformer with 15ft cable, and US plugs with every order.<br></div></div></div></li></ul></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div> <div class="ecom-column ecom-core ecom-dfu6n9icqta"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-fz1rzf00cap" data-core-is="block"><div class="ecom-element ecom-base-image" deep="2"><figure><div class="ecom-container-image ecom-image-align" data-stopdrag=""><div data-stopdrag="" class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay" style=""><picture class="ecom-image-picture"><img loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/5_caa4e303-fea0-4390-b20d-6815f6da2bb0.png?v=1758647465" alt="5_caa4e303-fea0-4390-b20d-6815f6da2bb0" width="1080" height="1080"></picture></div></div></figure></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-ygo8plo668j" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-7phnjmgu516 hide-on-screen hide-on-desktop hide-on-tablet hide-on-mobile" data-id="ecom-7phnjmgu516" style="z-index: inherit;"><div data-deep="2" class="core__row--columns core__row--full"><div class="ecom-column ecom-core ecom-71ohbdpmbwo"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"></div></div></div> <div class="ecom-column ecom-core ecom-3376fvcugwb"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block ecom-px0dyk6enz8" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="2"><h3 class="ecom__heading ecom-db">Effortlessly Manage 8 Zones<br></h3></div></div> <div class="ecom-block ecom-core core__block ecom-ofcogah8ebd" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="2"><h3 class="ecom__heading ecom-db">Zone Control,&nbsp;Streamlined <br></h3></div></div> <div class="ecom-block ecom-core core__block ecom-yhupml8j0ka" data-core-is="block"><div class="ecom__element ecom-element element__divi" deep="2"><div class="ecom__element-divi" style="--divi-line-height: 2px;"><div class="divi-line divi-style" style="display: block;"></div><div class="divi-cont" style="--flex-desktop: none; --flex-tablet: none; --flex-mobile: none; --divider-width: 20px; --divider-width-tablet: 20px; --divider-width-mobile: 20px; display: none;"><div class="divi-cont-before divi-style" style="display: block;"></div><div class="divi-cont-after divi-style" style="display: block;"></div></div></div></div></div> <div class="ecom-block ecom-core core__block ecom-2qe731z65e3" data-core-is="block"><div class="ecom__element ecom-element element__text" data-stopdrag="" deep="2"><div class="text-content ecom-html has-drop-cap-view-framed">Designed for reliability and ease, this compact device allows you to effortlessly connect up to 8 zones, 8 thermostats, and 1 pump. With its streamlined design, LED display for monitoring open zones, and CSA/UL certification, you can trust in its performance and safety. Simplify your setup and take control of your HVAC system with confidence in the palm of your hand.<br></div></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-9q1xcqhtb1v" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="1"><div class="title-features">
+ <h1>Main Features</h1>
+</div>
+<div class="container">
+ <div class="flip-card grid-a">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div class="front-container">
+ <h2>Operates at Extreme Cold and Heat</h2>
+ <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24">
+ <g fill="none" fill-rule="evenodd">
+ <path
+ d="M24 0v24H0V0zM12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036c-.01-.003-.019 0-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427c-.002-.01-.009-.017-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092c.012.004.023 0 .029-.008l.004-.014l-.034-.614c-.003-.012-.01-.02-.02-.022m-.715.002a.023.023 0 0 0-.027.006l-.006.014l-.034.614c0 .012.007.02.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+ <path fill="black"
+ d="M9 2a3 3 0 0 1 3 3v7.956l.01.021a.34.34 0 0 0 .087.097a5 5 0 1 1-6.193 0a.385.385 0 0 0 .068-.069l.028-.05V5a3 3 0 0 1 3-3m3 15H6a3 3 0 0 0 5.995.176zm5-11a1 1 0 0 1 .993.883L18 7v1.268l1.098-.634a1 1 0 0 1 1.098 1.668l-.098.064L19 10l1.098.634a1 1 0 0 1-.896 1.784l-.104-.052L18 11.732V13a1 1 0 0 1-1.993.117L16 13v-1.268l-1.098.634a1 1 0 0 1-1.098-1.668l.098-.064L15 10l-1.098-.634a1 1 0 0 1 .896-1.785l.104.053L16 8.268V7a1 1 0 0 1 1-1" />
+ </g>
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ Wide ambient temperature range from >-31°F to 110°F. Features
+ include intelligent control, automatic load adjustment in
+ different climates and environments to satisfy the demands of
+ summer cooling, winter heating, and hot water production
+ throughout the year.
+ </p>
+ </div>
+ </div>
+ </div>
+ <div class="flip-card grid-b">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div class="front-container">
+ <h2>Reliable HVAC Control</h2>
+ <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 24 24">
+ <path fill="black"
+ d="M13 11V9h5v2zm0-4V5h8v2zM8 21q-2.075 0-3.537-1.463T3 16q0-1.2.525-2.238T5 12V6q0-1.25.875-2.125T8 3t2.125.875T11 6v6q.95.725 1.475 1.763T13 16q0 2.075-1.463 3.538T8 21m-3-5h6q0-.725-.312-1.35T9.8 13.6L9 13V6q0-.425-.288-.712T8 5t-.712.288T7 6v7l-.8.6q-.575.425-.888 1.05T5 16" />
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ The APOLLO 8 Zone Valve Control ensures reliable HVAC control with its streamlined design and LED
+ display for monitoring open zones. Trust in its performance and safety with CSA/UL certification.
+ </p>
+ </div>
+ </div>
+ </div>
+ <div class="flip-card grid-d">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div>
+ <h2>Expandable Connectivity</h2>
+ <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 24 24">
+ <g fill="none" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+ <path d="M6 9a6 6 0 1 0 12 0A6 6 0 0 0 6 9" />
+ <path
+ d="M12 3q2 .5 2 6c0 5.5-.667 5.667-2 6m0-12q-2 .5-2 6c0 5.5.667 5.667 2 6M6 9h12M3 20h7m4 0h7m-11 0a2 2 0 1 0 4 0a2 2 0 0 0-4 0m2-5v3" />
+ </g>
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ : Expand your HVAC system effortlessly by connecting up to 8 zone actuators, 8 thermostats, and 1
+ pump simultaneously with the APOLLO 8. Monitor your system in real-time with the LED display for
+ quick feedback.
+ </p>
+ </div>
+ </div>
+ </div>
+ <div class="flip-card grid-e">
+ <div class="flip-card-inner">
+ <div class="flip-card-front">
+ <div>
+ <h2>Certified Performance</h2>
+ <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 20 20">
+ <path fill="black"
+ d="M19 11a7.5 7.5 0 0 1-3.5 5.94L10 20l-5.5-3.06A7.5 7.5 0 0 1 1 11V3c3.38 0 6.5-1.12 9-3c2.5 1.89 5.62 3 9 3zm-9 1.08l2.92 2.04l-1.03-3.41l2.84-2.15l-3.56-.08L10 5.12L8.83 8.48l-3.56.08L8.1 10.7l-1.03 3.4L10 12.09z" />
+ </svg>
+ </div>
+ <div class="flip-icon-front">
+ <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+ viewBox="-1.5 0 24 24">
+ <path
+ d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+ </svg>
+ </div>
+ </div>
+ <div class="flip-card-back">
+ <p class="gridP">
+ Power up your HVAC system with confidence knowing the APOLLO 8 is CSA/UL certified. Prevent
+ headaches and stay compliant with its easy installation process, including a 5A transformer with
+ 15ft cable and US plugs included with every order.
+ </p>
+ </div>
+ </div>
+ </div>
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/3_a446da0c-aa8a-44e5-ac2c-a86b64de9afb.png?v=1758647465" alt=""
+ class="item7" style="padding:0;background: url('') no-repeat scroll center center/cover;">
+</div>
+<script>
+ const flipCards = document.querySelectorAll(".flip-card");
+ flipCards.forEach((card) => {
+ card.addEventListener("click", () => {
+ card.classList.toggle("flipped");
+ });
+ });
+</script></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-8pv9otcsool" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="1"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@2.4.21/dist/css/splide.min.css" />
+
+<style>
+ .splideTestimonials {
+ box-sizing: border-box;
+ font-family: "Epilogue", sans-serif;
+ max-width: 1024px;
+ margin: 1rem auto;
+ }
+
+ .splideTestimonials .splide__slide {
+ padding: 2rem 1rem;
+ display: flex;
+ justify-content: center;
+ background: white;
+ }
+
+ .splideTestimonials .splide__slide__container {
+ max-width: 800px;
+ text-align: center;
+ }
+
+ .splideTestimonials .slide__content {
+ margin: 1rem 0;
+ font-size: 1.3rem;
+ }
+
+ .splideTestimonials .slide-img__wrapper {
+ display: flex;
+ align-items: center;
+ }
+
+ .splideTestimonials .slide-img {
+ width: 60px;
+ height: 60px;
+ border-radius: 50%;
+ max-width: 100%;
+ max-height: 100%;
+ }
+
+ .splideTestimonials .slide-img__caption {
+ margin-left: 1rem;
+ }
+
+ .splideTestimonials .slide-img__caption span {
+ color: #ff6801;
+ font-weight: 500;
+ }
+
+ /* Adding custom styling to the pagination */
+ .splideTestimonials .splide__pagination__page.is-active {
+ /* here I have changed the scale from 1.4 to 1.5 */
+ transform: scale(1.5);
+ /* changed from default bg-color to blue */
+ background: #ff6801;
+ }
+
+ .splideTestimonials .splide__arrow {
+ background: white;
+ box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+ color: #ff6801;
+ font-size: 1rem;
+ padding: 0.5rem;
+ height: 2.5rem !important;
+ width: 2.5rem !important;
+ transition: .15s;
+ border-radius: 50% !important;
+ }
+
+ .splide__arrow:hover {
+ scale: 1.2;
+ color: white;
+ fill: white;
+ background: #ff6801;
+ }
+
+ /* Content */
+
+
+
+ .testimonial {
+ display: flex;
+ flex-direction: column;
+ }
+
+
+ .testimonial .description .stars {
+ color: #ff6801;
+ font-size: 1.5rem;
+ margin: 1rem auto 0;
+ text-align: center;
+ }
+
+ .testimonial .description {
+ font-size: 17px;
+ font-weight: 400;
+ font-style: italic;
+ color: #5c5c5c;
+ background: rgba(250, 250, 250, 0.3);
+ line-height: 30px;
+ min-height: 264px;
+ padding: 2rem;
+ position: relative;
+ text-align: left;
+ }
+
+ .testimonial .description {
+ flex: 1;
+ }
+
+ .testimonial .description:before {
+ content: "";
+ width: 95%;
+ background: #FAFAFA;
+ border-top: 2px solid #ff6801;
+ margin: 0 auto;
+ position: absolute;
+ bottom: 0;
+ left: 0;
+ right: 0;
+ }
+
+ .testimonial .description:after {
+ content: "";
+ width: 20px;
+ height: 20px;
+ background: #fff;
+ position: absolute;
+ bottom: -10px;
+ left: 50%;
+ border-bottom: 2px solid #ff6801;
+ border-right: 2px solid #ff6801;
+ transform: translateX(-50%) rotate(45deg);
+ }
+
+ .testimonial .pic {
+ width: 80px;
+ height: 80px;
+ border-radius: 50%;
+ margin: 20px auto 0.5rem;
+ overflow: hidden;
+ }
+
+ .testimonial .pic img {
+ width: 100%;
+ height: auto;
+ }
+
+ .testimonial .name {
+ display: inline-block;
+ font-size: 17px;
+ font-weight: 600;
+ color: #ff6801;
+ text-transform: capitalize;
+ margin: 0;
+ }
+
+ .testimonial .post {
+ display: inline-block;
+ color: #8c8c8c;
+ font-size: 14px;
+ }
+
+ .splideTestimonials .splide__pagination li button {
+ border-radius: 50% !important;
+ padding: 0 !important;
+ min-height: unset;
+ }
+
+ .splide__slide__container,
+ .slide__content {
+ display: flex;
+ }
+</style>
+
+<div class="splide splideTestimonials">
+ <div class="splide__track">
+ <ul class="splide__list">
+ <li class="splide__slide">
+ <div class="splide__slide__container">
+ <div class="slide__content">
+
+ <div class="testimonial">
+ <div class="description">
+ It is wonderful, we finally made it work. I have to say that Allan and Jesus are
+ wonderful.
+ <div class="stars">
+ ★★★★★
+ </div>
+ </div>
+ <div class="pic">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+ alt="">
+ </div>
+ <h3 class="name">Jocelyne,</h3>
+ <span class="post">A Happy Customer</span>
+ </div>
+
+ </div>
+ </div>
+ </li>
+ <li class="splide__slide">
+ <div class="splide__slide__container">
+ <div class="slide__content">
+
+ <div class="testimonial">
+ <div class="description">
+ The quality is very impressive! Don't over pay for other brands. Allen, Jesus and the
+ MBtek team are very helpful both before and after the sale. Thank you for the great
+ experience guys.
+ <div class="stars">
+ ★★★★★
+ </div>
+ </div>
+ <div class="pic">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+ alt="">
+ </div>
+ <h3 class="name">Todd,</h3>
+ <span class="post">A Happy Customer</span>
+ </div>
+
+
+ </div>
+ </div>
+ </li>
+ <li class="splide__slide">
+ <div class="splide__slide__container">
+ <div class="slide__content">
+
+ <div class="testimonial">
+ <div class="description">
+ Product arrived well packed, and undamaged. <br>
+ Customer service was great! Very helpful over the phone. Looking forward to doing more
+ business in the future.
+ <div class="stars">
+ ★★★★★
+ </div>
+ </div>
+ <div class="pic">
+ <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+ alt="">
+ </div>
+ <h3 class="name">Greg,</h3>
+ <span class="post">A Happy Customer</span>
+ </div>
+
+
+ </div>
+ </div>
+ </li>
+ </ul>
+ </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@2.4.21/dist/js/splide.min.js"></script>
+
+<script>
+ document.addEventListener("DOMContentLoaded", function () {
+ new Splide('.splideTestimonials', {
+ type: 'loop',
+ perPage: 3,
+ breakpoints: {
+ 1024: {
+ perPage: 3,
+
+ },
+ 767: {
+ perPage: 2,
+
+ },
+ 640: {
+ perPage: 1,
+
+ },
+ },
+ updateOnMove: true,
+ }).mount();
+ })
+</script></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-yrr961tqhtj hide-on-desktop hide-on-tablet hide-on-mobile" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="1">
+
+<div class="container-video">
+ <h1 class="titleSlider-video">Customer video reviews</h1>
+ <div class="wrapper-video">
+ <svg
+ id="left-video"
+ width="24px"
+ height="24px"
+ viewBox="0 0 24 24"
+ stroke-width="1.5"
+ fill="none"
+ xmlns="http://www.w3.org/2000/svg"
+ color="#000000"
+ class="arrow-left"
+ >
+ <path
+ d="M11 6L5 12L11 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ <path
+ d="M19 6L13 12L19 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ </svg>
+ <div class="carousel-video">
+ <iframe
+ class="image-item"
+ id="ecom-elements__popup-video-ecom-65hwy0rrzw8"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/avICywxA5Ws?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=avICywxA5Ws&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/avICywxA5Ws?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=avICywxA5Ws&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-2ia8gqao60x"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/ELsYjO7KzH8?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=ELsYjO7KzH8&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/ELsYjO7KzH8?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=ELsYjO7KzH8&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-urjj52c4gbo"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/1BNCRVlReyE?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=1BNCRVlReyE&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/1BNCRVlReyE?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=1BNCRVlReyE&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-qk5opyznt3m"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/hs89g6QcDCM?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=hs89g6QcDCM&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/hs89g6QcDCM?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=hs89g6QcDCM&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ <iframe
+ id="ecom-elements__popup-video-ecom-gcye7a6c6th"
+ frameborder="0"
+ allowfullscreen=""
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+ class="image-item"
+ loading="lazy"
+ data-src="https://www.youtube.com/embed/eTY8w8yTCqg?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=eTY8w8yTCqg&amp;autoplay=0&amp;loop=0"
+ src="https://www.youtube.com/embed/eTY8w8yTCqg?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=eTY8w8yTCqg&amp;autoplay=0&amp;loop=0"
+ ></iframe>
+ </div>
+ <svg
+ id="right-video"
+ width="24px"
+ height="24px"
+ viewBox="0 0 24 24"
+ stroke-width="1.5"
+ fill="none"
+ xmlns="http://www.w3.org/2000/svg"
+ color="#000000"
+ class="arrow-right"
+ >
+ <path
+ d="M13 6L19 12L13 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ <path
+ d="M5 6L11 12L5 18"
+ stroke="#000000"
+ stroke-width="1.5"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+ ></path>
+ </svg>
+ </div>
+ </div>
+
+ <script>
+ const carouselVideo = document.querySelector(".carousel-video"),
+firstVideo = carouselVideo.querySelectorAll("iframe")[0],
+arrowVideoIcons = document.querySelectorAll(".wrapper-video svg");
+
+let isDragVideoStart = false,
+isDraggingVideo = false,
+prevPageVideoX,
+prevScrollLeftVideo,
+positionVideoDiff;
+const showHideVideoIcons = () => {
+// showing and hiding prev/next icon according to carouselVideo scroll left value
+let scrollVideoWidth =
+ carouselVideo.scrollWidth - carouselVideo.clientWidth; // getting max scrollable width
+arrowVideoIcons[0].style.display =
+ carouselVideo.scrollLeft == 0 ? "none" : "block";
+arrowVideoIcons[1].style.display =
+ carouselVideo.scrollLeft == scrollVideoWidth ? "none" : "block";
+};
+arrowVideoIcons.forEach((icon) => {
+icon.addEventListener("click", () => {
+ let firstVideoWidth = firstVideo.clientWidth + 14; // getting first img width & adding 14 margin value
+ // if clicked icon is left, reduce width value from the carouselVideo scroll left else add to it
+ carouselVideo.scrollLeft +=
+ icon.id == "left-video" ? -firstVideoWidth : firstVideoWidth;
+ setTimeout(() => showHideVideoIcons(), 60); // calling showHideVideoIcons after 60ms
+});
+});
+const autoVideoSlide = () => {
+// if there is no image left to scroll then return from here
+if (
+ carouselVideo.scrollLeft -
+ (carouselVideo.scrollVideoWidth - carouselVideo.clientWidth) >
+ -1 ||
+ carouselVideo.scrollLeft <= 0
+)
+ return;
+positionVideoDiff = Math.abs(positionVideoDiff); // making positionVideoDiff value to positive
+let firstVideoWidth = firstVideo.clientWidth + 14;
+// getting difference value that needs to add or reduce from carouselVideo left to take middle img center
+let valVideoDiff = firstVideoWidth - positionVideoDiff;
+if (carouselVideo.scrollLeft > prevScrollLeftVideo) {
+ // if user is scrolling to the right
+ return (carouselVideo.scrollLeft +=
+ positionVideoDiff > firstVideoWidth / 3
+ ? valVideoDiff
+ : -positionVideoDiff);
+}
+// if user is scrolling to the left
+carouselVideo.scrollLeft -=
+ positionVideoDiff > firstVideoWidth / 3 ? valVideoDiff : -positionVideoDiff;
+};
+const dragVideoStart = (e) => {
+// updatating global variables value on mouse down event
+isDragVideoStart = true;
+prevPageVideoX = e.pageX || e.touches[0].pageX;
+prevScrollLeftVideo = carouselVideo.scrollLeft;
+};
+const draggingVideo = (e) => {
+// scrolling images/carouselVideo to left according to mouse pointer
+if (!isDragVideoStart) return;
+e.preventDefault();
+isDraggingVideo = true;
+carouselVideo.classList.add("dragging-video");
+positionVideoDiff = (e.pageX || e.touches[0].pageX) - prevPageVideoX;
+carouselVideo.scrollLeft = prevScrollLeftVideo - positionVideoDiff;
+showHideVideoIcons();
+};
+const dragVideoStop = () => {
+isDragVideoStart = false;
+carouselVideo.classList.remove("dragging-video");
+if (!isDraggingVideo) return;
+isDraggingVideo = false;
+autoVideoSlide();
+};
+carouselVideo.addEventListener("mousedown", dragVideoStart);
+carouselVideo.addEventListener("touchstart", dragVideoStart);
+document.addEventListener("mousemove", draggingVideo);
+carouselVideo.addEventListener("touchmove", draggingVideo);
+document.addEventListener("mouseup", dragVideoStop);
+carouselVideo.addEventListener("touchend", dragVideoStop);
+
+
+</script></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-iknvwvdcp8q" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="1"><div class="faq-container" style="max-width: 1024px;width:100%;margin:1rem auto;">
+ <h1>Frequently asked questions</h1>
+ <section class="accordion">
+ <div class="tab">
+ <input type="checkbox" name="accordion-1" id="cb1" />
+ <label for="cb1" class="tab__label">General</label>
+ <div class="tab__content">
+ <h1>Where can I find a dealer?</h1>
+ <p>
+ You can speak directly with one of our sales agents via
+ <a target="_blank" rel="nofollow" href="tel:1-888-301-0737">phone</a>, <a
+ href="mailto:info@mbtek.com">email</a> or
+ <a href="sms:1-888-301-0737">text message</a> for more
+ information.
+ </p>
+ <h1>Who will install my heat pump?</h1>
+ <p>
+ Mbtek does not complete the installation. Any HVAC professional
+ will be able to install your purchase. If you require assistance
+ finding one, we are here to help.
+ </p>
+ <a href="https://www.google.com/maps/d/u/0/viewer?mid=11w8982kwIXNLi-L2iOEByzbrGD_e8Ug&ll=52.16598223525943%2C-106.38064930000004&z=3"
+ target="_blank">
+ <div class="find-installer-link">Find Installer</div>
+ </a>
+ <h1>Where can I find parts?</h1>
+ <p>
+ <a href="{{ecom_root_url}}collections/heatpump-spare-parts" target="_blank">Here</a>
+ We have spare parts ready to ship the following business day.
+ </p>
+ </div>
+ </div>
+ <div class="tab">
+ <input type="checkbox" name="accordion-1" id="cb2" />
+ <label for="cb2" class="tab__label">Payment and Shipping</label>
+ <div class="tab__content">
+ <h1>When will I receive my unit?</h1>
+ <p>
+ As soon as the unit is in stock, we will book the shipment
+ following business day. The availability (or ETA) of a specific
+ unit is mentioned on the top of each product page. Depending on
+ your location, delivery can take anywhere from 3 to 12 days
+ </p>
+ <h1>
+ Do I have to pay customs fees if my unit is coming from another
+ country?
+ </h1>
+ <p>No. We take responsibility for these charges.</p>
+ <h1>Are your products shipped in the U.S. or Canada?</h1>
+ <p>
+ It varies for each product. However, we have warehouses in
+ Pennsylvania (U.S.), Alberta (CAN), and Quebec (CAN).
+ </p>
+ </div>
+ </div>
+ <div class="tab">
+ <input type="checkbox" name="accordion-1" id="cb3" />
+ <label for="cb3" class="tab__label" id="last-tab">Warranty</label>
+ <div class="tab__content">
+ <h1 class="border-h1">What is the product warranty?</h1>
+ <p>The compressor includes a 5-year warranty.</p>
+ </div>
+ </div>
+ </section>
+</div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-cuxjo5t5bpl" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="1"><div class="parent">
+ <div class="one">
+ <div class="one-content">
+ <h1>Need an installer?</h1>
+ <h1>We made it easy for you.</h1>
+ <button id="find-installer" class="button-composer">
+ Find an installer
+ <div class="hammer">
+ <svg
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ version="1.1"
+ id="_x32_"
+ width="25px"
+ height="25px"
+ viewBox="0 0 512 512"
+ xml:space="preserve"
+ >
+ <g>
+ <path
+ class="st0"
+ style="fill: white"
+ d="M46.162,507.995c2.594,2.594,6.141,4.047,9.813,4s7.172-1.563,9.719-4.219l257.922-264.093l-45.969-45.969 L12.99,455.073c-2.656,2.531-4.188,6.047-4.219,9.719c-0.047,3.672,1.391,7.219,4,9.813L46.162,507.995z"
+ />
+ <path
+ class="st0"
+ style="fill: white"
+ d="M493.412,332.074c13.469-34.469,20.063-127.641-27.859-175.563c-25.438-25.438-75.844-75.828-75.844-75.828 c-13.234-13.25-26.359-0.953-36.141-10.734s0-25.422-8.813-34.219L312.475,3.449c-4.594-4.594-12.047-4.594-16.625,0 l-44.984,44.969c-4.594,4.594-4.609,12.047,0,16.641l32.281,32.281c8.797,8.813,24.438-0.984,34.219,8.797 c13.219,13.203,10.969,27.609,2.656,35.906l-16.625,16.641l-4.734,18l45.984,45.969l17.438-5.297 c14.672-14.672,31.656-16.75,40.844-7.563c57.719,59.203,58.953,103.953,67.75,125.953 C476.287,349.777,490.24,345.511,493.412,332.074z M402.834,209.699C402.771,209.621,402.74,209.589,402.834,209.699 L402.834,209.699z"
+ />
+ </g>
+ </svg>
+ </div>
+ </button>
+ <p>
+ Please note that listed installers are independent contractors and
+ not employees of MBTek.<br />
+ They are skilled professionals familiar with our products and
+ capable of efficient installation.
+ </p>
+ </div>
+ </div>
+ <div class="two">
+ <div class="two-content">
+ <h1>Any Questions?</h1>
+ <h1>Reach out to us</h1>
+ <button id="contact-boiler" class="button-composer">
+ Contact Us
+ <div class="envelope">
+ <svg
+ version="1.1"
+ id="lni_lni-envelope"
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="25px"
+ height="25px"
+ viewBox="0 0 64 64"
+ xml:space="preserve"
+ fill="#fff"
+ >
+ <path
+ d="M57,10.9H7c-3.2,0-5.8,2.6-5.8,5.8v30.7c0,3.2,2.6,5.8,5.8,5.8h50c3.2,0,5.8-2.6,5.8-5.8V16.7C62.8,13.5,60.2,10.9,57,10.9z M57,14.4c0.5,0,0.9,0.1,1.3,0.4L33.4,29.9c-0.9,0.5-1.9,0.5-2.8,0L5.7,14.8c0.4-0.2,0.8-0.4,1.3-0.4H57z M57,49.6H7c-1.2,0-2.3-1-2.3-2.3v-29l24,14.6c1,0.6,2.1,0.9,3.2,0.9c1.1,0,2.2-0.3,3.2-0.9l24-14.6v29C59.3,48.6,58.2,49.6,57,49.6z"
+ ></path>
+ </svg>
+ </div>
+ </button>
+ </div>
+ </div>
+ </div>
+
+ <script>
+ const buttonComposer = document.getElementById("contact-boiler");
+ const findInstaller = document.getElementById("find-installer");
+
+ buttonComposer.addEventListener("click", (event) => {
+ event.preventDefault();
+ window.open("https://www.mbtek.com/pages/contact", "_blank");
+ });
+ findInstaller.addEventListener("click", (event) => {
+ event.preventDefault();
+ window.open(
+ "https://www.google.com/maps/d/u/0/viewer?mid=11w8982kwIXNLi-L2iOEByzbrGD_e8Ug&ll=52.16598223525943%2C-106.38064930000004&z=3",
+ "_blank"
+ );
+ });
+</script>
+</div></div> <div class="ecom-block ecom-core core__block elmspace ecom-42n490zd2yw" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-lnoufj0z8k" data-id="ecom-lnoufj0z8k" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core ecom-seejoionip"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-ctst2sdxs0w" data-core-is="block"><div class="ecom-row ecom-core core__block ecom-895iyk64z1t" data-id="ecom-895iyk64z1t" style="z-index: inherit;"><div data-deep="3" class="core__row--columns core__row--full"><div class="ecom-column ecom-core ecom-c5to6zffdt5"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div><div id="ecom-v9fb7k03mk" class="core__group--item tab__item" data-id="ecom-v9fb7k03mk"><div class="core__group--body tabs__body"><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block ecom-8l3kw9mbnz" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="1"><h3 class="ecom__heading ecom-db">Technical&nbsp;<font color="#ff2a00">Specifications</font></h3></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-y7ow9r79nzc" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-iqefy2cda19" data-id="ecom-iqefy2cda19" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core ecom-bys0gppuuh8"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-ga5o5iejqju" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="2"><h3 class="ecom__heading ecom-db">Basic Information</h3></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-p4e7r6uwcwq" data-core-is="block"><div class="ecom-row ecom-core core__block ecom-k43iz45nq6e" data-id="ecom-k43iz45nq6e" style="z-index: inherit;"><div data-deep="3" class="core__row--columns"><div class="ecom-column ecom-core ecom-ewuset4zva"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-q2ziioai0x" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="3"><table class="specTable">
+ <thead>
+ <tr>
+ <th data-index="column-0">PARAMETER</th>
+ <th data-index="column-1">VALUE</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>Power Supply</td>
+ <td>24VDC, 50/60Hz, 10A</td>
+ </tr>
+ <tr>
+ <td>Passive Output (Boiler)</td>
+ <td>5A</td>
+ </tr>
+ <tr>
+ <td>Circulating pump output</td>
+ <td>24VDC, 5A</td>
+ </tr>
+ <tr>
+ <td>No power linkage</td>
+ <td>1 normally open (common terminal)</td>
+ </tr>
+ <tr>
+ <td>Number of circuits</td>
+ <td>8 loops</td>
+ </tr>
+ <tr>
+ <td>Max # number of actuators in a circuits</td>
+ <td>8 pcs</td>
+ </tr>
+ <tr>
+ <td>Output Delay</td>
+ <td>200s</td>
+ </tr>
+ </tbody>
+</table></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div> <div class="ecom-column ecom-core ecom-33z5m7nwrbc"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-bd3mmbay0pf" data-core-is="block"><div class="ecom-element ecom-base-image" deep="2"><figure><div class="ecom-container-image ecom-image-align" data-stopdrag=""><div data-stopdrag="" class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay" style=""><picture class="ecom-image-picture"><img loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/1_324b76df-7e9c-40b1-9967-36ab79672f0e.png?v=1758647465" alt="1_324b76df-7e9c-40b1-9967-36ab79672f0e" width="1080" height="1080"></picture></div></div></figure></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-dueept11ye" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-7lqpru5518u" data-id="ecom-7lqpru5518u" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"></div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-z5yvb1jf9s9" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-2hwzhd7yvho" data-id="ecom-2hwzhd7yvho" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core ecom-p68oq3ww8u7"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-n5vwn49z6n" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="2"><h3 class="ecom__heading ecom-db">Product Sizing</h3></div></div> <div class="ecom-block ecom-core core__block ecom-cey6pvxw8g" data-core-is="block"><div class="ecom-element ecom-base-image" deep="2"><figure><div class="ecom-container-image ecom-image-align" data-stopdrag=""><div data-stopdrag="" class="ecom-image-content-position ecom-image-default ecom-base-image-container-overlay" style=""><picture class="ecom-image-picture"><img loading="lazy" fetchpriority="low" src="https://cdn.shopify.com/s/files/1/2939/8336/files/4_66ca17d8-429a-4077-867a-72f96f84f537.png?v=1758647465" alt="4_66ca17d8-429a-4077-867a-72f96f84f537" width="1080" height="1080"></picture></div></div></figure></div></div> </div></div></div></div> <div class="ecom-column ecom-core ecom-xh9pgg6pa3"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="1"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-ktf0ixz7hq" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="2"><h3 class="ecom__heading ecom-db">Wire Connections</h3></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-b1y2zq0ly" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="2"><iframe src="https://drive.google.com/file/d/1b9SG5Yw2GyDpTDAod3sMitdCShsTKzOD/preview" width="640" height="480" allow="autoplay"></iframe></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div><div id="ecom-6fz3m2l123t" class="core__group--item tab__item" data-id="ecom-6fz3m2l123t"><div class="core__group--body tabs__body"><div class="core__blocks" index="2"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block ecom-8m813g9gw22" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="1"><h3 class="ecom__heading ecom-db">See Why They Choose Us!<br></h3></div></div> <div class="ecom-block ecom-core core__block ecom-e67fek0lr9p" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="1"><h3 class="ecom__heading ecom-db">What Our Customers are Saying<br></h3></div></div> <div class="ecom-animation ecom-block ecom-core core__block ecom-qhkn15ksbg mbtek-heading-hr" data-core-is="block"><div class="ecom__element ecom-element element__divi" deep="1"><div class="ecom__element-divi" style="--divi-line-height: 2px;"><div class="divi-line divi-style" style="display: block;"></div><div class="divi-cont" style="--flex-desktop: none; --flex-tablet: none; --flex-mobile: none; --divider-width: 32px; --divider-width-tablet: 32px; --divider-width-mobile: 32px; display: none;"><div class="divi-cont-before divi-style" style="display: block;"></div><div class="divi-cont-after divi-style" style="display: block;"></div></div></div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-hthicywk8th" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-r8amkkyt7o" data-id="ecom-r8amkkyt7o" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core ecom-bimd4n6r20o"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-809vnuzy8xq" data-core-is="block"><div class="ecom-element ecom-product-single ecom-product-single__review" deep="2"><div class="ecom-product-single__review-wrapper" data-review-platform="{%- assign review_platform = shop.metafields.ecomposer.app_review.value -%}{{review_platform}}"><div class="ecom-product-single__review-container">
+ {%- if review_platform and review_platform != 'none' -%}
+ {%- if EComBuilderMode == true -%}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <div class="ecom-app-extension-info">
+ <span class="ecom-theme-app-extension-icon">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><path d="M416 176C416 78.8 322.9 0 208 0S0 78.8 0 176c0 41.48 17.07 79.54 45.44 109.6c-15.17 32.34-38.65 58.07-38.95 58.38c-6.514 6.836-8.309 16.91-4.568 25.67C5.754 378.4 14.26 384 23.66 384c54.19 0 97.76-20.73 125.9-39.17C168.1 349.4 187.7 352 208 352C322.9 352 416 273.2 416 176zM208 320c-16.96 0-34.04-2.098-50.75-6.232L143.7 310.4L132 318.1c-20.43 13.38-51.58 28.99-89.85 32.97c9.377-12.11 22.3-30.63 32.24-51.82l9.242-19.71L68.72 263.7C44.7 238.2 32 207.9 32 176C32 96.6 110.1 32 208 32S384 96.6 384 176S305 320 208 320zM606.4 435.4C627.6 407.1 640 372.9 640 336C640 238.8 554 160 448 160c-.3145 0-.6191 .041-.9336 .043C447.5 165.3 448 170.6 448 176c0 5.43-.4668 10.76-.9414 16.09C447.4 192.1 447.7 192 448 192c88.22 0 160 64.6 160 144c0 28.69-9.424 56.45-27.25 80.26l-13.08 17.47l11.49 18.55c6.568 10.61 13.18 19.74 18.61 26.74c-18.26-1.91-36.45-6.625-54.3-14.09l-12.69-5.305l-12.58 5.557C495.9 475 472.3 480 448 480c-75.05 0-137.7-46.91-154.9-109.7c-10.1 3.336-20.5 6.132-31.2 8.271C282.7 455.1 357.1 512 448 512c29.82 0 57.94-6.414 83.12-17.54C555 504.5 583.7 512 616.3 512c9.398 0 17.91-5.57 21.73-14.32c3.74-8.758 1.945-18.84-4.568-25.67C633.3 471.8 619.6 456.8 606.4 435.4z"/></svg>
+ </span>
+ <div class="ecom-theme-app-extension-content">
+ <span class="ecom-theme-app-extension-title">{{review_platform | replace: '_', ' ' | replace: '-', ' ' | capitalize}}</span>
+ <div class="ecom-placeholder-on-builder-mode" data-ecom-placeholder="The review element will display when published to Online store"></div>
+ </div>
+ </div>
+ </div>
+ {%- else -%}
+ {%- case review_platform -%}
+ {%- when 'none' -%}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <p>Please select the integrated review app platform in settings</p>
+ </div>
+ {%- when 'ali-reviews' -%}
+ <div class="alireviews-review-box"></div>
+ {%- when 'opinew-reviews' -%}
+ <div style="clear:both;"></div><div id="opinew-reviews-product-page-code" class="opw-widget-wrapper-default">
+ <span id="opinew-plugin" data-server-address="https://api.opinew.com"
+ data-opw-prodreviews="{{ product.metafields.opinew_metafields['product_plugin'] }}"
+ data-opinew-shop-id="{{ shop.id }}" data-shop-url="{{shop.domain}}"
+ data-platform-product-id="{{product.id}}">
+ <span id="opinew_product_plugin_app"></span>
+ </span>
+ </div>
+ {%- when 'judgeme' -%}
+ <div style='clear:both'></div>
+ <div id='judgeme_product_reviews' class='jdgm-widget jdgm-review-widget' data-id='{{ product.id }}'>
+ {{ product.metafields.judgeme.widget }}
+ </div>
+ {%- when 'product-reviews-addon' -%}
+ <div id="stamped-main-widget"
+ data-widget-style="standard"
+ data-product-id="{{ product.id }}"
+ data-name="{{ product.title | escape }}"
+ data-url="{{ shop.url }}{{ product.url }}"
+ data-image-url="{{ product.featured_image | product_img_url: "large" |replace: '?', '%3F' | replace: '&','%26'}}"
+ data-description="{{ product.description | escape }}"
+ data-product-sku="{{product.handle}}"
+ data-widget-language="{{ language }}">
+ </div>
+ {%- when 'areviews-aliexpress'-%}
+ <div class="page-full">{%- render 'aliexpress_reviews', product: product-%}</div>
+ {%- when 'loox'-%}
+ <div id="looxReviews" data-product-id="{{product.id}}" >{{- product.metafields.loox.reviews -}}</div>
+ {% when 'ryviu'%}
+ <div class="lt-block-reviews">
+ <ryviu-widget product_id="{{product.id}}" handle="{{product.handle}}" title_product="{{product.title}}" image_product="{{ product.featured_image.src | image_url: width: 100 }}"></ryviu-widget>
+ </div>
+ {%- when 'yotpo-social-reviews' -%}
+ <div class="yotpo yotpo-main-widget" data-product-id="{{ product.id }}" data-name="{{ product.title | escape }}" data-url="{{ shop.url }}{{ product.url }}" data-image-url="{{ product.featured_image | product_img_url: "large" |replace: '?', '%3F' | replace: '&','%26'}}" data-description="{{ product.description | escape }}"></div>
+ {%- when 'aliexpress-reviews-importer'-%}
+ <div id="shopbooster-ali" product-id="{{ product.id }}" ></div>
+ {%- when 'rivyo-product-review'-%}
+ <div id="wc_review_section" class="wc_review_main_content" data-url="{{ shop.url }}" data-handle="{{ product.handle }}" data-product_id="{{ product.id }}" data-limit="0"></div>
+ {%-when 'growave' -%}
+ {% capture the_snippet_reviews %}{% render 'socialshopwave-widget-recommends' with 1, product: product %}{% endcapture %}
+ {% unless the_snippet_reviews contains 'Liquid error' %}
+ {{ the_snippet_reviews }}
+ {% endunless %}
+ {%- when 'smart-aliexpress-reviews'-%}
+ {% render "reviews-importer" product: product%}
+ {%- when 'vital-reviews'-%}
+ <div id="bundle-product_reviews"></div>
+ {%- when 'photo-reviews' -%}
+ <div style="clear:both;"></div>
+ <div id="opinew-reviews-product-page-code" class="">
+ <span id="opinew-plugin" data-server-address="https://www.opinew.com" data-opw-prodreviews="{{ product.metafields.opinew_metafields['product_plugin'] }}" data-opinew-shop-id="{{ shop.id }}" data-shop-url="{{shop.domain}}" data-platform-product-id="{{product.id}}">
+ <span id="opinew_product_plugin_app"></span>
+ </span>
+ </div>
+ {%- when 'product-reviews' -%}
+ <div id="shopify-product-reviews" data-id="{{product.id}}">{{- product.metafields.spr.reviews -}}</div>
+ {%- when 'lai-reviews' -%}
+ {%- if EComBuilderMode -%}
+ <div class="ecom-placeholder-on-builder-mode" data-ecom-placeholder="Lai review form will display when published to Online store"></div>
+ {%- endif -%}
+ {% assign smaTemplatePageBuilderCurrent = template | split: '.' | first %}
+ {% if smaTemplatePageBuilderCurrent != 'product' %}
+ <div class="scm-container custom" style="display: none;">
+ <div id="scm-reviews-importer" class="scm-reviews-importer">
+ <iframe id="scm-reviews-importer-iframe" width="100%"></iframe>
+ </div>
+ </div>
+ {% endif %}
+ {% assign random_number = "now" | date: "%N" | modulo: 1000 | plus: 0 %}<script>var sectionConfig= (typeof sectionConfig == "undefined" || sectionConfig == null) ? {} : sectionConfig;var scmCustomData= (typeof scmCustomData == "undefined" || scmCustomData == null) ? {} : scmCustomData;var scmCustomDataWigetAll= (typeof scmCustomDataWigetAll == "undefined" || scmCustomDataWigetAll == null) ? [] : scmCustomDataWigetAll; scmCustomDataWigetAll['{{ random_number }}'] ={"id_iframe" : "{{ random_number }}","productId" : "{{ product.id }}","typePage" : 'productPage',"sectionConfig" : JSON.stringify(sectionConfig),"scmCustomData" : JSON.stringify(scmCustomData),'dataProduct' : []};sectionConfig= null;scmCustomData= null;scmCustomDataWigetAll['{{ random_number }}'].dataProduct['product']= {{ product | json }};{% for metafieldValue in product.metafields.scm_review_importer %}scmCustomDataWigetAll['{{ random_number }}'].dataProduct['{{ metafieldValue[0] }}']= `{{ metafieldValue[1] | json }}`;{% endfor %}</script>
+ <div class="scm-container" style="display: none;">
+ <div class="scm-reviews-importer" data-product-id= {{ product.id }}>
+ <iframe class="scm-reviews-importer-iframe" width="100%" title="Sma reviews section Product page" data-idIframe="{{ random_number }}"></iframe>
+ </div>
+ </div>
+ {%- when 'rivyo' -%}
+ <div id="wc_review_section" class="wc_review_main_content" data-url="{{ shop.url }}" data-handle="{{ product.handle }}" data-product_id="{{ product.id }}" data-limit="0"></div>
+ {%- when 'sealapps-product-review' -%}
+ <div class="custom-vstar-review-widget" style="width:100%"></div>
+ {%- when 'klaviyo-reviews' -%}
+ <div id="klaviyo-reviews-all" data-id="{{product.id}}"></div> 
+ {%- when 'air-reviews' -%}
+ <div class="AirReviews-Widget AirReviews-Widget--Block"></div>
+ {%- when 'ait-product-reviews' -%}
+ <div id="aio-product-detial-reviews" class="page-width" attr-value="{{ product.id }}"></div>
+ {%- when 'trustify-reviews' -%}
+ <div class="trustify-review-box"></div>
+ {% else %}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <p>The reivew platform not supported</p>
+ </div>
+ {%-endcase-%}
+ {%- endif -%}
+ {%- else -%}
+ <div class="ecom-theme-app-extensions-skeleton">
+ <p>Please select the integrated review app platform in settings</p>
+ </div>
+ {%- endif -%}
+ </div></div></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-1lxvchz7xr9" data-core-is="block"><div class="ecom__element element__spacer ecom-element" deep="2"><div class="ecom__element-spacer"><div class="ecom__element-spacing"></div></div></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> <div class="ecom-block ecom-core core__block elmspace ecom-w59ylfaytl" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-bab33lycbw" data-id="ecom-bab33lycbw" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core ecom-on3ji2give"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-26b09egbf15" data-core-is="block"><div class="ecom-row ecom-core core__block ecom-ku32aayktma" data-id="ecom-ku32aayktma" style="z-index: inherit;"><div data-deep="3" class="core__row--columns"><div class="ecom-column ecom-core ecom-i193bies0jp"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div><div id="ecom-w2pgvxoeyhj" class="core__group--item tab__item" data-id="ecom-w2pgvxoeyhj"><div class="core__group--body tabs__body"><div class="core__blocks" index="3"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block elmspace ecom-6uojqr67hwd" data-core-is="row"><div class="ecom-row ecom-core core__block ecom-pt3d41im4mh" data-id="ecom-pt3d41im4mh" style="z-index: inherit;"><div data-deep="2" class="core__row--columns"><div class="ecom-column ecom-core ecom-3c1os5ymyg6"><div class="core__column--wrapper"><div class="ecom-column__overlay"><div class="ecom-overlay"></div></div><div class="core__blocks" index="0"><div class="core__blocks--body"><div class="ecom-block ecom-core core__block ecom-mfgsk3my13b" data-core-is="block"><div class="ecom__element element__heading ecom-element ecom-html" data-stopdrag="true" deep="2"><h3 class="ecom__heading ecom-db">Technical &amp; User <font color="#ff2a00">Manuals</font></h3></div></div> <div class="ecom-block ecom-core core__block ecom-nkuec2atszq" data-core-is="block"><div class="ecom__element ecom-element element__text" data-stopdrag="" deep="2"><div class="text-content ecom-html has-drop-cap-view-framed">This documentation covers many of the topics of interest to end-users and maintenance staff. For any additional inquiries, <a href="{{ecom_root_url}}pages/contact-us" target="_blank">contact us</a>.</div></div></div> <div class="ecom-block ecom-core core__block ecom-our4341t5w8" data-core-is="block"><div class="ecom-element ecom-base-iconlist" deep="2"><ul class="ecom-iconlist--list" data-layout="inline"><li class="ecom-iconlist--item ecom-html"><a class="ecom-iconlist--container ecom-iconlist--link" href="https://drive.google.com/file/d/1dWfAviKD5vwHYpWsN4V-Jip_ptFDICIY/preview" target="_blank"><span class="ecom-iconlist--icon" data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M365.3 125.3l-106.5-106.5C246.7 6.742 230.5 0 213.5 0H64C28.65 0 0 28.65 0 64l.0065 384c0 35.35 28.65 64 64 64H320c35.35 0 64-28.65 64-64V170.5C384 153.5 377.3 137.3 365.3 125.3zM224 34.08c4.477 1.566 8.666 3.846 12.12 7.299l106.5 106.5C346.1 151.3 348.4 155.5 349.9 160H240C231.2 160 224 152.8 224 144V34.08zM352 448c0 17.64-14.36 32-32 32H64c-17.64 0-32-14.36-32-32V64c0-17.64 14.36-32 32-32h128v112C192 170.5 213.5 192 240 192H352V448zM208 240C208 231.2 200.8 224 192 224S176 231.2 176 240v121.4L123.3 308.7C120.2 305.6 116.1 304 112 304S103.8 305.6 100.7 308.7c-6.25 6.25-6.25 16.38 0 22.62l80 80c6.25 6.25 16.38 6.25 22.62 0l80-80c6.25-6.25 6.25-16.38 0-22.62s-16.38-6.25-22.62 0L208 361.4V240z"></path></svg></span><div class="ecom-iconlist-content"><p class="ecom-iconlist--title">APOLLO 8 Zone Control Valve - Installation Manual</p></div></a></li></ul></div></div> <div class="ecom-block ecom-core core__block elmspace ecom-rljgg4xt7qf" data-core-is="block"><div class="ecom__element ecom-element element__code exporting" deep="2"><div><center><iframe height="640" width="80%" src="https://drive.google.com/file/d/1dWfAviKD5vwHYpWsN4V-Jip_ptFDICIY/preview" allow="autoplay"></iframe></center></div></div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </div></div> </div></div></div></div></div></div> </div></div> </div></div></div></div> </div><div class="ecom-section__overlay"><div class="ecom-overlay"></div></div> </section>
+ {% unless ecom_has_variant_picker %}
+ <input type="hidden" name="id" value="{{product.selected_or_first_available_variant.id}}" />
+ <script type="application/json" id="product-json-{{product.id}}-ecom-a2btu7z9x1n">
+ {%- render "ecom_product_json", product: product -%}
+ </script>
+ {% endunless %}
+ {%- endform -%}
+ {% assign ecom_has_variant_picker = false %}
+ {%- endif -%}
+ 
+</div></div>
+{% schema %}
+{
+ "name": "apollo 8 zone valve contr",
+ "settings": [
+ {
+ "type": "header",
+ "content": "The section was generated by [Ecomposer](https:\/\/ecomposer.io).",
+ "info": "\n EComposer is a Visual Page Builder app on Shopify AppStore.\n It provides 100+ pre-built templates in library,\n so you can build unlimited pages that you can imagine with it.\n Please don't add Shopify sections to EComposer's page in the theme customize. If you do this, Shopify sections will be deleted when you republish your page in EComposer\n "
+ },
+ {
+ "type": "header",
+ "content": "[EDIT WITH EComposer APP \u2192](https:\/\/ecomposer.app\/shop?open_builder=1&page=section&id=66178b597f9bddc7c30d8de2&utm_source=theme-customize)",
+ "info": "(*You must install the app to start editing this section [Learn more](https:\/\/help.ecomposer.io\/docs\/getting-started\/installation\/))"
+ }
+ ],
+ "locales": {},
+ "presets": [
+ {
+ "name": "apollo 8 zone valve contr"
+ }
+ ]
+}
+{% endschema %}

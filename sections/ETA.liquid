@@ -1,0 +1,15 @@
+<div class="trusted-container_text">
+        		{% if current_variant.inventory_quantity == 0 %}
+      				<span style="color: var(--color-sale-text);">
+                    	{% if current_variant.incoming %}	
+                      		Product incoming
+                    	{% else %}  
+                			Sold out
+                		{% endif %}
+                	</span>
+      			{% elsif current_variant.inventory_quantity > 5 %}
+      				<span style="color: #4b8067;">in stock</span>
+      			{% elsif current_variant.inventory_quantity < 5 %}
+      				<span style="color: #e68d59;">Only {{ current_variant.inventory_quantity }} in stock.</span>
+    			{% endif %}
+ </div>

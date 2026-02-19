@@ -1,0 +1,80 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "heading": {
+      "type": "pages_heading",
+      "blocks": {
+        "89b1a94e-2cf5-4075-a6af-0969fbaeae2c": {
+          "type": "1",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "89b1a94e-2cf5-4075-a6af-0969fbaeae2c"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/main-background-banner.jpg",
+        "parallax": false,
+        "color": "#000000",
+        "overlay": 54,
+        "padding": 50,
+        "paddingmb": 50,
+        "bg_pos": "center center",
+        "bg_repeat": "no-repeat",
+        "bg_size": "cover",
+        "bg_att": "scroll"
+      }
+    },
+    "custom_liquid_3KtJ9K": {
+      "type": "custom-liquid",
+      "name": "Custom Liquid",
+      "settings": {
+        "custom_liquid": "<script>\n(function () {\n  // RevenueHunt Question IDs (yours)\n  // ✅ Add 3 new Short Text questions in RevenueHunt and put their IDs here:\n  // - Referrer URL (hidden)\n  // - Traffic Source (hidden)\n  // - Click ID (hidden)  (optional, if you want a single field: fbclid OR gclid)\n  const Q = {\n    utm_source:   \"geik06M\",\n    utm_medium:   \"6AiZ5AQ\",\n    utm_campaign: \"oNi1G2G\",\n    gclid:        \"5ViqNdD\",\n    fbclid:       \"72i3ZG6\",\n    landing_url:  \"x1iVgAo\",\n    referrer_url:   \"Jnir8mq\",\n    traffic_source: \"X8iPlXD\",\n    click_id:        \"DYi5D3a\" \n  };\n\n  // Helpers\n  function getParam(name) {\n    try {\n      return new URL(window.location.href).searchParams.get(name) || \"\";\n    } catch (e) {\n      return \"\";\n    }\n  }\n\n  function safeJsonParse(str) {\n    try { return JSON.parse(str || \"{}\"); } catch (e) { return {}; }\n  }\n\n  function getHostname(url) {\n    try { return new URL(url).hostname.replace(/^www\\./, \"\"); } catch (e) { return \"\"; }\n  }\n\n  function isExternalReferrer(referrer) {\n    if (!referrer) return false;\n    const refHost = getHostname(referrer);\n    const curHost = getHostname(window.location.href);\n    return !!refHost && !!curHost && refHost !== curHost;\n  }\n\n  function isSearchEngineReferrer(referrer) {\n    const h = getHostname(referrer);\n    if (!h) return false;\n    // lightweight list; good enough for classification\n    return [\n      \"google.com\", \"bing.com\", \"yahoo.com\", \"duckduckgo.com\",\n      \"yandex.com\", \"baidu.com\", \"ecosia.org\"\n    ].some(dom => h === dom || h.endsWith(\".\" + dom));\n  }\n\n  // Keep first-touch values across navigation (so refreshes / internal clicks don't lose UTMs)\n  const STORAGE_KEY = \"mbtek_quiz_first_touch_v2\";\n\n  const firstTouch = safeJsonParse(localStorage.getItem(STORAGE_KEY));\n\n  const current = {\n    utm_source:   getParam(\"utm_source\"),\n    utm_medium:   getParam(\"utm_medium\"),\n    utm_campaign: getParam(\"utm_campaign\"),\n    gclid:        getParam(\"gclid\"),\n    fbclid:       getParam(\"fbclid\"),\n    landing_url:  window.location.href,\n\n    // NEW\n    referrer_url: document.referrer || \"\"\n  };\n\n  // Save the first non-empty value for each field\n  const merged = { ...firstTouch };\n  Object.keys(current).forEach((k) => {\n    if (!merged[k] && current[k]) merged[k] = current[k];\n  });\n\n  try {\n    localStorage.setItem(STORAGE_KEY, JSON.stringify(merged));\n  } catch (e) {}\n\n  // --- Traffic source classification (based on FIRST TOUCH) ---\n  // Priority:\n  // 1) Paid click ids\n  // 2) Organic search referrer\n  // 3) Referral (external referrer)\n  // 4) Direct\n  let trafficSource = \"Direct\";\n\n  if (merged.fbclid) trafficSource = \"Paid - Facebook\";\n  else if (merged.gclid) trafficSource = \"Paid - Google\";\n  else if (isSearchEngineReferrer(merged.referrer_url)) trafficSource = \"Organic Search\";\n  else if (isExternalReferrer(merged.referrer_url)) trafficSource = \"Referral\";\n  else trafficSource = \"Direct\";\n\n  // Optional: a single click_id field that stores whichever exists\n  const clickId = merged.fbclid || merged.gclid || \"\";\n\n  // RevenueHunt prefill container\n  window.prq_vars = window.prq_vars || {};\n\n  // Set values (set empty string if missing so the question can still be \"prefilled\")\n  window.prq_vars[Q.utm_source]    = merged.utm_source   || \"\";\n  window.prq_vars[Q.utm_medium]    = merged.utm_medium   || \"\";\n  window.prq_vars[Q.utm_campaign]  = merged.utm_campaign || \"\";\n  window.prq_vars[Q.gclid]         = merged.gclid        || \"\";\n  window.prq_vars[Q.fbclid]        = merged.fbclid       || \"\";\n  window.prq_vars[Q.landing_url]   = merged.landing_url  || window.location.href;\n\n  // NEW fields\n  if (Q.referrer_url && Q.referrer_url !== \"PASTE_REFERRER_QID_HERE\") {\n    window.prq_vars[Q.referrer_url] = merged.referrer_url || \"\";\n  }\n  if (Q.traffic_source && Q.traffic_source !== \"PASTE_TRAFFIC_SOURCE_QID_HERE\") {\n    window.prq_vars[Q.traffic_source] = trafficSource;\n  }\n  if (Q.click_id && Q.click_id !== \"PASTE_CLICK_ID_QID_HERE\") {\n    window.prq_vars[Q.click_id] = clickId;\n  }\n})();\n</script>",
+        "layout": "nt_full",
+        "cl_bg": "#ffffff",
+        "mg": "50px,,20px,",
+        "pd": "",
+        "mg_mb": "",
+        "pd_mb": ""
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "17660852165579fe47": {
+      "type": "apps",
+      "blocks": {
+        "revenuehunt_recommender_quiz_inline_quiz_B9T3yk": {
+          "type": "shopify://apps/revenuehunt-recommender-quiz/blocks/inline-quiz/672f3d48-fd3b-4227-8778-c6e58c4f8a98",
+          "settings": {
+            "quiz_id": "#quiz-RbHRWv",
+            "quiz_height": 900,
+            "quiz_autoscroll": true,
+            "quiz_fixed_height": false
+          }
+        }
+      },
+      "block_order": [
+        "revenuehunt_recommender_quiz_inline_quiz_B9T3yk"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "heading",
+    "custom_liquid_3KtJ9K",
+    "main",
+    "17660852165579fe47"
+  ]
+}

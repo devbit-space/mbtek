@@ -1,0 +1,92 @@
+/**ECOM-INSERT-CSS**/
+                .ecom-column {
+                    position: relative;
+                    /* display: flex; responsive generate display block */
+                }
+                .ecom-column>.core__column--wrapper {
+                    align-items: flex-start; /* fix tam de mn lam layout */
+                    display: flex;
+                    padding: 20px;
+                }
+                .ecom-column:hover {
+                    z-index: 1;
+                }
+                @media only screen and (min-width: 768px) {
+                    .ecom-column>.core__column--wrapper {
+                        height: 100%;
+                    }
+                }
+                .ecom-row {
+                    width: 100%;
+                    position: relative;
+                }
+                .ecom-section__overlay > .ecom-overlay{
+                    position:absolute;
+                    top:0;
+                    left:0;
+                    bottom:0;
+                    right:0;
+                }
+                .ecom-row:not(.ecom-section) {
+                    float: left;
+                }
+                .ecom-row.ecom-section {
+                    clear: both;
+                }
+                .ecom-row:hover {
+                    z-index: 1;
+                }
+                .ecom-row>div.core__row--columns.core__row--full {
+                    max-width: 100%;
+                }
+                
+                    .ecom-base-image.ecom-overlay > .ecom-overlay-text{
+                        text-align:center
+                    }
+                    .ecom-image-align{
+                        display:flex;
+                    }
+                    .ecom-image-picture-link,
+                    .ecom-image-picture{
+                        overflow:hidden;
+                        width:100%;
+                        height:100%;
+                    }
+                    .ecom-base-image picture {
+                        flex:1 1 auto;
+                        min-height:1px;
+                    }
+                    .ecom-base-image picture img{
+                        display: block;
+                        width:100%;
+                    }
+                    .ecom-base-image figure{
+                        display: flex;
+                    }
+                    .ecom-container-image{
+                        display: flex;
+                        flex-direction: column;
+                        width:100%;
+                    }
+                    .ecom-image-picture-link,
+                    .ecom-image-content-position{
+                        position: relative;
+                    }
+                    .ecom-base-image.ecom-overlay {
+                        position: absolute;
+                        z-index: 1;
+                        opacity: 0.5;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        top: 0;
+                        left: 0;
+                        right: 0;
+                        bottom: 0;
+                    }
+                    .ecom-image__caption{
+                        width:100%;
+                    }
+                
+.ecom-core.ecom-qlya2e30vgs{width: 100%;}.ecom-core.ecom-qlya2e30vgs>div.core__column--wrapper>div.core__blocks>div.core__blocks--body{align-items: center;align-content: center;}.ecom-core.ecom-qlya2e30vgs>div.core__column--wrapper>div.core__blocks>.core__blocks--body{justify-content: center;}@media screen and (max-width: 767px) and (min-width: 101px){.ecom-core.ecom-qlya2e30vgs{width: 100%;}}html body .ecom-core.ecom-1g2sgb9gc97 .ecom-core.ecom-qlya2e30vgs>div.core__column--wrapper{padding: 50px 10px 50px 10px;}.ecom-core.ecom-nxno9fi9yls .ecom-image-align,.ecom-core.ecom-nxno9fi9yls .ecom-image-align{align-items: center;}.ecom-core.ecom-nxno9fi9yls .ecom-base-image .ecom-image-picture ,.ecom-core.ecom-nxno9fi9yls .ecom-base-image .ecom-image-picture .ecom-image-default,.ecom-core.ecom-nxno9fi9yls .ecom-base-image .ecom-image-default ,.ecom-core.ecom-nxno9fi9yls .ecom-base-image .ecom-image-default .ecom-image-default{opacity: 1;}.ecom-core.ecom-nxno9fi9yls .ecom-base-image .ecom-image-picture:hover ,.ecom-core.ecom-nxno9fi9yls .ecom-base-image .ecom-image-picture:hover .ecom-image-default,.ecom-core.ecom-nxno9fi9yls .ecom-base-image .ecom-image-default:hover ,.ecom-core.ecom-nxno9fi9yls .ecom-base-image .ecom-image-default:hover .ecom-image-default{opacity: 1;}.ecom-core.ecom-1g2sgb9gc97>div.core__row--columns{height: auto;justify-content: center;}.ecom-core.ecom-1g2sgb9gc97>.core__row--columns>.ecom-column>.core__column--wrapper{padding: 0px;}.ecom-core.ecom-1g2sgb9gc97>div.core__row--columns>.ecom-core.ecom-column>.core__column--wrapper>div.core__blocks>div.core__blocks--body{align-items: center;}.ecom-core.ecom-1g2sgb9gc97{padding-bottom: 0;}
+

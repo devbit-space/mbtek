@@ -1,0 +1,2632 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "general_layout": "full_width",
+    "cus_w_bd": 1420,
+    "body_bg": "#fff",
+    "body_bg_image": "",
+    "body_bg_repeat": "default",
+    "body_bg_size": "default",
+    "body_bg_attachment": "default",
+    "body_bg_position": "default",
+    "home_keywords": "Wood boiler, HVAC, heat pump, hydronic, water heater, hydronic products, biomass boiler, apollo heat pump",
+    "shop_author": "Mbtek",
+    "use_rtl": false,
+    "list_rtl": "ar",
+    "backtop": "1",
+    "prevent_copying": false,
+    "falling_snow": false,
+    "catalog_mode": false,
+    "enable_toolbar": false,
+    "enable_new_pp": true,
+    "enable_pro_pr_pp": false,
+    "enable_ck_pp": false,
+    "enable_age_pp": false,
+    "enable_salse_pp": false,
+    "enable_salse_pp_mb": false,
+    "platform_email": "1",
+    "klaviyo_list_id": "",
+    "ajax_klaviyo": false,
+    "action_mailchimp": "",
+    "ajax_mailChimp": false,
+    "checkbox_mail": false,
+    "link_mail": "",
+    "enable_infiniteoptions": false,
+    "wishlist_type": "0",
+    "enable_compe": false,
+    "app_review": "6",
+    "label_settings": "rounded",
+    "use_sale_label": true,
+    "label_sale_style": "2",
+    "use_sold_out_label": false,
+    "use_new_label": false,
+    "new_day_added": 10,
+    "c_1": "",
+    "c_2": "",
+    "c_3": "",
+    "c_4": "",
+    "timezone": "America/New_York",
+    "logo_svg": "",
+    "logo": "shopify://shop_images/Logo_Vector.png",
+    "logo_retina": "",
+    "logo_width": 155,
+    "logos": "",
+    "logos_retina": "",
+    "logos_width": 95,
+    "logo_mb": "",
+    "logo_mb_retina": "",
+    "logo_mb_width": 95,
+    "logo_tr_svg": "",
+    "logo_tr": "",
+    "logo_tr_retina": "",
+    "logo_tr_width": 100,
+    "h_banner": false,
+    "h_topbar": true,
+    "full_header": false,
+    "sticky_header": true,
+    "scroll_header": false,
+    "header_design": "3",
+    "h_transparent": false,
+    "h_tr_top": false,
+    "h_navmb": 62,
+    "mb_cat": true,
+    "only_icon": false,
+    "first_cat": true,
+    "bgnav": "#ffffff",
+    "opnav": 100,
+    "clnav": "#333333",
+    "clnav_hover": "#ff6700",
+    "bgnavst": "#ffffff",
+    "opnavst": 100,
+    "clnavst": "#333333",
+    "clnavst_hover": "#ff6700",
+    "bgnavtr": "#ffffff",
+    "opnavtr": 40,
+    "clnavtr": "#333333",
+    "clnavtr_hover": "#ff6700",
+    "h_icon": "pegk",
+    "show_search": true,
+    "show_wis": false,
+    "show_acc": true,
+    "cart_des": "1",
+    "bg_hc": "#ff6700",
+    "cl_hc": "#ffffff",
+    "btnt4_style": "1",
+    "cl_bd_text": "#555555",
+    "color_primary": "#ff6700",
+    "cl_hd": "#333333",
+    "cl_se_tt": "#333333",
+    "ld_bar": "#ededed",
+    "cl_sale": "#ff6700",
+    "cl_new": "#83b738",
+    "cl_sold_out": "#df5c5c",
+    "clpr_tt": "#000",
+    "clpr_price": "#333333",
+    "clpr_price_sale": "#333333",
+    "clpr_price_goc": "#aaaaaa",
+    "atw_btn": "#333333",
+    "atcp_btn": "#333333",
+    "cl_size_list": "#333333",
+    "bgqv_btn": "#fff",
+    "qv_btn": "#222",
+    "bgqv_btn_hover": "#222",
+    "qv_btn_hover": "#fff",
+    "bgatc_btn": "#fff",
+    "atc_btn": "#222",
+    "bgatc_btn_hover": "#222",
+    "atc_btn_hover": "#ff6700",
+    "cl_bg_list": "#ff6700",
+    "bgatc_pg": "#ff6700",
+    "atc_pg": "#ffffff",
+    "bgatc_pg_hover": "#ff4500",
+    "atc_pg_hover": "#fff",
+    "bgck_btn": "#ff6700",
+    "ck_btn": "#fff",
+    "bgck_btn_hover": "#ff4500",
+    "ck_btn_hover": "#fff",
+    "cl_tooltip": "#383838",
+    "cl_tooltip_txt": "#fff",
+    "cl_lazyload": "#c9c9c9",
+    "bg_lazyload": "#f5f5f5",
+    "use_cus_lz": true,
+    "cus_lz": "shopify://shop_images/kalles.png",
+    "ship_bar2": "#ff6700",
+    "ship_bar3": "#ff6700",
+    "font_source": "2",
+    "fnt_bd": "nunito_sans_n4",
+    "fnt_heading": "nunito_sans_n4",
+    "fnt_sub_tt": "nunito_sans_n4",
+    "fnt_bd2": "Nunito Sans",
+    "fnt_heading2": "Nunito Sans",
+    "fnt_sub_tt2": "Nunito Sans",
+    "size_bd_text": 16,
+    "fw_bd": 400,
+    "bd_line_height": 1.6,
+    "hd_letter_spacing": 0,
+    "fw_hd": 700,
+    "hd_line_height": 1.4,
+    "fs_nav": 16,
+    "fw_nav": 700,
+    "ls_nav": 1.4,
+    "size_se_tt": 26.5,
+    "fw_se_tt": 800,
+    "size_se_stt": 14,
+    "txt_tr_pr": "capitalize",
+    "size_pr": 16.5,
+    "size_price_pr": 16,
+    "fw_pr": 400,
+    "space_pr": 15,
+    "shop_sidebar": "left",
+    "shop_size_sidebar": "2",
+    "use_hidden_cat": false,
+    "space_sidebar": 20,
+    "ajax_shop": true,
+    "ajax_scroll_top": true,
+    "show_column_switch": false,
+    "show_list_switch": false,
+    "default_list_view": false,
+    "sort_enable": false,
+    "cat_sticky": false,
+    "shop_filters": true,
+    "pop_style": "pop_default",
+    "type_filters": "1",
+    "style_color_filter": "color, colour, Color",
+    "main_click": "zoom",
+    "zoom_tp": "2",
+    "pswp_tp": "light",
+    "show_zoom_img": true,
+    "pr_curent": "3",
+    "show_first_img": false,
+    "use_vimg": true,
+    "sticky_atc": false,
+    "social_pr": true,
+    "enable_vlooping": true,
+    "use_fimg": false,
+    "color_ck": "",
+    "use_clicking_vimg": false,
+    "enable_his": false,
+    "pr_incoming_mess": false,
+    "date_in": "7",
+    "remove_sold_out": false,
+    "use_notify_me": false,
+    "share_source": "2",
+    "within_cat": true,
+    "use_quickview": false,
+    "type_qv": "2",
+    "use_pr_rating": false,
+    "hide_btns": false,
+    "price_format": "1",
+    "show_pr_img": "2",
+    "hover_img": "1",
+    "pr_overlay": 10,
+    "use_quickshop": false,
+    "use_buy_qs": false,
+    "swatch_design": "2",
+    "style_color": "1",
+    "swatch_style": "1",
+    "swatch_size": "medium",
+    "show_pr_color": false,
+    "show_color_type": "1",
+    "pr_swatch_setting": "1",
+    "swatch_home_size": "small",
+    "swatch_style_settings": "rounded",
+    "show_pr_size": false,
+    "show_size_type": "1",
+    "size_ck": "",
+    "min_qty": "0",
+    "use_cart_cd": false,
+    "cart_time": 30,
+    "cart_pos": "side",
+    "after_action_atc": "3",
+    "search_pos": "canvas",
+    "ajax_search": true,
+    "filter_type_search": false,
+    "only_search_prs": true,
+    "unavailable_prs": "hide",
+    "show_search_suggest": true,
+    "search_prs_suggest": "trending",
+    "lr_enable": true,
+    "use_privacy_policy": false,
+    "privacy_policy_link": "",
+    "login_side": true,
+    "return_login": "",
+    "return_register": "",
+    "free_ship_pr": "apollo-wall-fan-coil",
+    "show_shipbar": false,
+    "des_shipbar": "1",
+    "shipconfetti": false,
+    "gift_wrap_pr": "gift-wrap",
+    "link_ship": "",
+    "link_conditions": "shipping-refund-policy",
+    "ship_calc_df_country": "United States",
+    "show_locale_selector": false,
+    "show_multiple_currencies": true,
+    "auto_currency": true,
+    "currency_type": "1",
+    "flag_currency": true,
+    "size_currency": "md",
+    "currency_pos": "1",
+    "supported_currencies": "USD - USD | CAD - CAD",
+    "currency_format": "money_with_currency_format",
+    "round_currency": true,
+    "notify_currency": true,
+    "mess_currency": "All charges are billed in {{ currency }}. While the content of your cart is currently displayed in <span class=\"selected-currency\"></span>, the checkout will use {{ currency }} at the most current exchange rate.",
+    "hover_currency": false,
+    "colors_css": true,
+    "custom_css": true,
+    "global_css": "<header>\n<script src=\"//scripts.iconnode.com/105403.js\"></script>\n</header>\n\n.private-layer {\n    display: none!important;\n}\n\n.fimg_false.variations.mb__40.style__rectangle.size_medium.style_color.des_color_2.remove_soldout_false {\n    margin: 40px 0 20px 0;\n}\n\n.bk_80f7624a-ed51-4328-b413-dae169bbceb7 h3.fwm.fs__24.mg__0.mb__5.ls__1.lh__1 {\n    color: white!important;\n}\n\n.variations_form_ppr button.single_add_to_cart_button {\n    height: fit-content;\n}\n.dot_color_2 .flickity-page-dots .dot.is-selected, .dot_color_2 .flickity-page-dots .dot:after {\n   background: #dbdbdb;\n}\n\n.one-half-column-left {\nwidth:48%;\nfloat:left;\n}\n\n.one-half-column-right {\nwidth:48%;\nfloat:right;\n}\n\n.one-third-column {\nwidth:32%;\nmargin-right:2%;\nfloat:left;\n}\n\n.two-third-column-left {\nwidth:64%;\nmargin-right:2%;\nfloat:left;\n}\n.one-third-column-last {\nwidth:32%;\nmargin-right:0;\nfloat:right;\n}\n\n[name=hiko-container] .h_buttons {\n    width: 90%;\n    margin: auto;\n}\n\n.sidebar .widget:not(:first-child) {\n    margin-top: 21px;\n}\n\n\n.type_banner .nt_promotion h3 {\n    color: #5e5e5e!important;\n}\n\n#nt_footer h3 span.txt_title {\n    font-size: 20px;\n    font-weight: 700;\n}\n\n.page-head h1 {\n    font-size: 30px;\n    font-weight: 700;\n}\n\n.dev_view_cat.dev_desktop a.view_3, .dev_view_cat.dev_tablet a.view_3, .dev_view_cat.dev_mobile a.view_6 {\n    color: #b3b1b1;\n    --active-view-cl: #b3b1b1;\n}\n.cat_view a {\n    border: 1px solid currentcolor;\n    color: #cdcdcd;\n    --active-view-cl: #cdcdcd;\n    height: 26px;\n    transition: .25s;\n}\n\n.cat_view a.active, .cat_view a:hover, .cat_view.on_list_view_true a.view_list {\n    color: #9e9e9e;\n    --active-view-cl: #9e9e9e;\n}\n\n.cat_bg_img.page-head {\n    color: #ffffff;\n}\n\n.variations.style__circle .swatch.is-label .swatch__value_pr {\n    padding: 0 15px;\n}\n\n#cat_shopify .las {\n    display: inline-block;\n    font-size: 20px;\n    padding-right: 10px;\n}\n\n.mini_cart_content .mini_cart_item {\n    margin-top: 20px;\n}\n\n.mini_cart_wrap .cart_ori_price.dib, .mini_cart_wrap .cart_dis_price.dib {\n    display: none;\n}\n\n.type_faq .container.mt__100.mb__100 {\n    margin: 25px 50px 50px 50px;\n}\n\n.cart_items .row.al_center{\nmargin-top:20px\n}\n\n.REMOVEPREORDER{\npadding-left:10px\n}\n\n.type_faq h3 {\n    font-weight: 400;\n}\n\n.spr-badge[data-rating=\"0.0\"] {\n    visibility:hidden; display: none;\n}\n\n.mini_cart_footer.js_cart_footer {\n    background-color: #bdb76b;\n}\n.mini_cart_tool>div {\n    margin: 0;\n    background-color: #ffffff;\n    border-top: none;\n    text-transform: uppercase;\n    font-size: 11px;\n    letter-spacing: 3px;\n    font-weight: 600;\nborder: 1px solid #fff;\n}\n\n.btns_cart_2 .mini_cart_tool>div:first-child:before {\n    border-top: 0;\n}\n\n.mini_cart_tool>div:hover {\n    border: 1px solid gray;\n    box-shadow: none;\ntransition: none!important;\n}\n\n.mini_cart_dis, .mini_cart_gift, .mini_cart_note, .mini_cart_ship {\n    background-color: #f1f1f1;\n}\n\n.mini_cart_note label, .shipping_calculator h3 {\n    text-transform: uppercase;\n    font-weight: 700;\n    padding-bottom: 20px;\n}\n\n.shipping_calculator select{\nbackground-color: #fff;\n}\ndiv#response_calcship {\n    padding: 20px;\n    background-color: #e3e3e3;\n    text-align: center;\n}\n.shippingcalc_rate {\n    color: black;\n    font-weight: 700;\n    font-size: large;\n}\n.nt_fk_canvas {\n    z-index: 3000000000;\n}\n\n.mini_cart_footer a.button.btn-cart {\n    background-color: #fff;\nborder: 1px solid #fff;\n    color: #000;\n}\n.mini_cart_footer a.button.btn-cart:hover {\n    background-color: #fff;\nborder: 1px solid #808080;\nopacity:1;\ntransition: none!important;\n}\n\n.gPreorderPartialPaymentWrapper .gPreorderPrice {\n    display: none;\n}\n\n.gPreorderPartialPaymentWrapper > .gPreorderPartialPaymentLabel {\n    background-color: #dfdfdf;\n    padding: 3px 10px;\n    color: black;\n    border-bottom: 1px dashed gray;\n}\n\n.gPreorderPartialPaymentWrapper {\n    border: 1px solid #dfdfdf;\n    padding: 0 0 10px 0!important;\n    text-align: left;\n    margin: 15px 0;\n}\nform.hideBuyNowBtn #w3-product-accessories  {\n    display: none!important;\n}\n.gPreorderPartialPaymentLabel span.money::before {\n    content: \"Down payment amount: \";\n}\n.gPreorderPartialPaymentLabel > span {\n    margin: 7px 0 0 0;\n    display: block;\n    width: fit-content;\nbox-shadow: -2px 2px #00000012;\n}\n\n.gPreorderBtn span {\n    line-height: 15px;\n}\n\n.hover_button {\n    display: none;\n}\n\nform#cart-form_ppr.hideBuyNowBtn {\n    margin-top: 50px;\n}\n\n.gPreorderBottomMessage.gPreorderMessageClone {\n    margin-top: 35px!important;\n}\n\nul.gPreorderPartialPaymentChoices {\n    padding: 15px!important;\n}\n\ndiv#counter_ppr, div#counter_ppr span, div#counter_ppr i {\n    color: #9d9d9d;\n    font-size: small;\n    font-style: italic;\n}\n\n.heading.bgbl.dn .tab-heading .nav_link_icon {\n    width: 30px;\n    height: 30px;\n    margin-right: 10px;\n    background-color: #bbb;\n    color: #fff;\n}\n.entry-summary .des_style_2.sp-block-tab:not(:last-child) {\n    margin-bottom: 25px;\n    margin-top: 0;\n}\n\ndiv#delivery_ppr, .des_style_2.sp-tab>.heading {\npadding:0!important;\n    margin: 0!important;\n    background-color: #fbfbfc;\n    outline: 1px dashed gray;\ntext-align: center;\n}\n\n#w3-product-accessories {\n    margin-top: 42px!important;\n    padding: 10px 30px 30px 30px;\n    margin-bottom: 5px;\n    width: 100%;\n    overflow: hidden;\n    background-color: #fbfbfc;\n\n}\n\nselect{\n    background-color: white;\n}\n\ndiv#trust_seal_ppr {\n    margin: 20px 0;\n}\ndiv#trust_seal_ppr img {\n    width: 360px!important;\n    height: 94px!important;\n}\n\n.p_group_btns.pa.flex button {\n    display: none;\n}\n\n.flickityt4s-prev-next-button {\n    background-color: white;\n}\n\n.cat_design_5 .cat_grid_item__wrapper {\n    bottom: -10px;\n}\n\n.accessory-price.small {\n    display: none;\n}\n\n#split-payment{display:none!important;}\n\nstrong {\n    font-weight: 700;\n    color: #4a4a4a;\n}\n\nbutton.needsclick:hover{\n    background-color: #ffffff00;\n}\n\n#quote-comment-box textarea {\n    min-height: 100px;\n}\nform.needsclick.klaviyo-form.klaviyo-form-version-cid_1.kl-private-reset-css-Xuajs1 {\n    margin: 0 auto!important;\n}\n\n#bread-container {\n    justify-content: left!important;\n    align-items: normal!important;\n}\ndiv#bread-container:before {\n    content: url(https://cdn.shopify.com/s/files/1/2939/8336/files/BreadPay.svg?v=1664390948)!important;\n}\n\ndiv#bread-checkout-btn-product {\n    width: 100%!important;\n    height: 21px!important;\n    margin: 0 0 30px 7px!important;\n}\n\n.nt_se_template--15650894610609__165394215618b68899 ul.tab_cat_title.ul_none.des_tab_12 {\n    display: none!important;\n}\n\n.prapp-block .prapp-summary .prapp-summary__write-review {\n    width: 260px;\n    background: #ff9500;\n}\n\n.jdgm-row-media {\n    display: none!important;\n}\n\narticle p {\n    font-size: larger;\n}\n\n.page-head h1 {\n    line-height: 30px;\n}\n\n.jdgm-revs-tab-btn.btn {\n    display: none!important;\n}\n\n.rh-modal {\n    z-index: 99999999999999998 !important;\n}\n#th_product_bundle > div > div.th_pb_list.th_pb_list_layout_1.th_pb_wf > div > div.th_pb_add_to_cart.btn.button {\nbox-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 12px 40px 0 rgba(0, 0, 0, 0.2);\nborder-radius: 30px;\ntransition: 0.3s;\n}\n\n#th_product_bundle > div > div.th_pb_list.th_pb_list_layout_1.th_pb_wf > div > div.th_pb_add_to_cart.btn.button:hover {\nscale: 1.1;\n  box-shadow: 0 4px 8px 0 rgba(215, 211, 211, 0.2),\n    0 12px 40px 0 rgba(227, 222, 222, 0.2);\n}\n.needsclick.kl-teaser-RiNKJN.undefined.kl-private-reset-css-Xuajs1 {\n    display: none;\n}\n.doubly-float {\n    display: none;\n}\ndiv.mfp-wrap {\n  z-index: 100580 !important;\n}\n.grecaptcha-badge { \n    visibility: hidden !important;\n}\nheader.ntheader div.ntheader_wrapper div.shopify-section.type_carousel {\n    display: block !important;\n}\nli#item_catimg_EB89Ax span.nav_link_txt::before {\n    content: '';\n    background-image: url('https://cdn.shopify.com/s/files/1/2939/8336/files/water_pump.png?v=1751576059');\n    width: 24.2px;\n    height: 24px;\n    background-position: center;\n    background-size: contain;\n    background-repeat: no-repeat;\n    margin-right: 8px;\n}\n.pr.oh.nt_bg_lz img {\n  background: white;\n}",
+    "desktop_css": "h6.header_call_us{\nfont-size:14px;\nfont-weight:500\n}\na.cat_link.dib:hover, a.cat_link.dib:active, #cat_shopify ul li.current-cat>a {\n    border-bottom: 3px solid #ff6700; \n    color: #ff6700;\n}\n\n\na.cat_link.dib {\n    border-bottom: 3px solid #dfdfdf;\n    background-color: #ffffff;\n    color: #090403;\n    font-weight: 600;\n    margin: 5px 5px;\n}\n\n#cat_shopify ul li a {\n    padding: 10px 15px;\n}\n\nul.nt_filter_styleck>li>a , .cat_show_wrap .widget ul li {\nmargin-bottom:0;\n}\n\n.cat_shop_wrap .widget h5.widget-title:after {\n    width: 90%;\n    height: 2px;\n    background: #cbcbcb;\n}\n\n.cat_shop_wrap .widget h5.widget-title {\n    font-weight: 700;\n    color: #000000;\n    margin-bottom: 0;\n    margin-top: 10px;\npadding-bottom: 20px;\n}\n\n\n/*\n.template-collection .shopify-section.page_section_heading {\n    margin-bottom: 60px;\n}\n*/\n.cat-shop {\n    border-top: none!important;\n}\n\n.nt_promotion.oh {\n    padding-bottom: 0;\n}\n\n.cat_filter{\ndisplay:none\n}\n\np#availablefromGS {\n    display:none; \n}\n\n.variations_button>.wrap {\n    -webkit-flex-wrap: wrap-reverse;\n    -ms-flex-wrap: wrap-reverse;\n    flex-wrap: wrap-reverse;\n}\n\n.sub-column-item .sub-column>li a {\n    padding: 2px 0;\n}\n\n.nt_menu .sub-menu .sub-column-item>a {\n    padding: 0 0 3px 0;\n}\n.doubly-float {\ntop: 10px;\n    width: auto;\n    height: 40px;\n    z-index: 400!important;\n    float: right!important;\n    position: absolute!important;\n    bottom: 10px;\n    left: unset!important;\n    right: 10px!important;\n}\n\n.doubly-float .doubly-nice-select .list {\n    top: 38px!important;\nleft: -80px!important;\n}\n\n\n\ndiv#trust_seal_ppr img {  image-rendering: pixelated;}\n\n.footer__top_wrap {\nwidth: 100%;\n}",
+    "tablet_mobile_css": ".has_icon.mgr>i {\n    margin-right: 10px;\n    margin-left: 0;\n    color: #ffb787;\n    font-weight: 500;\n    float: right;\n}\n.cat_filter {\n    width: 100%;\n    border-radius: 25px;\n    text-align: center;\n    background-color: #ff6700;\n    font-size: 19px;\n    font-weight: 200;\n}\n\n.cat-shop>a {\n    display: block;\n    width: 45%;\n    border-radius: 25px;\n    text-align: center;\n    background-color: #ffffff;\n    border: 1px solid darkgrey;\n    font-size: 18px;\n    font-weight: 200;\npadding: 0px 15px!important;\n}\n.shopify-section.cat-shop.pr.tc {\n    display: flex;\n    justify-content: flex-end;\n    padding-top: 15px;\n    padding-right: 10px;\n}\na.has_icon.btn_filter.mgr {\n    color: white;\n}\n.col-lg-3.col-md-6.col-12.mb__50.order-lg-3.order-10 {\n    display: none;\n}\n.col-lg-3.col-md-6.col-12.mb__50.order-lg-4.order-3 {\n    margin-bottom: 10px;\n}\na#nt_backtop {\n    display: none;\n}\n\n#menu_mb_cat .cat_grid_item__content.pr.oh {\n    max-height: 65px;\nbackground-color: black;\n}\n#menu_mb_cat a.db.cat_grid_item__link {\n    opacity: 0.6;\n}\n\ndiv#cat_shopify {\n    position: absolute;\n    top: 48px;\n    background: rgb(243 242 242)!important;\n    z-index: 99;\n    right: 0!important;\n    border: none!important;\n    padding: 0 12px;\n    border-radius: 0!important;\n    box-shadow: 2px 2px rgb(102 102 102 / 19%)!important;\n    margin-top: 10px!important;\n    width: 100%!important;\n}\n\np#availablefromGS {\n    display:none;\n}\n\n.variations_button>.wrap {\n    -webkit-flex-wrap: wrap;\n    -ms-flex-wrap: wrap;\n    flex-wrap: wrap;\n}\n\n#cat_shopify ul {\n    padding: 20px 0;\n}\n\n.doubly-float {\n    z-index: 400!important;\n}\ndiv#trust_seal_ppr img {\n  image-rendering: auto;\n  image-rendering: crisp-edges;  image-rendering: pixelated;\nimage-rendering: auto;\n  image-rendering: crisp-edges;  \n  image-rendering: -webkit-optimize-contrast;}\n\niframe.chipbot-button-iframe {\n    bottom: 80px!important;\n}",
+    "tablet_css": ".footer__top_wrap {\nwidth: 100%;\n}",
+    "mobile_css": ".one-half-column-left, .one-half-column-right, \n.one-third-column, .one-third-column-last, .two-third-column-left, one-third-column-last {\nfloat:none;\nmin-width:100%;\nmargin-right:0;\npadding: 0 10px ; \n}\n\n\n.widget_logo \n .textwidget.widget_footer p:first-child {\n    margin-bottom: 0;\n}\n\n.footer__top .widget-title {\n    margin-bottom: 10px;\n}\n\n.cat_banner_img {\n    max-height: 450px!important;\n}\n\nh6.header_call_us{\nfont-size:12.5px;\nfont-weight:600;\n}\n.type_banner .nt_promotion h3 {\nfont-size: 20px;\nfont-weight:600;\nletter-spacing:normal;\nmargin-bottom:0;\n}\n\n.type_popup_video .pa_txts.mb_h_pos50 {\n    width: 90%;\n}\n\nbr.mobile_none{\ndisplay: none;\n}",
+    "custom_js": true,
+    "share_image": "",
+    "share_facebook": true,
+    "share_twitter": true,
+    "share_pinterest": true,
+    "share_tumblr": false,
+    "share_email": true,
+    "share_telegram": true,
+    "share_whatsapp": true,
+    "social_facebook_link": "https://www.facebook.com/MbtekTeam/",
+    "social_twitter_link": "",
+    "social_instagram_link": "",
+    "social_dribbble_link": "",
+    "social_linkedin_link": "",
+    "social_pinterest_link": "",
+    "social_tumblr_link": "",
+    "social_youtube_link": "https://www.youtube.com/channel/UCnWkZ0N0FIu1yRFLHg_CyOw",
+    "social_behance_link": "",
+    "social_soundcloud_link": "",
+    "favicon": "shopify://shop_images/logo_black_favo_32x32_95cb4e09-91c0-4a2a-b916-bb585c20be36.webp",
+    "favicon_apple": "shopify://shop_images/logo_black_favo_32x32_95cb4e09-91c0-4a2a-b916-bb585c20be36.webp",
+    "checkout_header_image": "",
+    "checkout_logo_image": "shopify://shop_images/logo_black_small_ffc2d309-26e0-4800-8254-89a745868613.png",
+    "checkout_logo_position": "left",
+    "checkout_logo_size": "small",
+    "checkout_body_background_image": "",
+    "checkout_body_background_color": "#fff",
+    "checkout_input_background_color_mode": "white",
+    "checkout_sidebar_background_image": "",
+    "checkout_sidebar_background_color": "#fafafa",
+    "checkout_heading_font": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+    "checkout_body_font": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+    "checkout_accent_color": "#ff6700",
+    "checkout_button_color": "#ff6700",
+    "checkout_error_color": "#e32c2b",
+    "des_pr_design": "1",
+    "pr_sidebar": "none",
+    "pr_size_sidebar": "2",
+    "prefix": "none",
+    "shop_layout": "default",
+    "shop_des": "default",
+    "back_next_pr": true,
+    "ratio_img_main": "ratio_imgtrue",
+    "img_size_main": "nt_contain",
+    "img_pos_main": "8",
+    "ratio_img_thumb": "ratio_imgtrue",
+    "img_size_thumb": "nt_cover",
+    "img_pos_thumb": "8",
+    "review_liquid": "",
+    "pr_layout": "default",
+    "design_products": "1",
+    "size_img_pr": "2",
+    "nav_img_pr": "medium",
+    "use_sticky_des": false,
+    "enable_tag": true,
+    "filter_price_list": "$7-$50, $50-$150, $150-$500",
+    "cat_des": "1",
+    "des_pr_layout": "1",
+    "pr_sidebar_full": false,
+    "blog_layout": "default",
+    "blog_sidebar": "none",
+    "blog_size_sidebar": "2",
+    "blog_slider": true,
+    "checkout_url": "",
+    "enable_import": true,
+    "use_eq_thumb_height": false,
+    "img_ratio_thumb": "ratio_nt",
+    "use_eq_nav_height": false,
+    "img_ratio_nav": "ratio_nt",
+    "img_size_nav": "nt_cover",
+    "img_pos_nav": "8",
+    "hide_currency": false,
+    "remove_currency": false,
+    "sup_currency": false,
+    "fv_counter": false,
+    "favicon_animation": "pop",
+    "fv_bgcolor": "#56cfe1",
+    "fv_txtcolor": "#ffffff",
+    "enable_pro_pp": false,
+    "operation_days": "Mon:1700-2100,Tue:1700-2100,Wed:1700-2200,Thu:1700-2200,Fri:1700-2300,Sat:1200-2300,Sun:1200-2100",
+    "timezones": "",
+    "sale_cl": "#ec0101",
+    "color_body_text": "#555555",
+    "color_price_sale": "#ec0101",
+    "color_lazyload": "#f5f5f5",
+    "color_secondary": "#1b1919",
+    "color_sale": "#ff4e00",
+    "color_new": "#56cfd9",
+    "color_sold_out": "#999",
+    "color_btn_slider": "#f76b6a",
+    "color_btn_slider_text": "#fff",
+    "color_btn_add": "#f76b6a",
+    "color_btn_add_text": "#fff",
+    "color_btn_qv": "#383838",
+    "color_btn_qv_text": "#fff",
+    "color_btn_vc": "#2d2d2d",
+    "color_btn_vc_text": "#fff",
+    "color_btn_ck": "#f76b6a",
+    "color_btn_ck_text": "#fff",
+    "color_threshold_bar": "#ff4b4b",
+    "color_ship": "#f76b6a",
+    "color_ship_bar": "#95bf47",
+    "color_add_page": "#f76b6a",
+    "color_add_page_text": "#fff",
+    "color_add_sticky": "#f76b6a",
+    "color_add_sticky_text": "#fff",
+    "border_color_tab": "#f76b6a",
+    "color_mbnav": "#f76b6a",
+    "color_mbnav_text": "#fff",
+    "color_vernav": "#f76b6a",
+    "color_vernav_text": "#fff",
+    "color_btn_now": "#000",
+    "color_btn_now_text": "#fff",
+    "color_input_new": "#333333",
+    "color_sign_up": "#f76b6a",
+    "color_sign_up_text": "#fff",
+    "color_backtop": "#f76b6a",
+    "color_backtop_text": "#fff",
+    "color_tooltip": "#383838",
+    "color_tooltip_text": "#fff",
+    "font_body_text": "poppins_n4",
+    "size_body_text": 14.5,
+    "body_line_height": 1.2,
+    "font_heading": "poppins_n4",
+    "titles_line_height": 1.4,
+    "size_heading": 36,
+    "size_text_h1": 28,
+    "size_text_h2": 24,
+    "size_text_h3": 22,
+    "size_text_h4": 18,
+    "size_text_h5": 16,
+    "size_text_h6": 12,
+    "fnt_sub_title": "libre_baskerville_i4",
+    "show_back_next_pr": true,
+    "upsell_cart": "",
+    "show_custom_css": false,
+    "show_custom_js": false,
+    "color_sale_50": "#ff4e00",
+    "show_inline_t4css": true,
+    "sections": {
+      "header_top": {
+        "type": "header_top",
+        "blocks": {
+          "text_V8PxRB": {
+            "type": "text",
+            "settings": {
+              "text": "<h6 style=\"font-weight:400\">Central boiler and heat pump systems specialist</h6>",
+              "hide": true,
+              "col": "4"
+            }
+          },
+          "text_wDcrJT": {
+            "type": "text",
+            "settings": {
+              "text": "<h6 class=\"header_call_us\">\nCALL / TEXT US  <a style=\"font-weight:800\"> \n 888-<span>301</span>-0737</a> <br>\n</h6>",
+              "hide": false,
+              "col": "4"
+            }
+          },
+          "text_NfgPgD": {
+            "type": "text",
+            "disabled": true,
+            "settings": {
+              "text": "<h6 class=\"header_call_us\">\nCALL / TEXT US  <a style=\"font-weight:800\" href=\"tel:888-301-0737\"> \n 888-301-0737</a> <br>\n</h6>",
+              "hide": true,
+              "col": "4"
+            }
+          }
+        },
+        "block_order": [
+          "text_V8PxRB",
+          "text_wDcrJT",
+          "text_NfgPgD"
+        ],
+        "custom_css": [
+          "h6 {color: #ffffff;}",
+          "a {color: #f5f5f5;}",
+          "a:hover {color: #db5227;}"
+        ],
+        "settings": {
+          "height": 41,
+          "fontsize": 12,
+          "cl": "#878787",
+          "cl_a": "#ffffff",
+          "cl_cr": "#393939",
+          "bg": "#023661",
+          "bg_op": 100,
+          "show_border": false,
+          "bd_cl": "#000000",
+          "cl_tr": "#ffffff",
+          "cl_a_tr": "#ffffff",
+          "cl_cr_tr": "rgba(0,0,0,0)",
+          "bg_tr": "#000000",
+          "bg_op_tr": 10,
+          "show_border_tr": false,
+          "bd_cl_tr": "#b3b3b3"
+        }
+      },
+      "header_3": {
+        "type": "header_3",
+        "blocks": {
+          "46ca96c2-7dc0-4710-a66b-5aa104abe56a": {
+            "type": "simple",
+            "settings": {
+              "title": "System Builder",
+              "url": "shopify://pages/system-builder-quiz",
+              "open_link": "_self",
+              "icon": "clipboard-check",
+              "cus_cl": true,
+              "cl": "#ff6700",
+              "lb": "New",
+              "lb_cl": ""
+            }
+          },
+          "d1b9e8cf-4f93-4f88-97cd-0d139fda4362": {
+            "type": "mega",
+            "settings": {
+              "title": "Products",
+              "url": "shopify://collections",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "Sale",
+              "lb_cl": "rgba(0,0,0,0)",
+              "lazy_mn": false,
+              "pos": "center",
+              "wid": "cus",
+              "cus_wid": 300
+            }
+          },
+          "7b18842f-c8d4-4790-ad48-ebe5c72a71a2": {
+            "type": "html",
+            "disabled": true,
+            "settings": {
+              "html": "<center> <img src=\"https://cdn.shopify.com/s/files/1/2939/8336/files/flag_for_menu_nobg.png?v=1715964101\" width=\"100\" height=\"0\">\n<br>\nOrders ships out on Monday, Wednesday and Friday</center>",
+              "col": "2"
+            }
+          },
+          "6a77fb76-9a52-4828-a9a0-6a1d84491555": {
+            "type": "banner",
+            "settings": {
+              "image": "shopify://shop_images/1_4915417e-4e65-4de2-bcb2-a2610ecd261e.png",
+              "url": "shopify://collections/solid-fuel-boilers",
+              "open_link": "_self",
+              "html": "<h5>SOLID FUEL BOILERS</h5>",
+              "cap_v_pos": 50,
+              "cap_h_pos": 50,
+              "txt_align": "tc",
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 0,
+              "col": "12"
+            }
+          },
+          "banner_dgbEGx": {
+            "type": "banner",
+            "settings": {
+              "image": "shopify://shop_images/4.png",
+              "url": "shopify://collections/air-to-water-heat-pumps",
+              "open_link": "_self",
+              "html": "<h5>AIR TO WATER<br>HEAT PUMPS</h5>",
+              "cap_v_pos": 50,
+              "cap_h_pos": 50,
+              "txt_align": "tc",
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 0,
+              "col": "12"
+            }
+          },
+          "banner_VqcqtT": {
+            "type": "banner",
+            "settings": {
+              "image": "shopify://shop_images/3_f7880342-5f63-46b2-966e-c1e48ddde819.png",
+              "url": "shopify://collections/geothermal-heat-pump",
+              "open_link": "_self",
+              "html": "<h5>GEOTHERMAL HEAT PUMPS</h5>\n<!--<p style=\"color: #ff6700; margin-top: -8px;\">New Releases</p>-->",
+              "cap_v_pos": 50,
+              "cap_h_pos": 50,
+              "txt_align": "tc",
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 55,
+              "col": "12"
+            }
+          },
+          "264032e3-ba48-47f6-ac55-bffda16175dd": {
+            "type": "banner",
+            "settings": {
+              "image": "shopify://shop_images/Artboard_2_b2dacad6-e831-421e-9ae1-e5dd5c649243.png",
+              "url": "shopify://collections/fan-coil-hp",
+              "open_link": "_self",
+              "html": "<h5>FAN COIL UNITS</h5>",
+              "cap_v_pos": 50,
+              "cap_h_pos": 50,
+              "txt_align": "tc",
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 55,
+              "col": "12"
+            }
+          },
+          "banner_VcFeYW": {
+            "type": "banner",
+            "settings": {
+              "image": "shopify://shop_images/5_dc176c41-8dcc-47e0-9268-f3f3a295361a.png",
+              "url": "shopify://collections/stainless-water-tank-hp",
+              "open_link": "_self",
+              "html": "<h5>STAINLESS WATER TANKS</h5>",
+              "cap_v_pos": 50,
+              "cap_h_pos": 50,
+              "txt_align": "tc",
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 0,
+              "col": "12"
+            }
+          },
+          "banner_k48JzM": {
+            "type": "banner",
+            "settings": {
+              "image": "shopify://shop_images/2_a78183f9-fec8-4eca-9991-332d1685ac48.png",
+              "url": "https://www.mbtek.com/collections/control-thermostats/products/wifi-fan-coil-thermostat",
+              "open_link": "_self",
+              "html": "<h5>THERMOSTATS</h5>",
+              "cap_v_pos": 50,
+              "cap_h_pos": 50,
+              "txt_align": "tc",
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 0,
+              "col": "12"
+            }
+          },
+          "banner_6ePQVW": {
+            "type": "banner",
+            "settings": {
+              "image": "shopify://shop_images/CAROUSEL_PIC_6.png",
+              "url": "shopify://collections/air-quality",
+              "open_link": "_self",
+              "html": "<h5>AIR QUALITY</h5>",
+              "cap_v_pos": 50,
+              "cap_h_pos": 50,
+              "txt_align": "tc",
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 55,
+              "col": "12"
+            }
+          },
+          "banner_W89gGn": {
+            "type": "banner",
+            "settings": {
+              "image": "shopify://shop_images/Artboard_1_59dfea25-a324-4f97-8ee8-143531550228.png",
+              "url": "shopify://collections/accessories-all",
+              "open_link": "_self",
+              "html": "<h5>HYDRONIC ACCESSORIES</h5>",
+              "cap_v_pos": 50,
+              "cap_h_pos": 50,
+              "txt_align": "tc",
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 55,
+              "col": "12"
+            }
+          },
+          "48efe51d-e76b-4187-92de-2dc5950f20c7": {
+            "type": "mega",
+            "disabled": true,
+            "settings": {
+              "title": "Services",
+              "url": "shopify://collections/services",
+              "open_link": "_self",
+              "icon": "tools",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "",
+              "lazy_mn": true,
+              "pos": "center",
+              "wid": "cus",
+              "cus_wid": 1050
+            }
+          },
+          "5c181b80-0839-4e67-af0b-8d6547078709": {
+            "type": "html",
+            "disabled": true,
+            "settings": {
+              "html": "<h4>For all your heating/cooling needs, we are with you along the way.</h4>With more than 15 years of experience in the industry, we have experts who have strong knowledge on creating, designing, modifying, fixing new or existing hydronic systems.",
+              "col": "4"
+            }
+          },
+          "f1ea27da-993f-4fac-a8af-74617e02754f": {
+            "type": "banner",
+            "disabled": true,
+            "settings": {
+              "image": "shopify://shop_images/design_003c6876-280d-424e-a6a7-422411fe7822.jpg",
+              "url": "shopify://products/custom-hydronic-plans-for-your-project",
+              "open_link": "_self",
+              "html": "<h3>HYDRONIC PLAN DESIGN</h3>",
+              "cap_v_pos": 50,
+              "cap_h_pos": 50,
+              "txt_align": "tc",
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 0,
+              "col": "3"
+            }
+          },
+          "a781fe02-dc68-4758-8695-8c3db92ad750": {
+            "type": "banner",
+            "disabled": true,
+            "settings": {
+              "image": "shopify://shop_images/assistance.jpg",
+              "url": "shopify://products/installation-assistance",
+              "open_link": "_self",
+              "html": "<h3>INSTALLATION ASSISTANCE</h3>",
+              "cap_v_pos": 50,
+              "cap_h_pos": 50,
+              "txt_align": "tc",
+              "cl_txt": "#ffffff",
+              "cl_overlay": "#000000",
+              "cl_opacity": 0,
+              "col": "3"
+            }
+          },
+          "62732e93-bc05-4d81-a361-0a182a377933": {
+            "type": "simple",
+            "disabled": true,
+            "settings": {
+              "title": "Learn",
+              "url": "shopify://pages/learn",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "1585641802325": {
+            "type": "dropdown",
+            "disabled": true,
+            "settings": {
+              "title": "About",
+              "url": "#",
+              "open_link": "_self",
+              "menu": "about-submenu",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "",
+              "lazy_mn": false,
+              "pos": "right"
+            }
+          },
+          "simple_C8zy9b": {
+            "type": "simple",
+            "settings": {
+              "title": "Case Study",
+              "url": "shopify://pages/case-study",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "1585641835304": {
+            "type": "dropdown",
+            "disabled": true,
+            "settings": {
+              "title": "Support",
+              "url": "https://kalles-demo.myshopify.com/blogs/life-style/the-easiest-way-to-break-out-on-top-1/?preview_theme_id=",
+              "open_link": "_self",
+              "menu": "",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": "",
+              "lazy_mn": true,
+              "pos": "right"
+            }
+          },
+          "simple_fpW6gz": {
+            "type": "simple",
+            "settings": {
+              "title": "Track Your Order",
+              "url": "/apps/track/track",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "886e9881-bcbb-4c8b-ad2d-de52ed0725e4": {
+            "type": "simple",
+            "settings": {
+              "title": "Contact Us",
+              "url": "shopify://pages/contact-us",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": false,
+              "cl": "#ec0101",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "bb7e31ab-0d78-40fb-8d27-4960a7e111db": {
+            "type": "simple",
+            "disabled": true,
+            "settings": {
+              "title": "Black Friday",
+              "url": "shopify://collections/black-friday",
+              "open_link": "_self",
+              "icon": "",
+              "cus_cl": true,
+              "cl": "#ff6700",
+              "lb": "",
+              "lb_cl": ""
+            }
+          }
+        },
+        "block_order": [
+          "46ca96c2-7dc0-4710-a66b-5aa104abe56a",
+          "d1b9e8cf-4f93-4f88-97cd-0d139fda4362",
+          "7b18842f-c8d4-4790-ad48-ebe5c72a71a2",
+          "6a77fb76-9a52-4828-a9a0-6a1d84491555",
+          "banner_dgbEGx",
+          "banner_VqcqtT",
+          "264032e3-ba48-47f6-ac55-bffda16175dd",
+          "banner_VcFeYW",
+          "banner_k48JzM",
+          "banner_6ePQVW",
+          "banner_W89gGn",
+          "48efe51d-e76b-4187-92de-2dc5950f20c7",
+          "5c181b80-0839-4e67-af0b-8d6547078709",
+          "f1ea27da-993f-4fac-a8af-74617e02754f",
+          "a781fe02-dc68-4758-8695-8c3db92ad750",
+          "62732e93-bc05-4d81-a361-0a182a377933",
+          "1585641802325",
+          "simple_C8zy9b",
+          "1585641835304",
+          "simple_fpW6gz",
+          "886e9881-bcbb-4c8b-ad2d-de52ed0725e4",
+          "bb7e31ab-0d78-40fb-8d27-4960a7e111db"
+        ],
+        "custom_css": [
+          ".col-lg-auto.col-md-4.col-3.tr.col_group_btns {max-width: 12%;}",
+          ".col-lg-2.col-md-4.col-6.tc.tl_lg {max-width: 12%;}",
+          ".nt_menu > li > a {letter-spacing: 0.8px;}",
+          ".nt_menu > li > a {padding-right: 12.5px; padding-left: 12.5px;}",
+          "@media (max-width: 600px) {.col-lg-auto.col-md-4.col-3.tr.col_group_btns {max-width: 100%; } .col-lg-2.col-md-4.col-6.tc.tl_lg {max-width: 26%; } .al_center {justify-content: space-between; }}"
+        ],
+        "settings": {
+          "height": 95,
+          "arrow": true,
+          "align": "tc",
+          "hover": "hover_side_up"
+        }
+      },
+      "footer_top": {
+        "type": "footer_top",
+        "blocks": {
+          "1581507819652": {
+            "type": "logo",
+            "settings": {
+              "align": "tl_md",
+              "align_mb": "tl",
+              "image": "shopify://shop_images/Logo_Vector.png",
+              "logo_width": 95,
+              "title": "",
+              "content": "<p><a>888-<span>301</span>-0737</a><br><a href=\"mailto:info@mbtek.com\">info@mbtek.com</a></p><p> </p>",
+              "social_mode": "3",
+              "order": "1",
+              "cl": "4",
+              "cl_tb": "6",
+              "cl_mb": "12"
+            }
+          },
+          "7aa33a15-1aea-4f6e-a01d-1e293ed40f35": {
+            "type": "html",
+            "settings": {
+              "title": "Business Hours",
+              "content": "<p>Mon-Fri   9AM - 7PM<br>Sat-Sun   9AM - 5PM<br>Eastern Time</p>",
+              "order": "2",
+              "cl": "4",
+              "cl_tb": "6",
+              "cl_mb": "12"
+            }
+          },
+          "ac9f7751-ec55-4477-b55c-d80fb54093c8": {
+            "type": "html",
+            "settings": {
+              "title": "Useful links",
+              "content": "<p><a href=\"/policies/terms-of-service\"></a><a href=\"/pages/privacy-policy\">Privacy Policy</a>\n\n<br><a href=\"/pages/terms-of-service-tos\">Terms of Service (TOS)</a>\n\n<br><a href=\"/pages/shipping-refund-policy\">Shipping/Return/Refund Policy</a>\n\n<br><a href=\"/pages/warranty\">Warranty</a>\n\n\n<br><a href=\"/pages/learn\">Learn</a>\n\n</p><p style=\"margin-top:-22px; margin-bottom: 0;\"><a href=\"/pages/careers\">Careers</a></p>\n\n    <style>\n      #aboutFooterMenu {\nmargin:0;\npadding: 0;\n        font-weight: 400;\n        font-style: normal;\n        font-size: 100%;\n        position: relative;\n        display: inline-block;\n      }\n      #aboutFooterMenu p {\n        display: flex;\n        align-items: center;\nmargin: 0;\n        justify-content: space-between;\n        color: #555555;\n      }\n      p:hover,\n      .aboutFooterMenuLinks a:hover,\n      .aboutFooterMenuLinks div:hover {\n        color: #1a1a1a !important;\n      }\n      #aboutFooterMenu p:hover > .aboutFooterMenuLinks {\n        display: flex !important;\n      }\n      #aboutFooterMenu p svg,\n      .aboutFooterBtnPolicies svg {\n        width: 16px;\n        height: 16px;\n        margin-left: 4px;\n        vertical-align: middle;\n        color: #33333373;\n      }\n      #aboutFooterMenu .aboutFooterMenuLinks {\n        display: none;\n        min-width: 260px;\n        padding: 10px 0;\n        text-align: left;\n        position: absolute;\n        background: #fff;\n        bottom: 0;\n    left: 100%;\n        z-index: 10;\n        flex-direction: column;\n        box-shadow: 0 0 3px rgba(0, 0, 0, 0.15);\n        -webkit-box-shadow: inset 0 0 0 1px #eaeaea,\n          0 5px 20px rgba(0, 0, 0, 0.15);\n        box-shadow: inset 0 0 0 1px #eaeaea, 0 5px 20px rgba(0, 0, 0, 0.15);\n      }\n      #aboutFooterMenu .aboutFooterMenuLinks a {\n        padding: 8px 16px;\n      }\n      .aboutFooterBtnPolicies {\n        padding: 8px 16px;\n      }\n      #aboutFooterMenu .aboutFooterMenuLinks a,\n      #aboutFooterMenu .aboutFooterMenuLinks div {\n        color: #555555;\n        text-decoration: none;\n        font-size: 14px;\n      }\n      .policiesAboutFooterMenu {\n        display: none;\n        flex-direction: column;\n        width: 155px;\n        position: absolute;\n        left: 100%;\n        top: 50%;\n        padding: 10px 0;\n        background: #fff;\n        box-shadow: inset 0 0 0 1px #eaeaea, 0 5px 20px rgba(0, 0, 0, 0.15);\n      }\n      .show {\n        display: flex !important;\n      }\n      @media (max-width: 1024px) {\n        /* Ajusta este valor según tu breakpoint para tablet */\n        .policiesAboutFooterMenu {\n          display: none;\n          flex-direction: column;\n          padding: 10px 0;\n          background: #fff;\n          position: static; /* Elimina el posicionamiento absoluto para mobile */\n          width: 100%; /* Ocupa todo el ancho */\n          box-shadow: none; /* Elimina sombra para mobile */\n          margin-top: 8px; /* Espacio superior */\n          border-top: 1px solid #eaeaea; /* Línea separadora */\n        }\n\n        .policiesAboutFooterMenu a {\n          padding: 8px 16px !important; /* Ajuste de padding para mobile */\n          border-bottom: 1px solid #eaeaea;\n        }\n\n        .policiesAboutFooterMenu.show {\n          display: flex !important;\n        }\n      }\n      /* Solo hover para desktop */\n      @media (hover: hover) and (pointer: fine) {\n        #aboutFooterMenu:hover .aboutFooterMenuLinks {\n          display: flex;\n        }\n        .aboutFooterMenuLinks div:hover .policiesAboutFooterMenu {\n          display: flex;\n        }\n      }\n    </style>\n\n    <div id=\"aboutFooterMenu\">\n      <p class=\"aboutFooterBtn aboutFooterMenuTitle\">\n        About\n        <svg viewbox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n          <g id=\"SVGRepo_bgCarrier\" stroke-width=\"0\"></g>\n          <g id=\"SVGRepo_tracerCarrier\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></g>\n          <g id=\"SVGRepo_iconCarrier\">\n            <path d=\"M5.70711 9.71069C5.31658 10.1012 5.31658 10.7344 5.70711 11.1249L10.5993 16.0123C11.3805 16.7927 12.6463 16.7924 13.4271 16.0117L18.3174 11.1213C18.708 10.7308 18.708 10.0976 18.3174 9.70708C17.9269 9.31655 17.2937 9.31655 16.9032 9.70708L12.7176 13.8927C12.3271 14.2833 11.6939 14.2832 11.3034 13.8927L7.12132 9.71069C6.7308 9.32016 6.09763 9.32016 5.70711 9.71069Z\" fill=\"#33333373\"></path>\n          </g>\n        </svg>\n      </p>\n      <div id=\"aboutFooterMenuLinks\" class=\"aboutFooterMenuLinks\">\n<a href=\"https://www.mbtek.com/pages/about-us\">About Us</a>\n        <a href=\"https://www.mbtek.com/pages/mbtek\">MBtek</a>\n        <a href=\"https://www.mbtek.com/pages/financing-with-breadpay%E2%84%A2\">Financing options with BreadPay™</a>\n        <a href=\"https://www.mbtek.com/pages/faq\">FAQs</a>\n        <div>\n          <p class=\"aboutFooterBtnPolicies\">\n            Policies\n            <svg viewbox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" transform=\"rotate(270)\">\n              <g id=\"SVGRepo_bgCarrier\" stroke-width=\"0\"></g>\n              <g id=\"SVGRepo_tracerCarrier\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></g>\n              <g id=\"SVGRepo_iconCarrier\">\n                <path d=\"M5.70711 9.71069C5.31658 10.1012 5.31658 10.7344 5.70711 11.1249L10.5993 16.0123C11.3805 16.7927 12.6463 16.7924 13.4271 16.0117L18.3174 11.1213C18.708 10.7308 18.708 10.0976 18.3174 9.70708C17.9269 9.31655 17.2937 9.31655 16.9032 9.70708L12.7176 13.8927C12.3271 14.2833 11.6939 14.2832 11.3034 13.8927L7.12132 9.71069C6.7308 9.32016 6.09763 9.32016 5.70711 9.71069Z\" fill=\"#33333373\"></path>\n              </g>\n            </svg>\n          </p>\n          <div class=\"policiesAboutFooterMenu\">\n            <a href=\"https://www.mbtek.com/pages/terms-of-service-tos\">Terms of Service</a>\n            <a href=\"https://www.mbtek.com/pages/privacy-policy\">Privacy Policy</a>\n            <a href=\"https://www.mbtek.com/pages/shipping-refund-policy\">Return/Refund Policy</a>\n            <a href=\"https://www.mbtek.com/pages/warranty\">Warranty</a>\n          </div>\n        </div>\n        <a href=\"https://af.uppromote.com/mbtek/register\">Affiliate Program</a>\n        <a href=\"https://www.mbtek.com/pages/careers\">Careers</a>\n      </div>\n    </div>\n    <script>\n      // Detectar si es un dispositivo táctil\n      const isTouchDevice =\n        \"ontouchstart\" in window || navigator.maxTouchPoints > 0;\n\n      // Funcionalidad para móviles (solo si es dispositivo táctil)\n      if (isTouchDevice) {\n        document\n          .querySelector(\".aboutFooterBtn\")\n          .addEventListener(\"click\", function (e) {\n            e.stopPropagation();\n            document\n              .querySelector(\".aboutFooterMenuLinks\")\n              .classList.toggle(\"show\");\n          });\n\n        document\n          .querySelector(\".aboutFooterBtnPolicies\")\n          .addEventListener(\"click\", function (e) {\n            e.stopPropagation();\n            e.preventDefault();\n            document\n              .querySelector(\".policiesAboutFooterMenu\")\n              .classList.toggle(\"show\");\n          });\n\n        // Cerrar menús al hacer click fuera\n        document.addEventListener(\"click\", function () {\n          document\n            .querySelector(\".aboutFooterMenuLinks\")\n            .classList.remove(\"show\");\n          document\n            .querySelector(\".policiesAboutFooterMenu\")\n            .classList.remove(\"show\");\n        });\n      }\n    </script>",
+              "order": "10",
+              "cl": "4",
+              "cl_tb": "6",
+              "cl_mb": "12"
+            }
+          },
+          "1581507835369": {
+            "type": "mail",
+            "disabled": true,
+            "settings": {
+              "newl_des": "2",
+              "btn_icon": true,
+              "title": "NEWSLETTER",
+              "sub_title": "Subscribe to our newsletters now and stay up-to-date with new products.",
+              "source": "1",
+              "svg": "amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa",
+              "height": 30,
+              "order": "3",
+              "cl": "3",
+              "cl_tb": "6",
+              "cl_mb": "12"
+            }
+          }
+        },
+        "block_order": [
+          "1581507819652",
+          "7aa33a15-1aea-4f6e-a01d-1e293ed40f35",
+          "ac9f7751-ec55-4477-b55c-d80fb54093c8",
+          "1581507835369"
+        ],
+        "settings": {
+          "sticky": false,
+          "accordions": false,
+          "border": true,
+          "bd_cl": "#ededed",
+          "cl_h": "#222222",
+          "cl": "#555555",
+          "cl_a": "#555555",
+          "cl_hover": "#ff6700",
+          "cl_ip": "#878787",
+          "bd_ip": "#878787",
+          "cl_btn": "#222222",
+          "cl_txt": "#ffffff",
+          "bg": "#fafafa",
+          "bg_repeat": "no-repeat",
+          "bg_size": "cover",
+          "bg_att": "scroll",
+          "bg_pos": "center center",
+          "cl_overlay": "#000000",
+          "cl_opacity": 0
+        }
+      },
+      "footer_bot": {
+        "type": "footer_bot",
+        "blocks": {
+          "1581507860120": {
+            "type": "copy",
+            "settings": {
+              "text": "Copyright © [year] <span class=\"cp\">MBtek</span> all rights reserved."
+            }
+          },
+          "1581507855652": {
+            "type": "menu",
+            "settings": {
+              "menu": "footer"
+            }
+          }
+        },
+        "block_order": [
+          "1581507860120",
+          "1581507855652"
+        ],
+        "settings": {
+          "layout": "6",
+          "bg": "#ffffff",
+          "cl": "#878787",
+          "cl_a": "#878787",
+          "cl_hover": "#56cfe1"
+        }
+      },
+      "cart_widget": {
+        "type": "cart_widget",
+        "blocks": {
+          "cart_widget-0": {
+            "type": "price",
+            "settings": {}
+          },
+          "cart_widget-2": {
+            "type": "agree",
+            "disabled": true,
+            "settings": {}
+          },
+          "cart_widget-3": {
+            "type": "btnc",
+            "settings": {}
+          },
+          "cart_widget-4": {
+            "type": "btnck",
+            "settings": {}
+          },
+          "cart_widget-5": {
+            "type": "btnmr",
+            "disabled": true,
+            "settings": {}
+          },
+          "cart_widget-6": {
+            "type": "img",
+            "settings": {}
+          },
+          "cart_widget-7": {
+            "type": "btn",
+            "settings": {
+              "title": "Return To Shop",
+              "url": "",
+              "style": "primary tu"
+            }
+          }
+        },
+        "block_order": [
+          "cart_widget-0",
+          "cart_widget-2",
+          "cart_widget-3",
+          "cart_widget-4",
+          "cart_widget-5",
+          "cart_widget-6",
+          "cart_widget-7"
+        ],
+        "custom_css": [
+          ".mini_cart_footer.js_cart_footer {background-color: white;}",
+          "button {border-radius: 5px;}",
+          "div.mini_cart_actions > div {border-radius: 5px;}",
+          ".mini_cart_footer a.button.btn-cart {border-radius: 5px; border: 2px solid #ff6700;}",
+          ".mini_cart_tool > div {border-radius: 5px;}"
+        ],
+        "settings": {
+          "style": "2",
+          "pos": "2",
+          "enable_pr": false,
+          "calc_ship": false,
+          "show_note": false,
+          "show_rates": true,
+          "show_discount": false,
+          "show_gift_wrap": false
+        }
+      },
+      "mb_nav": {
+        "type": "mb_nav",
+        "blocks": {
+          "mb_nav-0": {
+            "type": "menu",
+            "disabled": true,
+            "settings": {
+              "title": "Products",
+              "url": "shopify://collections",
+              "open_link": "_self",
+              "menu": "products-submenu",
+              "icon": "",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "7448d76f-ea40-4032-b9f3-99fda31082e5": {
+            "type": "menu",
+            "disabled": true,
+            "settings": {
+              "title": "Services",
+              "url": "",
+              "open_link": "_self",
+              "menu": "services",
+              "icon": "tools",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "52e5ab1c-8014-4fc4-adf5-32af69d7b84e": {
+            "type": "menu",
+            "disabled": true,
+            "settings": {
+              "title": "Black Friday",
+              "url": "shopify://collections/black-friday",
+              "open_link": "_self",
+              "menu": "",
+              "icon": "",
+              "lb": "",
+              "lb_cl": "#ff6700"
+            }
+          },
+          "menu_HKBjiG": {
+            "type": "menu",
+            "settings": {
+              "title": "Easy System Builder Tool",
+              "url": "https://www.mbtek.com/#quiz-RbHRWv",
+              "open_link": "_blank",
+              "menu": "",
+              "icon": "clipboard-check",
+              "lb": "POPULAR",
+              "lb_cl": "#ff6700"
+            }
+          },
+          "menu_BjpAaD": {
+            "type": "menu",
+            "settings": {
+              "title": "Book a Call",
+              "url": "https://24467819.hs-sites.com/en/booking-calendar",
+              "open_link": "_blank",
+              "menu": "",
+              "icon": "clipboard-check",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "4bdee3cd-cbb2-4fac-a338-896fa680dc78": {
+            "type": "menu",
+            "disabled": true,
+            "settings": {
+              "title": "Easy System Builder tool",
+              "url": "",
+              "open_link": "_blank",
+              "menu": "",
+              "icon": "clipboard-check",
+              "lb": "",
+              "lb_cl": "#ff6700"
+            }
+          },
+          "085f07a9-9481-4c1d-bf4a-381ef11b1a3b": {
+            "type": "menu",
+            "settings": {
+              "title": "Learn",
+              "url": "shopify://pages/learn",
+              "open_link": "_self",
+              "menu": "",
+              "icon": "school",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "mb_nav-2": {
+            "type": "menu",
+            "settings": {
+              "title": "About",
+              "url": "",
+              "open_link": "_self",
+              "menu": "about-submenu",
+              "icon": "building",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "menu_icQm63": {
+            "type": "menu",
+            "settings": {
+              "title": "Careers",
+              "url": "shopify://pages/careers",
+              "open_link": "_self",
+              "menu": "",
+              "icon": "briefcase",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "1585642902196": {
+            "type": "menu",
+            "disabled": true,
+            "settings": {
+              "title": "Support",
+              "url": "",
+              "open_link": "_self",
+              "menu": "",
+              "icon": "",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "1585642908420": {
+            "type": "menu",
+            "settings": {
+              "title": "Contact Us",
+              "url": "shopify://pages/contact-us",
+              "open_link": "_self",
+              "menu": "",
+              "icon": "envelope",
+              "lb": "",
+              "lb_cl": ""
+            }
+          },
+          "mb_nav-6": {
+            "type": "acc",
+            "settings": {}
+          },
+          "mb_nav-7": {
+            "type": "help",
+            "settings": {
+              "title": "Need help?",
+              "text": "<i class=\"pegk pe-7s-call fwb mr__10\"></i>1-888-301-0737<br><i class=\"pegk pe-7s-mail fwb mr__10\"></i><a class=\"cg\" href=\"mailto:info@mbtek.com\">info@mbtek.com</a>"
+            }
+          },
+          "mb_nav-8": {
+            "type": "cur",
+            "settings": {}
+          }
+        },
+        "block_order": [
+          "mb_nav-0",
+          "7448d76f-ea40-4032-b9f3-99fda31082e5",
+          "52e5ab1c-8014-4fc4-adf5-32af69d7b84e",
+          "menu_HKBjiG",
+          "menu_BjpAaD",
+          "4bdee3cd-cbb2-4fac-a338-896fa680dc78",
+          "085f07a9-9481-4c1d-bf4a-381ef11b1a3b",
+          "mb_nav-2",
+          "menu_icQm63",
+          "1585642902196",
+          "1585642908420",
+          "mb_nav-6",
+          "mb_nav-7",
+          "mb_nav-8"
+        ],
+        "settings": {}
+      },
+      "mb_cat": {
+        "type": "mb_cat",
+        "blocks": {
+          "74dc5910-0d17-4a2d-a669-4ce2d5284296": {
+            "type": "cat",
+            "disabled": true,
+            "settings": {
+              "cat": "",
+              "title": "BOOK A CALL",
+              "url": "",
+              "menu": "",
+              "lb": "",
+              "lb_cl": "#ff6700",
+              "icons_op": "2",
+              "icon": "clipboard-check"
+            }
+          },
+          "catimg_fjdjNX": {
+            "type": "catimg",
+            "settings": {
+              "cat": "new-arrivals",
+              "title": "New Releases",
+              "url": "",
+              "lb": "",
+              "lb_cl": "#e91e63",
+              "icons_op": "2",
+              "icon": "rocket",
+              "cat1": "",
+              "url1": "",
+              "image1": "shopify://shop_images/apollo_b878ab21-ac1e-4f07-9ac4-7075b605c4b7.jpg",
+              "cat2": "",
+              "url2": "",
+              "cat3": "",
+              "url3": "",
+              "cat4": "",
+              "url4": "",
+              "cat5": "",
+              "url5": "",
+              "cat6": "",
+              "url6": "",
+              "cat7": "",
+              "url7": "",
+              "cat8": "",
+              "url8": "",
+              "cat9": "",
+              "url9": "",
+              "cat10": "",
+              "url10": "",
+              "cat11": "",
+              "url11": "",
+              "cat12": "",
+              "url12": "",
+              "cat13": "",
+              "url13": "",
+              "cat14": "",
+              "url14": "",
+              "cat15": "",
+              "url15": "",
+              "cat16": "",
+              "url16": "",
+              "cat17": "",
+              "url17": "",
+              "cat18": "",
+              "url18": "",
+              "cat19": "",
+              "url19": "",
+              "cat20": "",
+              "url20": "",
+              "cat21": "",
+              "url21": "",
+              "cat22": "",
+              "url22": "",
+              "cat23": "",
+              "url23": "",
+              "cat24": "",
+              "url24": "",
+              "cat25": "",
+              "url25": ""
+            }
+          },
+          "6c20edf5-c090-48b7-855e-311d9ff72a33": {
+            "type": "catimg",
+            "settings": {
+              "cat": "solid-fuel-boilers",
+              "title": "",
+              "url": "",
+              "lb": "",
+              "lb_cl": "#e91e63",
+              "icons_op": "2",
+              "image": "shopify://shop_images/box_boilers_ecf5dd65-47ec-46d6-9c53-64b7136ed949.jpg",
+              "icon": "fire-alt",
+              "cat1": "wood-boiler",
+              "url1": "",
+              "image1": "shopify://shop_images/wood.jpg",
+              "cat2": "pellets",
+              "url2": "",
+              "image2": "shopify://shop_images/pellets.jpg",
+              "cat3": "woodchips",
+              "url3": "",
+              "image3": "shopify://shop_images/woodchip.jpg",
+              "cat4": "coal",
+              "url4": "",
+              "image4": "shopify://shop_images/coal.jpg",
+              "cat5": "industrial-boilers",
+              "url5": "",
+              "image5": "shopify://shop_images/industrial.jpg",
+              "cat6": "accessories-boilers",
+              "url6": "",
+              "image6": "shopify://shop_images/menu_accessories.jpg",
+              "cat7": "parts-boilers",
+              "url7": "",
+              "image7": "shopify://shop_images/parts_2e667225-551e-4e97-89d6-cc92d2476277.jpg",
+              "cat8": "",
+              "url8": "",
+              "cat9": "",
+              "url9": "",
+              "cat10": "",
+              "url10": "",
+              "cat11": "",
+              "url11": "",
+              "cat12": "",
+              "url12": "",
+              "cat13": "",
+              "url13": "",
+              "cat14": "",
+              "url14": "",
+              "cat15": "",
+              "url15": "",
+              "cat16": "",
+              "url16": "",
+              "cat17": "",
+              "url17": "",
+              "cat18": "",
+              "url18": "",
+              "cat19": "",
+              "url19": "",
+              "cat20": "",
+              "url20": "",
+              "cat21": "",
+              "url21": "",
+              "cat22": "",
+              "url22": "",
+              "cat23": "",
+              "url23": "",
+              "cat24": "",
+              "url24": "",
+              "cat25": "",
+              "url25": ""
+            }
+          },
+          "catimg_UBMb6z": {
+            "type": "catimg",
+            "settings": {
+              "cat": "heat-pumps-air-to-water",
+              "title": "Air to Water Heat Pumps",
+              "url": "",
+              "lb": "",
+              "lb_cl": "#e91e63",
+              "icons_op": "2",
+              "icon": "leaf",
+              "cat1": "heat-pumps-air-to-water",
+              "url1": "",
+              "image1": "shopify://shop_images/apollo_b878ab21-ac1e-4f07-9ac4-7075b605c4b7.jpg",
+              "cat2": "accessories-heat-pump",
+              "url2": "",
+              "image2": "shopify://shop_images/menu_accessories.jpg",
+              "cat3": "parts-hp",
+              "url3": "",
+              "image3": "shopify://shop_images/parts_2e667225-551e-4e97-89d6-cc92d2476277.jpg",
+              "cat4": "",
+              "url4": "",
+              "cat5": "",
+              "url5": "",
+              "cat6": "",
+              "url6": "",
+              "cat7": "",
+              "url7": "",
+              "cat8": "",
+              "url8": "",
+              "cat9": "",
+              "url9": "",
+              "cat10": "",
+              "url10": "",
+              "cat11": "",
+              "url11": "",
+              "cat12": "",
+              "url12": "",
+              "cat13": "",
+              "url13": "",
+              "cat14": "",
+              "url14": "",
+              "cat15": "",
+              "url15": "",
+              "cat16": "",
+              "url16": "",
+              "cat17": "",
+              "url17": "",
+              "cat18": "",
+              "url18": "",
+              "cat19": "",
+              "url19": "",
+              "cat20": "",
+              "url20": "",
+              "cat21": "",
+              "url21": "",
+              "cat22": "",
+              "url22": "",
+              "cat23": "",
+              "url23": "",
+              "cat24": "",
+              "url24": "",
+              "cat25": "",
+              "url25": ""
+            }
+          },
+          "cat_wNcFNy": {
+            "type": "cat",
+            "settings": {
+              "cat": "geothermal-heat-pump",
+              "title": "Geothermal Heat Pumps",
+              "url": "shopify://collections/geothermal-heat-pump",
+              "menu": "",
+              "lb": "",
+              "lb_cl": "#ff6700",
+              "icons_op": "2",
+              "icon": "recycle"
+            }
+          },
+          "catimg_QrDi8U": {
+            "type": "catimg",
+            "settings": {
+              "cat": "fan-coil-hp",
+              "title": "Fan Coil Units",
+              "url": "",
+              "lb": "",
+              "lb_cl": "#e91e63",
+              "icons_op": "2",
+              "image": "shopify://shop_images/wallfcurender.webp",
+              "icon": "wind",
+              "cat1": "fan-coil-hp",
+              "url1": "",
+              "image1": "shopify://shop_images/Artboard_2_b2dacad6-e831-421e-9ae1-e5dd5c649243.png",
+              "cat2": "",
+              "url2": "",
+              "image2": "shopify://shop_images/CAROUSEL_PIC_6.png",
+              "cat3": "",
+              "url3": "",
+              "cat4": "",
+              "url4": "",
+              "cat5": "",
+              "url5": "",
+              "cat6": "",
+              "url6": "",
+              "cat7": "",
+              "url7": "",
+              "cat8": "",
+              "url8": "",
+              "cat9": "",
+              "url9": "",
+              "cat10": "",
+              "url10": "",
+              "cat11": "",
+              "url11": "",
+              "cat12": "",
+              "url12": "",
+              "cat13": "",
+              "url13": "",
+              "cat14": "",
+              "url14": "",
+              "cat15": "",
+              "url15": "",
+              "cat16": "",
+              "url16": "",
+              "cat17": "",
+              "url17": "",
+              "cat18": "",
+              "url18": "",
+              "cat19": "",
+              "url19": "",
+              "cat20": "",
+              "url20": "",
+              "cat21": "",
+              "url21": "",
+              "cat22": "",
+              "url22": "",
+              "cat23": "",
+              "url23": "",
+              "cat24": "",
+              "url24": "",
+              "cat25": "",
+              "url25": ""
+            }
+          },
+          "catimg_Gy4zwV": {
+            "type": "catimg",
+            "settings": {
+              "cat": "",
+              "title": "Air Quality",
+              "url": "shopify://collections/air-quality",
+              "lb": "",
+              "lb_cl": "#e91e63",
+              "icons_op": "2",
+              "icon": "leaf",
+              "cat1": "air-quality",
+              "url1": "",
+              "image1": "shopify://shop_images/CAROUSEL_PIC_6.png",
+              "cat2": "",
+              "url2": "",
+              "cat3": "",
+              "url3": "",
+              "cat4": "",
+              "url4": "",
+              "cat5": "",
+              "url5": "",
+              "cat6": "",
+              "url6": "",
+              "cat7": "",
+              "url7": "",
+              "cat8": "",
+              "url8": "",
+              "cat9": "",
+              "url9": "",
+              "cat10": "",
+              "url10": "",
+              "cat11": "",
+              "url11": "",
+              "cat12": "",
+              "url12": "",
+              "cat13": "",
+              "url13": "",
+              "cat14": "",
+              "url14": "",
+              "cat15": "",
+              "url15": "",
+              "cat16": "",
+              "url16": "",
+              "cat17": "",
+              "url17": "",
+              "cat18": "",
+              "url18": "",
+              "cat19": "",
+              "url19": "",
+              "cat20": "",
+              "url20": "",
+              "cat21": "",
+              "url21": "",
+              "cat22": "",
+              "url22": "",
+              "cat23": "",
+              "url23": "",
+              "cat24": "",
+              "url24": "",
+              "cat25": "",
+              "url25": ""
+            }
+          },
+          "catimg_gjjFXm": {
+            "type": "catimg",
+            "settings": {
+              "cat": "stainless-water-tank-hp",
+              "title": "",
+              "url": "",
+              "lb": "",
+              "lb_cl": "#e91e63",
+              "icons_op": "2",
+              "icon": "tint",
+              "cat1": "stainless-water-tank-hp",
+              "url1": "",
+              "cat2": "",
+              "url2": "",
+              "cat3": "",
+              "url3": "",
+              "cat4": "",
+              "url4": "",
+              "cat5": "",
+              "url5": "",
+              "cat6": "",
+              "url6": "",
+              "cat7": "",
+              "url7": "",
+              "cat8": "",
+              "url8": "",
+              "cat9": "",
+              "url9": "",
+              "cat10": "",
+              "url10": "",
+              "cat11": "",
+              "url11": "",
+              "cat12": "",
+              "url12": "",
+              "cat13": "",
+              "url13": "",
+              "cat14": "",
+              "url14": "",
+              "cat15": "",
+              "url15": "",
+              "cat16": "",
+              "url16": "",
+              "cat17": "",
+              "url17": "",
+              "cat18": "",
+              "url18": "",
+              "cat19": "",
+              "url19": "",
+              "cat20": "",
+              "url20": "",
+              "cat21": "",
+              "url21": "",
+              "cat22": "",
+              "url22": "",
+              "cat23": "",
+              "url23": "",
+              "cat24": "",
+              "url24": "",
+              "cat25": "",
+              "url25": ""
+            }
+          },
+          "catimg_Q6JjJ6": {
+            "type": "catimg",
+            "settings": {
+              "cat": "control-thermostats",
+              "title": "",
+              "url": "",
+              "lb": "",
+              "lb_cl": "#e91e63",
+              "icons_op": "2",
+              "icon": "rss",
+              "cat1": "thermostat-hp",
+              "url1": "",
+              "cat2": "",
+              "url2": "",
+              "cat3": "",
+              "url3": "",
+              "cat4": "",
+              "url4": "",
+              "cat5": "",
+              "url5": "",
+              "cat6": "",
+              "url6": "",
+              "cat7": "",
+              "url7": "",
+              "cat8": "",
+              "url8": "",
+              "cat9": "",
+              "url9": "",
+              "cat10": "",
+              "url10": "",
+              "cat11": "",
+              "url11": "",
+              "cat12": "",
+              "url12": "",
+              "cat13": "",
+              "url13": "",
+              "cat14": "",
+              "url14": "",
+              "cat15": "",
+              "url15": "",
+              "cat16": "",
+              "url16": "",
+              "cat17": "",
+              "url17": "",
+              "cat18": "",
+              "url18": "",
+              "cat19": "",
+              "url19": "",
+              "cat20": "",
+              "url20": "",
+              "cat21": "",
+              "url21": "",
+              "cat22": "",
+              "url22": "",
+              "cat23": "",
+              "url23": "",
+              "cat24": "",
+              "url24": "",
+              "cat25": "",
+              "url25": ""
+            }
+          },
+          "catimg_EB89Ax": {
+            "type": "catimg",
+            "settings": {
+              "cat": "hydronic-accessories",
+              "title": "Hydronic Accessories",
+              "url": "",
+              "lb": "",
+              "lb_cl": "#e91e63",
+              "icons_op": "2",
+              "icon": "",
+              "cat1": "pump-boiler",
+              "url1": "shopify://collections/pump-boiler",
+              "image1": "shopify://shop_images/Artboard_2_a31c3f59-a21c-4e69-b9ff-2858b4bb171b.png",
+              "cat2": "manifold-hp",
+              "url2": "shopify://collections/manifold-hp",
+              "image2": "shopify://shop_images/Artboard_3_8b96ce8c-c8ff-4aa5-bef5-858556a82781.png",
+              "cat3": "valves-hp",
+              "url3": "",
+              "image3": "shopify://shop_images/Artboard_6.png",
+              "cat4": "heat-exchanger",
+              "url4": "",
+              "image4": "shopify://shop_images/Artboard_4_8bb88ef4-cc93-48e1-b074-d252237737ef.png",
+              "cat5": "pool-hp",
+              "url5": "",
+              "image5": "shopify://shop_images/Artboard_5_723d44e0-77f6-4a53-b266-b212bb5332f0.png",
+              "cat6": "",
+              "url6": "",
+              "cat7": "",
+              "url7": "",
+              "cat8": "",
+              "url8": "",
+              "cat9": "",
+              "url9": "",
+              "cat10": "",
+              "url10": "",
+              "cat11": "",
+              "url11": "",
+              "cat12": "",
+              "url12": "",
+              "cat13": "",
+              "url13": "",
+              "cat14": "",
+              "url14": "",
+              "cat15": "",
+              "url15": "",
+              "cat16": "",
+              "url16": "",
+              "cat17": "",
+              "url17": "",
+              "cat18": "",
+              "url18": "",
+              "cat19": "",
+              "url19": "",
+              "cat20": "",
+              "url20": "",
+              "cat21": "",
+              "url21": "",
+              "cat22": "",
+              "url22": "",
+              "cat23": "",
+              "url23": "",
+              "cat24": "",
+              "url24": "",
+              "cat25": "",
+              "url25": ""
+            }
+          },
+          "3dcf6add-3630-4387-b08a-78e04019af82": {
+            "type": "cat",
+            "settings": {
+              "cat": "",
+              "title": "Easy System Builder Tool",
+              "url": "shopify://pages/system-builder-quiz",
+              "menu": "",
+              "lb": "Popular",
+              "lb_cl": "#ff6700",
+              "icons_op": "2",
+              "icon": "clipboard-check"
+            }
+          }
+        },
+        "block_order": [
+          "74dc5910-0d17-4a2d-a669-4ce2d5284296",
+          "catimg_fjdjNX",
+          "6c20edf5-c090-48b7-855e-311d9ff72a33",
+          "catimg_UBMb6z",
+          "cat_wNcFNy",
+          "catimg_QrDi8U",
+          "catimg_Gy4zwV",
+          "catimg_gjjFXm",
+          "catimg_Q6JjJ6",
+          "catimg_EB89Ax",
+          "3dcf6add-3630-4387-b08a-78e04019af82"
+        ],
+        "custom_css": [
+          "span.lbc_nav_mb.ml__5 {padding: 5px 7px; line-height: 9px;}"
+        ],
+        "settings": {}
+      },
+      "toolbar_mobile": {
+        "type": "toolbar_mobile",
+        "blocks": {
+          "toolbar_mobile-0": {
+            "type": "shop",
+            "settings": {
+              "title": "Shop",
+              "link": ""
+            }
+          },
+          "1581912867486": {
+            "type": "filter",
+            "settings": {
+              "title": "Filter"
+            }
+          },
+          "toolbar_mobile-1": {
+            "type": "wish",
+            "disabled": true,
+            "settings": {
+              "title": "Wishlist"
+            }
+          },
+          "toolbar_mobile-2": {
+            "type": "cart",
+            "settings": {
+              "title": "Cart"
+            }
+          },
+          "toolbar_mobile-3": {
+            "type": "account",
+            "settings": {
+              "title": "Account"
+            }
+          },
+          "toolbar_mobile-4": {
+            "type": "search",
+            "disabled": true,
+            "settings": {
+              "title": "Search"
+            }
+          }
+        },
+        "block_order": [
+          "toolbar_mobile-0",
+          "1581912867486",
+          "toolbar_mobile-1",
+          "toolbar_mobile-2",
+          "toolbar_mobile-3",
+          "toolbar_mobile-4"
+        ],
+        "settings": {
+          "show_txt": true
+        }
+      },
+      "header_banner": {
+        "type": "header_banner",
+        "settings": {
+          "link": "",
+          "text": "OFFSEASON AND RESTOCK DISCOUNTS HERE<!--Today deal sale off <strong>70% </strong>. End in [countdown].  Hurry Up <i class=\"las la-arrow-right\"></i>!-->",
+          "countdown": "2021/04/19",
+          "dayx": 4,
+          "effect": "1",
+          "au_time": 3.5,
+          "height": 41,
+          "fontsize": 12,
+          "cl": "#ffffff",
+          "bg": "#ff4500",
+          "bg_op": 100,
+          "show_close": true,
+          "show_icon": false,
+          "txt_btn": "close",
+          "cl_btn": "#ffffff",
+          "ver": 1,
+          "date": 60
+        }
+      },
+      "nt_filter": {
+        "type": "nt_filter",
+        "blocks": {
+          "752f890f-44a5-4824-a27d-d54569a7a182": {
+            "type": "other",
+            "disabled": true,
+            "settings": {
+              "hidden_block": false,
+              "title": "Type",
+              "arra_enter": "",
+              "use_auto_filter_tag": true,
+              "key": "Type -",
+              "style": "ck"
+            }
+          },
+          "ca961e95-43b8-4c4b-8516-1816127ff649": {
+            "type": "other",
+            "disabled": true,
+            "settings": {
+              "hidden_block": false,
+              "title": "Space heating",
+              "arra_enter": "",
+              "use_auto_filter_tag": true,
+              "key": "Space heating -",
+              "style": "ck"
+            }
+          },
+          "4a406eb6-29ba-4f54-b5f0-e90adc6b9332": {
+            "type": "other",
+            "disabled": true,
+            "settings": {
+              "hidden_block": false,
+              "title": "Power",
+              "arra_enter": "",
+              "use_auto_filter_tag": true,
+              "key": "Power -",
+              "style": "ck"
+            }
+          },
+          "beca729a-c443-4cef-872f-35aebd330bd0": {
+            "type": "other",
+            "disabled": true,
+            "settings": {
+              "hidden_block": false,
+              "title": "Loading",
+              "arra_enter": "",
+              "use_auto_filter_tag": true,
+              "key": "Loading -",
+              "style": "ck"
+            }
+          },
+          "2e8f8b7f-180f-472f-9bd5-0678741fe1a9": {
+            "type": "other",
+            "disabled": true,
+            "settings": {
+              "hidden_block": false,
+              "title": "Accessories",
+              "arra_enter": "",
+              "use_auto_filter_tag": true,
+              "key": "Accessories -",
+              "style": "ck"
+            }
+          },
+          "2f6a950b-0a7d-4ee9-af7a-7e0e9c9ee6b8": {
+            "type": "other",
+            "disabled": true,
+            "settings": {
+              "hidden_block": false,
+              "title": "Technology",
+              "arra_enter": "",
+              "use_auto_filter_tag": true,
+              "key": "Technology -",
+              "style": "ck"
+            }
+          }
+        },
+        "block_order": [
+          "752f890f-44a5-4824-a27d-d54569a7a182",
+          "ca961e95-43b8-4c4b-8516-1816127ff649",
+          "4a406eb6-29ba-4f54-b5f0-e90adc6b9332",
+          "beca729a-c443-4cef-872f-35aebd330bd0",
+          "2e8f8b7f-180f-472f-9bd5-0678741fe1a9",
+          "2f6a950b-0a7d-4ee9-af7a-7e0e9c9ee6b8"
+        ],
+        "settings": {}
+      },
+      "sticky_atc": {
+        "type": "sticky_atc",
+        "settings": {
+          "mb": false,
+          "ani": "none",
+          "time": 6
+        }
+      },
+      "sales_popup": {
+        "type": "sales_popup",
+        "settings": {
+          "collection_id": "trending",
+          "limit": 50,
+          "index": true,
+          "product": true,
+          "collection": false,
+          "article": false,
+          "blog": false,
+          "cart": false,
+          "page": false,
+          "pp_type": "2",
+          "start_time": 5,
+          "start_time_unit": "1000",
+          "stay_time": 10,
+          "stay_time_unit": "1000",
+          "show_cl": true,
+          "show_qv": true,
+          "list_user": "Nathan (California) | Alex (Texas) | Henry (New York) | Kiti (Ohio) | Daniel (Washington) | Hau (California) | Van (Ohio) | Sara (Montana)  | Kate (Georgia)",
+          "show_time": true,
+          "list_time": "4 hours ago | 2 hours ago | 45 minutes ago | 1 day ago | 8 hours ago | 10 hours ago | 25 minutes ago | 2 day ago | 5 hours ago | 40 minutes ago",
+          "show_verify": true,
+          "des": "1",
+          "pp_ani": "anislideInUp",
+          "txt1": "purchased",
+          "txt2": "Verified"
+        }
+      },
+      "promo_pr_pp": {
+        "type": "promo_pr_pp",
+        "settings": {
+          "title": "Wait! Can't find what you're looking for?",
+          "sub_title": "Maybe this will help...",
+          "sub_font": "2",
+          "btn_title": "See all products",
+          "style_title": "title_6",
+          "ic_tt": "gem",
+          "show_clpr": false,
+          "collection_id": "trending",
+          "limit": 8,
+          "col_pr": "4",
+          "pr_des": "1",
+          "show_vendor": false,
+          "use_cdt": false,
+          "round_cd": false,
+          "cdt_des": "1",
+          "loop": true,
+          "au_time": 0,
+          "au_hover": true,
+          "button": false,
+          "btn_vi": "1",
+          "btn_owl": "1",
+          "btn_color": "0",
+          "dot": false,
+          "dot_owl": "1",
+          "dot_color": "1",
+          "use_eq_height": false,
+          "image_ratio": "ratio_nt",
+          "image_size": "nt_cover",
+          "image_position": "8",
+          "index": true,
+          "product": false,
+          "collection": false,
+          "article": false,
+          "blog": false,
+          "cart": false,
+          "page": false,
+          "day_next": 1
+        }
+      },
+      "re_upsell": {
+        "type": "re_upsell",
+        "settings": {
+          "title": "You may also like",
+          "sub_title": "",
+          "sub_font": "2",
+          "style_title": "title_2",
+          "ic_tt": "gem",
+          "show_clpr": false,
+          "display_type": "3",
+          "limit": 6,
+          "space": 30,
+          "col_pr": "3",
+          "col_pr_tb": "3",
+          "col_pr_mb": "6",
+          "pr_des": "1",
+          "show_vendor": false,
+          "use_cdt": false,
+          "round_cd": false,
+          "cdt_des": "1",
+          "use_eq_height": false,
+          "image_ratio": "ratio_nt",
+          "image_size": "nt_cover",
+          "image_position": "8"
+        }
+      },
+      "main-qv": {
+        "type": "main-qv",
+        "blocks": {
+          "pr_summary-0": {
+            "type": "title",
+            "settings": {
+              "size": 20
+            }
+          },
+          "pr_summary-1": {
+            "type": "pricereview",
+            "settings": {
+              "price": "0",
+              "txt_sale": "1",
+              "rating": true,
+              "review_liquid": ""
+            }
+          },
+          "pr_summary-2": {
+            "type": "des",
+            "settings": {
+              "des": "2",
+              "text": "",
+              "length": 31,
+              "readm": true,
+              "readm_txt": "Read more"
+            }
+          },
+          "pr_summary-3": {
+            "type": "frm",
+            "settings": {
+              "ani": "shake",
+              "time": 25,
+              "btn_des": "1",
+              "btn_txt": "3",
+              "swatch_design": "2",
+              "style_color": "1",
+              "swatch_style": "1",
+              "swatch_size": "medium",
+              "show_qty": true,
+              "btn_atc_full": false,
+              "enable_payment_btn": false
+            }
+          },
+          "1585709158220": {
+            "type": "img",
+            "disabled": true,
+            "settings": {
+              "mess": "",
+              "size": 16,
+              "source": "1",
+              "al": "tl",
+              "wimg": 50,
+              "svg": "paypal,google_pay,apple_pay,interac,american_express,master,visa",
+              "height": 30
+            }
+          },
+          "pr_summary-4": {
+            "type": "size",
+            "disabled": true,
+            "settings": {
+              "size_chart": "2",
+              "pos_sizeg": "1",
+              "sc_type": "1",
+              "page": "size-guide",
+              "size_ck": "",
+              "delivery": true,
+              "page_dr": "delivery-return",
+              "ask": true
+            }
+          },
+          "pr_summary-5": {
+            "type": "meta",
+            "settings": {
+              "show_pr_vendor": false,
+              "show_sku": false,
+              "show_barcode": false,
+              "show_available": false,
+              "show_category_product": false,
+              "show_tag_product": false
+            }
+          },
+          "pr_summary-6": {
+            "type": "social",
+            "settings": {
+              "class": "tc"
+            }
+          }
+        },
+        "block_order": [
+          "pr_summary-0",
+          "pr_summary-1",
+          "pr_summary-2",
+          "pr_summary-3",
+          "1585709158220",
+          "pr_summary-4",
+          "pr_summary-5",
+          "pr_summary-6"
+        ],
+        "settings": {
+          "demo_pr": "apollo-heatpump-42k-btu",
+          "ratio_img_main": "ratio_imgtrue",
+          "img_size_main": "nt_contain",
+          "img_pos_main": "8"
+        }
+      },
+      "nt_filter2": {
+        "type": "nt_filter2",
+        "settings": {}
+      },
+      "pr-sidebar": {
+        "type": "pr-sidebar",
+        "blocks": {
+          "pr-sidebar-0": {
+            "type": "shipping",
+            "settings": {
+              "title": "Shipping & Delivery",
+              "shipping_1": "truck,FREE SHIPPING,Free shipping for all US order",
+              "shipping_2": "headset,SUPPORT 24/7,We support 24 hours a day",
+              "shipping_3": "exchange-alt,30 DAYS RETURN,You have 30 days to return",
+              "shipping_4": "",
+              "shipping_5": "",
+              "shipping_6": ""
+            }
+          },
+          "pr-sidebar-1": {
+            "type": "instagram",
+            "settings": {
+              "title": "Instagram",
+              "acc2": "",
+              "limit": 9,
+              "open_link": "_blank",
+              "space": "2",
+              "rounded_ins": "0",
+              "col_pr": "4",
+              "col_pr_tb": "4",
+              "col_pr_mb": "4"
+            }
+          },
+          "pr-sidebar-2": {
+            "type": "text",
+            "settings": {
+              "title": "Talk about your brand",
+              "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+            }
+          }
+        },
+        "block_order": [
+          "pr-sidebar-0",
+          "pr-sidebar-1",
+          "pr-sidebar-2"
+        ],
+        "settings": {}
+      },
+      "sidebar_shop": {
+        "type": "sidebar_shop",
+        "blocks": {
+          "bf89102c-8f94-4384-a69b-e3e10064e83f": {
+            "type": "other",
+            "disabled": true,
+            "settings": {
+              "hidden_block": false,
+              "title": "Type",
+              "arra_enter": "",
+              "use_auto_filter_tag": true,
+              "key": "Type -",
+              "style": "ck"
+            }
+          },
+          "d7fcfbcd-2419-4b8d-94df-867a87fee257": {
+            "type": "other",
+            "settings": {
+              "hidden_block": false,
+              "title": "Space heating",
+              "arra_enter": "",
+              "use_auto_filter_tag": true,
+              "key": "Space heating -",
+              "style": "ck"
+            }
+          },
+          "599ca4ad-fd56-4130-b0ae-1fc36e1e4945": {
+            "type": "other",
+            "settings": {
+              "hidden_block": false,
+              "title": "Power",
+              "arra_enter": "",
+              "use_auto_filter_tag": true,
+              "key": "Power -",
+              "style": "ck"
+            }
+          },
+          "0c1592e9-a595-486a-ad87-79c21b277821": {
+            "type": "other",
+            "disabled": true,
+            "settings": {
+              "hidden_block": false,
+              "title": "Loading",
+              "arra_enter": "",
+              "use_auto_filter_tag": true,
+              "key": "Loading -",
+              "style": "ck"
+            }
+          },
+          "d378ca64-bf1e-4a54-8ac3-d14d1734ae55": {
+            "type": "other",
+            "disabled": true,
+            "settings": {
+              "hidden_block": false,
+              "title": "Accessories",
+              "arra_enter": "",
+              "use_auto_filter_tag": true,
+              "key": "Accessories -",
+              "style": "ck"
+            }
+          },
+          "ba7e98e4-9993-49e0-9f13-5c1dd428ff2b": {
+            "type": "other",
+            "settings": {
+              "hidden_block": false,
+              "title": "Technology",
+              "arra_enter": "",
+              "use_auto_filter_tag": true,
+              "key": "Technology -",
+              "style": "ck"
+            }
+          }
+        },
+        "block_order": [
+          "bf89102c-8f94-4384-a69b-e3e10064e83f",
+          "d7fcfbcd-2419-4b8d-94df-867a87fee257",
+          "599ca4ad-fd56-4130-b0ae-1fc36e1e4945",
+          "0c1592e9-a595-486a-ad87-79c21b277821",
+          "d378ca64-bf1e-4a54-8ac3-d14d1734ae55",
+          "ba7e98e4-9993-49e0-9f13-5c1dd428ff2b"
+        ],
+        "settings": {}
+      },
+      "wis_heading": {
+        "type": "wis_heading",
+        "blocks": {
+          "wis_heading-0": {
+            "type": "2",
+            "settings": {
+              "text": "<p>View your wishlist products</p>"
+            }
+          }
+        },
+        "block_order": [
+          "wis_heading-0"
+        ],
+        "settings": {
+          "parallax": false,
+          "color": "#000",
+          "overlay": 54,
+          "padding": 50,
+          "paddingmb": 50,
+          "bg_pos": "center center",
+          "bg_repeat": "no-repeat",
+          "bg_size": "cover",
+          "bg_att": "scroll"
+        }
+      },
+      "wishlist_page": {
+        "type": "wishlist_page",
+        "blocks": {
+          "wishlist_page-0": {
+            "type": "btn",
+            "settings": {
+              "title": "Return To Shop",
+              "url": "",
+              "style": "primary tu"
+            }
+          }
+        },
+        "block_order": [
+          "wishlist_page-0"
+        ],
+        "settings": {
+          "shop_layout": "default",
+          "show_col_switch": true,
+          "limit": 12,
+          "space": 30,
+          "use_pagination": "default",
+          "use_bar_lm": true,
+          "btn_rd": true,
+          "btn_style": "default",
+          "col_pr": "3",
+          "col_pr_tb": "3",
+          "col_pr_mb": "6",
+          "pr_des": "1",
+          "show_vendor": false,
+          "use_cdt": false,
+          "round_cd": false,
+          "cdt_des": "1",
+          "use_eq_height": false,
+          "image_ratio": "ratio_nt",
+          "image_size": "nt_cover",
+          "image_position": "8"
+        }
+      },
+      "newsletter_pp": {
+        "type": "newsletter_pp",
+        "blocks": {
+          "newsletter_pp-0": {
+            "type": "img",
+            "settings": {
+              "image": "shopify://shop_images/bg_funnel.jpg"
+            }
+          },
+          "newsletter_pp-1": {
+            "type": "content",
+            "settings": {
+              "title": "Sign up our newsletter",
+              "sub": "Subscribe to our newsletters and don’t miss new arrivals, the latest product updates and our promotions.",
+              "newl_des": "3",
+              "btn_icon": true,
+              "txt": "",
+              "btn_ck": false,
+              "txt2": "Do not show it anymore."
+            }
+          }
+        },
+        "block_order": [
+          "newsletter_pp-0",
+          "newsletter_pp-1"
+        ],
+        "settings": {
+          "des": "2",
+          "fix_h": false,
+          "fix_h_mb": false,
+          "mb": false,
+          "index": false,
+          "product": false,
+          "collection": false,
+          "article": false,
+          "blog": false,
+          "cart": false,
+          "page": false,
+          "number_pages": 2,
+          "pp_version": 1,
+          "day_next": 3,
+          "after": "scroll",
+          "time_delay": 2,
+          "scroll_delay": 800
+        }
+      },
+      "article-sidebar": {
+        "type": "article-sidebar",
+        "blocks": {
+          "article-sidebar-0": {
+            "type": "category",
+            "settings": {
+              "title": "Blog Categories",
+              "cat_link_list": "blog-menu",
+              "count": true
+            }
+          },
+          "article-sidebar-4": {
+            "type": "tags",
+            "settings": {
+              "title": "Blog Tags",
+              "count": true
+            }
+          },
+          "article-sidebar-1": {
+            "type": "post",
+            "disabled": true,
+            "settings": {
+              "title": "Recent Post",
+              "blog": "",
+              "date": "date",
+              "limit": 3
+            }
+          },
+          "article-sidebar-2": {
+            "type": "instagram",
+            "disabled": true,
+            "settings": {
+              "title": "Instagram",
+              "acc2": "",
+              "limit": 9,
+              "open_link": "_blank",
+              "space": "2",
+              "rounded_ins": "0",
+              "col_pr": "4",
+              "col_pr_tb": "4",
+              "col_pr_mb": "4"
+            }
+          },
+          "article-sidebar-3": {
+            "type": "collection",
+            "disabled": true,
+            "settings": {
+              "title": "Related Products",
+              "collection": "solid-fuel-boilers",
+              "limit": 3
+            }
+          }
+        },
+        "block_order": [
+          "article-sidebar-0",
+          "article-sidebar-4",
+          "article-sidebar-1",
+          "article-sidebar-2",
+          "article-sidebar-3"
+        ],
+        "settings": {}
+      },
+      "sidebar_shop2": {
+        "type": "sidebar_shop2",
+        "blocks": {
+          "sidebar_shop2-0": {
+            "type": "category",
+            "settings": {
+              "title": "Product Categories",
+              "cat_source": "1",
+              "cat_link_list": "",
+              "count": true
+            }
+          },
+          "sidebar_shop2-1": {
+            "type": "text",
+            "settings": {
+              "title": "Talk about your brand",
+              "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+            }
+          },
+          "sidebar_shop2-2": {
+            "type": "shipping",
+            "settings": {
+              "title": "Shipping & Delivery",
+              "shipping_1": "truck,FREE SHIPPING,Free shipping for all US order",
+              "shipping_2": "headset,SUPPORT 24/7,We support 24 hours a day",
+              "shipping_3": "exchange-alt,30 DAYS RETURN,You have 30 days to return",
+              "shipping_4": "",
+              "shipping_5": "",
+              "shipping_6": ""
+            }
+          },
+          "sidebar_shop2-3": {
+            "type": "filters",
+            "settings": {}
+          }
+        },
+        "block_order": [
+          "sidebar_shop2-0",
+          "sidebar_shop2-1",
+          "sidebar_shop2-2",
+          "sidebar_shop2-3"
+        ],
+        "settings": {}
+      }
+    },
+    "content_for_index": [],
+    "blocks": {
+      "12120936241911852800": {
+        "type": "shopify://apps/judge-me-product-reviews/blocks/reviews_tab/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "disabled": false,
+        "settings": {
+          "position": "right"
+        }
+      },
+      "14060646107696862457": {
+        "type": "shopify://apps/judge-me-product-reviews/blocks/judgeme_core/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "disabled": false,
+        "settings": {}
+      },
+      "1996061711396120121": {
+        "type": "shopify://apps/uppromote-affiliate-referral/blocks/message-bar/64c32457-930d-4cb9-9641-e24c0d9cf1f4",
+        "disabled": true,
+        "settings": {}
+      },
+      "9005256451184024879": {
+        "type": "shopify://apps/uppromote-affiliate-referral/blocks/customer-referral/64c32457-930d-4cb9-9641-e24c0d9cf1f4",
+        "disabled": true,
+        "settings": {}
+      },
+      "855628211100114053": {
+        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": false,
+        "settings": {}
+      },
+      "4015264832934714879": {
+        "type": "shopify://apps/ecomsend-popups/blocks/app/a5670cf8-5705-4b01-ad9e-447033feae26",
+        "disabled": false,
+        "settings": {}
+      },
+      "3066834073402364550": {
+        "type": "shopify://apps/sellup-upsell-add-ons/blocks/global_sellup/001ec440-29ea-4cbf-9265-4963fa825261",
+        "disabled": false,
+        "settings": {}
+      },
+      "6588702529468458379": {
+        "type": "shopify://apps/ecomposer-builder/blocks/app-embed/a0fc26e1-7741-4773-8b27-39389b4fb4a0",
+        "disabled": false,
+        "settings": {}
+      },
+      "2209279550302034861": {
+        "type": "shopify://apps/shop-quiz-product-recommender/blocks/link-popup/672f3d48-fd3b-4227-8778-c6e58c4f8a98",
+        "disabled": false,
+        "settings": {
+          "show_list": true
+        }
+      },
+      "6441254115607727225": {
+        "type": "shopify://apps/shop-quiz-product-recommender/blocks/automatic-popup/672f3d48-fd3b-4227-8778-c6e58c4f8a98",
+        "disabled": false,
+        "settings": {
+          "quiz_id": "",
+          "quiz_timeout": 20,
+          "quiz_width": "100",
+          "quiz_height": "100",
+          "quiz_exit_intent": false
+        }
+      },
+      "2993056048391974366": {
+        "type": "shopify://apps/shop-quiz-product-recommender/blocks/chat-button/672f3d48-fd3b-4227-8778-c6e58c4f8a98",
+        "disabled": false,
+        "settings": {
+          "quiz_id": "",
+          "chat_color": "#1878b9",
+          "chat_hide": false,
+          "chat_dot": true,
+          "chat_greeting": "",
+          "quiz_width": "100",
+          "quiz_height": "100"
+        }
+      },
+      "9365423049038898845": {
+        "type": "shopify://apps/tawk-to-live-chat/blocks/widget-embed-code/91169e75-f163-40ce-90e0-9059f3c9b772",
+        "disabled": true,
+        "settings": {}
+      },
+      "10956798698494376089": {
+        "type": "shopify://apps/floatify-cta-social-buttons/blocks/app-embed/38f6d0e7-3732-47a7-bc73-9635042e08d7",
+        "disabled": false,
+        "settings": {}
+      },
+      "18423266570658624584": {
+        "type": "shopify://apps/best-currency-converter/blocks/doubly/267afa86-a419-4d5b-a61b-556038e7294d",
+        "disabled": false,
+        "settings": {}
+      },
+      "2369874457889669609": {
+        "type": "shopify://apps/rebolt-bundle-products/blocks/app-embed/0a9e67ff-0413-4374-921d-e70fb17c7dbc",
+        "disabled": false,
+        "settings": {}
+      },
+      "18411043321589999057": {
+        "type": "shopify://apps/rt-disable-right-click/blocks/app-embed/1a6da957-7246-46b1-9660-2fac7e573a37",
+        "disabled": false,
+        "settings": {}
+      },
+      "14327677521557774844": {
+        "type": "shopify://apps/simprosys-google-shopping-feed/blocks/core_settings_block/1f0b859e-9fa6-4007-97e8-4513aff5ff3b",
+        "disabled": false,
+        "settings": {}
+      },
+      "6143736321357441667": {
+        "type": "shopify://apps/tidio-live-chat-chatbots/blocks/app-embed/1002274d-fb18-4939-98f6-5f05a8deeadc",
+        "disabled": false,
+        "settings": {}
+      },
+      "5061257265103808445": {
+        "type": "shopify://apps/r-terms-conditions/blocks/embed-block/471882a9-9b1b-4918-8943-6c66b60c94ea",
+        "disabled": true,
+        "settings": {}
+      },
+      "16735461377607925125": {
+        "type": "shopify://apps/rt-terms-and-conditions-box/blocks/app-embed/17661ca5-aeea-41b9-8091-d8f7233e8b22",
+        "disabled": true,
+        "settings": {}
+      },
+      "12439146293631897289": {
+        "type": "shopify://apps/blockify-fraud-blocker/blocks/app_embed/2e3e0ba5-0e70-447a-9ec5-3bf76b5ef12e",
+        "disabled": false,
+        "settings": {}
+      }
+    }
+  },
+  "platform_customizations": {
+    "custom_css": [
+      ".modal-card .promo-cta-wrapper[data-v-5c2c21ac] {display: none !important;}",
+      ".blocks-renderer .block.text-block[data-v-1df612b9] h2 {font-size: 2em !important;}",
+      ".nt_single_blog h2 {margin-top: 85px !important;}",
+      ".nt_single_blog h3 {margin-top: 50px !important;}",
+      ".nt_single_blog article a,.nt_single_blog article a strong {color: orange !important; text-decoration: none; border-bottom: none !important;}",
+      ".nt_single_blog article a:hover,.nt_single_blog article a:hover strong {color: orange !important; border-bottom: 1px solid #ffa500 !important;}",
+      ".variations.style__rectangle .swatch:not(.is-color) li.is-selected {background: #ff6700; border: none; border-radius: 12px; font-weight: bold;}",
+      ".variations.style__rectangle .swatch:not(.is-color) li {border-radius: 12px;}",
+      ".variations.style__rectangle .swatch:not(.is-color) li:hover {background: #f5f5f5; color: #222 !important; border: none;}",
+      ".variations.style__rectangle .swatch:not(.is-color) li:hover span.swatch__value_pr {color: #222 !important;}"
+    ]
+  }
+}

@@ -1,0 +1,2756 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@2.4.21/dist/css/splide.min.css" />
+<style>
+    /* General styles */
+    .text-orange {
+        color: #ff6700;
+    }
+
+    ul {
+        padding: 0;
+    }
+
+    /* Esstilos para las pesta;as */
+    .options-detail-product {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+        align-items: center;
+        margin: 2rem auto;
+        padding: 0 5rem;
+        max-width: 1200px;
+        overflow-y: auto;
+    }
+
+    .options-detail-product::-webkit-scrollbar-track
+    {
+        -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+        border-radius: 10px;
+        background-color: #F5F5F5;
+    }
+
+    .options-detail-product::-webkit-scrollbar
+    {
+        width: 6px;
+        height: 12px;
+        background-color: #F5F5F5;
+    }
+
+    .options-detail-product::-webkit-scrollbar-thumb
+    {
+        border-radius: 10px;
+        -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,.3);
+        background-color: #A8A8A8;
+    }
+
+
+    .options {
+        width: 180px;
+        padding: 0.7rem 2rem;
+        border: solid 0.8px #e8e8e8;
+        border-radius: 25px;
+        text-align: center;
+        cursor: pointer;
+    }
+
+    .options-detail-product div.active-detail {
+        border: 2px solid #ff6700 !important;
+        background-color: white !important;
+    }
+
+    .options:hover {
+        background-color: #e8e8e8;
+    }
+
+    /* General styles for sectios */
+    .content {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+
+    /* estilos para feature section */
+
+    .container-desc-main-features div h3 {
+        font-size: 42px;
+        font-weight: bold;
+    }
+
+    .text-red {
+        color: #ff2f00;
+    }
+
+    .hero-desc-section {
+        width: 100%;
+        height: 430px;
+        text-align: center;
+    }
+
+    .hero-desc-section-content.bg-image-hero-desc {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        overflow: hidden;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+    }
+
+    .hero-desc-section-content.bg-image-hero-desc::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url("https://cdn.shopify.com/s/files/1/2939/8336/files/hydro.png?v=1768491710");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        z-index: -1;
+        transition: transform 0.3s ease;
+    }
+
+    .hero-desc-section-content.bg-image-hero-desc:hover::before {
+        transform: scale(1.1);
+    }
+
+    .hero-desc-section-content.bg-image-hero-desc h4,
+    .hero-desc-section-content.bg-image-hero-desc h1,
+    .hero-desc-section-content.bg-image-hero-desc p {
+        color: white !important;
+        font-family: Epilogue, sans-serif;
+        text-decoration: none;
+        letter-spacing: 0px;
+    }
+
+    .hero-desc-section-content.bg-image-hero-desc p {
+        font-size: 20px;
+        line-height: 1.5em;
+        font-weight: 400;
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    .hero-desc-section-content.bg-image-hero-desc h4 {
+        font-size: 20px;
+        line-height: 2em;
+        font-weight: 500;
+        text-transform: capitalize;
+    }
+
+    .hero-desc-section-content.bg-image-hero-desc h1 {
+        font-size: 50px;
+        font-weight: 600;
+        text-transform: none;
+        font-style: normal;
+        text-decoration: none;
+        line-height: 1.172em;
+        margin-bottom: 22px;
+    }
+
+    .hero-desc-section-content.bg-image-hero-desc h2 {
+        font-size: 18px;
+        line-height: 1.7em;
+        letter-spacing: 0px;
+        text-decoration: none;
+        text-transform: none;
+        font-weight: 400;
+    }
+
+    div.hero-desc-section-content.bg-image-hero-desc h2:hover {
+        color: white !important;
+    } 
+
+
+    .hero-desc-section-content::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgb(91 99 110 / 64%);
+        z-index: -1; 
+    }
+
+    .first-column-main-container {
+        margin-top: 50px;
+    }
+
+    .container-img-feature h2 {
+        font-size: 3rem;
+    }
+
+    .container-desc-main-features-first img {
+        width: 290px;
+        margin: 0 auto;
+    }
+
+    .container-desc-main-features {
+        width: 100%;
+        max-width: 1200px;
+        margin-bottom: 60px;
+    }
+
+    .container-desc-main-features-first {
+        display: grid;
+        grid-template-columns: 64% 36%;
+        justify-content: space-around;
+        align-items: start;
+    }
+
+    .main-features {
+        display: flex;
+        gap: 20px;
+    }
+
+    .main-features ul {
+        width: 50%;
+    }
+
+    .main-features li {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .second-column-main-container {
+        height: 100%;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+
+    .main-features h5 {
+        font-size: 19px;
+        font-weight: 600;
+        margin: 0.8rem 0;
+    }
+
+    .main-features p {
+        font-size: 16px;
+        color: #888888;
+        line-height: 1.2em;
+        letter-spacing: 0px;
+    }
+
+    .red {
+        color: red;
+    }
+
+    .main-features li {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .main-features svg.roundNumber {
+        height: 50px;
+        width: 47px;
+        color: #868686;
+    }
+
+    .main-features svg:hover {
+        color: black;
+    }
+
+    svg.uno.roundNumber {
+        width: 80px;
+    }
+
+    svg.dos.roundNumber {
+        width: 80px;
+    }
+
+    svg.tres.roundNumber {
+        width: 83px;
+    }
+
+    svg.cinco.roundNumber {
+        width: 37px;
+    }
+
+    svg.seis.roundNumber {
+        width: 42px;
+    }
+
+    .container-desc-main-features h2 {
+        font-size: 1.8rem;
+    }
+
+    .made-in-badge {
+        display: inline-flex;
+        align-items: left;
+        justify-content: space-around;
+        font-family: "Epilogue", sans-serif;
+        min-width: 164px;
+        font-weight: 600;
+        border-radius: 9999px;
+        color: white;
+        padding: 8px 20px 8px 6px;
+        font-size: 16px;
+        line-height: 18px;
+      }
+
+      .made-in-badge .usa {
+        font-size: 17px;
+        margin-top: 5px;
+      }
+
+      .made-in-badge svg {
+        border-radius: 50%;
+        margin-right: 0.5rem;
+        border: 3px solid white;
+        width: 44px;
+        height: 44px;
+      }
+
+      .mi-usa {
+        background-color: #3c3b6e;
+      }
+
+      div.usa-image {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        border: 3px solid white;
+        padding: 1px;
+        align-items: center;
+        overflow: hidden;
+      }
+
+      .mi-usa img {
+        width: 100% !important;
+        min-width: 61px !important;
+        height: 48px !important;
+        object-fit: cover;
+        margin-top: -4px;
+      }
+      .usa-text {
+        margin-left: 8px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+      }
+
+    .container-desc-img {
+        width: 300px;
+    }
+
+    .container-desc-img img {
+        width: 100%;
+        height: 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        border-radius: 10px;
+    }
+
+    @media (max-width: 1080px) {
+        .container-desc-main-features-first {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .second-column-main-container {
+            text-align: center;
+        }
+    }
+
+    @media (max-width: 767px) {
+
+        .main-features {
+            flex-wrap: wrap;
+        }
+
+        .container-desc-main-features-first {
+            display: flex;
+            flex-direction: column-reverse;
+        }
+
+        .container-desc-main-features-first img {
+            width: 300px;
+        }
+    }
+
+    @media (max-width: 500px) {
+        .container-desc-main-features div.titles {
+            margin: 0;
+        }
+    }
+
+    /* Main section table with image */
+
+    .main-table-container{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .image-table-section img {
+        width: 420px;
+    }
+
+    .first-table {
+        width: 60%;
+    }
+    .tablita-table {
+    font-family: Arial, sans-serif;
+    width: 100%;
+    border-color: black;
+    border: 2px solid black;
+    max-width: 400px;
+    max-height: 200px;
+    border-collapse: collapse;
+    margin-top: 40px;
+  }
+
+  .tablita-table > tbody > tr > td {
+    padding: 8px;
+    text-align: left;
+    border: 1px solid black;
+  }
+  .filaTitulo {
+    font-weight: bold;
+    color: black;
+  }
+
+  .tablita-table > tbody > tr:hover {
+    background-color: #e6e6e6;
+  }
+  .tableContainer {
+    margin: 20px 30px 20px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .tableHeaders,
+  .table-header {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    text-align: center;
+  }
+  .table-header {
+    text-align: center !important;
+  }
+  .empty-row {
+    height: 20px;
+  }
+  .tableContainer {
+    margin: 20px 30px 20px 30px;
+  }
+  .images-3ton {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .image-container {
+    max-width: 40%;
+  }
+  .table-aligner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .image-container img {
+    width: 100%;
+    max-width: 320px;
+    margin-left: 45px;
+    height: auto;
+  }
+  @media (max-width: 768px) {
+    .images-3ton {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .image-container {
+      max-width: 80%;
+      margin-bottom: 20px;
+    }
+    .bigTable {
+      width: 90%;
+    }
+    .bigTable * {
+      font-size: 0.9rem;
+    }
+  }
+  @media (max-width: 425px) {
+    .tableContainer {
+      margin: 0;
+      margin-top: 20px;
+    }
+    .image-container {
+      max-width: 100%;
+    }
+    .bigTable {
+      width: 100%;
+    }
+    .bigTable * {
+      font-size: small;
+    }
+  }
+
+    /* specs tab styles */
+
+    .specTable,
+    table.specTable {
+        border: 1px solid #FF6801 !important;
+        border-radius: 12px !important;
+    }
+
+
+    /* stable */
+    .specTable {
+
+        box-shadow: 0 0 #fff;
+        border: .8px solid #ff6801 !important;
+        margin: 30px 0;
+        font-size: 16px;
+        font-family: 'Nunito Sans', sans-serif;
+    }
+
+    .specTable th.tableHeaders,
+    .specTable .tableHeaders,
+    th {
+        background-color: #f2f2f2;
+        border: 1px solid #e0e0e0 !important;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .specTable td,
+    .specTable td,
+    .specTable th {
+        border: 1px solid #e0e0e0;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .specTable .tableHeaders,
+    .specTable .table-header {
+        background-color: #ffaf7e !important;
+        font-weight: 700;
+        text-align: center;
+    }
+
+    .specTable tr:hover,
+    .specTable>tbody>tr:hover {
+        background-color: #ff9354;
+
+    }
+
+
+    .specTable>tbody>tr:nth-child(2n) {
+        background-color: #fff2e9 !important;
+    }
+
+    .specTable>tbody>tr:nth-child(2n+1) {
+        background-color: #fffbf9 !important;
+    }
+
+    .specTable table tbody td {
+        text-align: center !important;
+        vertical-align: middle !important;
+        border: 0.8px dotted #0f697d29;
+    }
+
+    .specTable .tab-heading .txt_h_tab {
+        padding: 10px;
+    }
+
+    @media (max-width: 500px) {
+        .specTable {
+            font-size: 12px;
+        }
+        .specTable th,
+        .specTable td {
+            padding: 5px;
+        }
+        .specTable .tab-heading .txt_h_tab {
+            padding: 5px;
+        }
+    }
+
+    /* fliped cards*/
+
+    .second-main-features-cards {
+        display: grid;
+        font-family: Epilogue, sans-serif;
+        line-height: 1.2em;
+        font-size: 16px;
+        font-weight: 400;
+        grid-template-columns: 2fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 0px 20px;
+        grid-auto-flow: row;
+        grid-template-areas:
+            "c b a"
+            "c e d";
+    }
+
+    .container-desc-img {
+        width: 100%;
+        grid-area: c;
+        background-color: #fff;
+        box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2), 0 12px 40px 0 rgba(0, 0, 0, 0.2);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border-radius: 10px;
+    }
+
+    .front-container h2 {
+        line-height: 33px;
+    }
+
+    .gridP {
+        font-size: 0.9em;
+        line-height: 1.4;
+        text-align: left;
+    }
+
+    .questions {
+        font-size: 1.5em;
+        font-weight: bold;
+        position: relative;
+    }
+
+    .question-mark {
+        position: absolute;
+        bottom: 30px;
+        left: 20px;
+    }
+
+    .hammer svg {
+        position: absolute;
+        top: 5px;
+        left: 25px;
+    }
+
+    .apollo_image {
+        -webkit-user-select: none;
+        width: 100%;
+        background-color: hsl(0, 0%, 90%);
+        transition: background-color 300ms;
+    }
+
+    .button-composer {
+        color: white;
+        font-size: large;
+        padding: 10px;
+        width: 250px;
+        border-radius: 15px;
+        border-width: 0px;
+        background-color: #ff6700;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 12px 40px 0 rgba(0, 0, 0, 0.2);
+        transition: 0.3s;
+        cursor: pointer;
+    }
+
+    .button-composer:hover {
+        transform: scale(1.1);
+        box-shadow: 0 4px 8px 0 rgba(219, 215, 215, 0.2),
+            0 12px 40px 0 rgba(231, 227, 227, 0.2);
+    }
+
+    .buttonA {
+        width: 100%;
+    }
+
+    .pump-station {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        border-top: 1px solid rgb(218, 215, 215);
+    }
+
+    .flip-card {
+        background-color: transparent;
+        perspective: 1000px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        border-radius: 10px;
+        position: relative;
+    }
+
+    .grid-a {
+        grid-area: a;
+        margin-bottom: 10px;
+    }
+
+    .grid-b {
+        grid-area: b;
+        margin-bottom: 10px;
+    }
+
+    .grid-d {
+        grid-area: d;
+        margin-top: 10px;
+    }
+
+    .grid-e {
+        grid-area: e;
+        margin-top: 10px;
+    }
+
+    .flip-card-inner {
+        position: relative;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 12px 40px 0 rgba(0, 0, 0, 0.2);
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        transition: transform 0.6s;
+        transform-style: preserve-3d;
+        cursor: pointer;
+        border-radius: 10px;
+    }
+
+    .flip:hover .flip-card-inner {
+        transform: rotateY(180deg);
+    }
+
+    .flip-card-front,
+    .flip-card-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .flip-card-front {
+        color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .front-container {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        /*gap: 20px;*/
+    }
+
+    .flip-icon-front {
+        position: absolute;
+        right: 20px;
+        bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .flip-card:hover .flip-icon-front {
+        animation: spin 3s linear infinite;
+    }
+
+    .flip-card-back .gridP,
+    .flip-card-front .front-container {
+        background-color: white;
+    }
+
+    @keyframes spin {
+        0% {
+            transform: rotate(0deg);
+        }
+
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+
+    .flip-card-back {
+        color: black;
+        transform: rotateY(180deg);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    @media (max-width: 780px) {
+
+        .flip-card-inner {
+            height: 250px;
+            margin-top: 20px;
+        }
+        .second-main-features-cards {
+            grid-template-columns: 1fr;
+            grid-template-rows: auto;
+            grid-template-areas:
+                "c"
+                "b"
+                "a"
+                "e"
+                "d";
+        }
+
+        .second-container-main-features {
+            padding: 2rem 0;
+        }
+
+        .item6 {
+            min-height: 250px;
+            flex-direction: column;
+        }
+
+        .options-detail-product {
+            padding: 0;
+        }
+
+        .options {
+            padding: 0.6rem;
+        }
+
+        .main-table-container {
+            display: flex;
+            flex-direction: column;
+        }
+    }
+
+    @media (max-width: 425px) {
+        .gridP {
+            font-size: 0.9em;
+
+        }
+
+        .item7>div>h2 {
+            font-size: 20px;
+        }
+        .specTable th.tableHeaders, .specTable .tableHeaders, th {
+            padding: 3px;
+        }
+        .main-table-container {
+            align-items: baseline;
+        }
+    }
+
+    @media (max-width: 500px) {
+        .first-table {
+            width: 100%;
+        }
+    }
+
+    /* images section for hydro */
+
+      .orange-title {
+            display: inline-block;
+            color: #fff;
+            background-color: #ff6700;
+            font-family: Nunito Sans;
+            font-size: 27px;
+            padding: 0.4rem 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hss-integrations {
+            display: grid;
+            justify-content: space-between;
+            gap: 1rem;
+            background-repeat: no-repeat;
+            grid-template-columns: repeat(1, 1fr);
+            background-size: cover;
+        }
+
+        .hss-integrations__final-container {
+            grid-column: span 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .hss-integrations__final-container .hss-integrations__item {
+            width: 100%;
+            max-width: 326px;
+            flex: 1;
+            margin-bottom: 0;
+        }
+
+        @media (min-width: 768px) {
+            .orange-title {
+                width: max-content;
+            }
+            .hss-integrations {
+            grid-template-columns: repeat(2, 1fr);
+            /* 2 columns on tablets */
+            }
+            .hss-integrations__final-container {
+            grid-column: span 3;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            }
+
+            .hss-integrations__final-container .hss-integrations__item {
+            width: 100%;
+            max-width: 326px;
+            flex: 1;
+            margin-bottom: 0;
+            }
+        }
+
+        @media (min-width: 1280px) {
+            .hss-integrations {
+            padding-left: 33%;
+            grid-template-columns: repeat(2, 1fr);
+            background-image: url("https://cdn.shopify.com/s/files/1/2939/8336/files/Diseno_sin_titulo_1.png?v=1768492836");
+            background-color: #e0e1e5;
+            /* 3 columns on large screens */
+            }
+        }
+
+        .hss-integrations__item {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid #e5e5e5;
+            border-radius: 1rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 12px 40px 0 rgba(0, 0, 0, 0.2);
+            color: black;
+        }
+
+        @media (max-width: 1280px) {
+            .hss-integrations__item {
+            margin-bottom: 1rem;
+            }
+        }
+
+        .hss-integrations__item p {
+            font-size: 1.1rem;
+            padding: 1rem;
+            line-height: 1;
+            margin-bottom: 0;
+        }
+
+        @media (min-width: 1280px) {
+            .hss-integrations__item p {
+            font-size: 0.9rem;
+            padding: 1rem;
+            line-height: 1;
+            margin-bottom: 0;
+            }
+        }
+
+        .hss-integrations__item b {
+            display: block;
+            color: #ff6700;
+            font-size: 1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .hss-integrations__item .img {
+            height: 164px;
+            width: 100%;
+            background-size: cover;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+        }
+
+        @media (min-width: 1280px) {
+            .hss-integrations__item .img {
+            height: 124px;
+            }
+        }
+
+    /*customer video reviews*/
+    .container-video {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            min-height: 500px;
+            padding: 0 35px;
+            background-color: #fff;
+            user-select: none;
+        }
+
+        .titleSlider-video {
+            text-shadow: 2px 2px 4px rgba(121, 118, 118, 0.5);
+            text-align: center;
+        }
+
+        .wrapper-video {
+            max-width: 1200px;
+            position: relative;
+        }
+
+        .wrapper-video svg {
+            top: 50%;
+            background: #fff;
+            cursor: pointer;
+            width: 35px;
+            height: 35px;
+            padding: 9px;
+            border-radius: 50%;
+            position: absolute;
+            transform: translateY(-50%);
+        }
+
+        .wrapper-video svg:hover {
+            background: #ff993d;
+            scale: 1.2;
+            transition: 150ms;
+        }
+
+        .wrapper-video svg:first-child {
+            display: none;
+            left: -23px;
+        }
+
+        .wrapper-video .arrow-right {
+            right: -23px;
+        }
+
+        .wrapper-video .carousel-video {
+            font-size: 0px;
+            cursor: pointer;
+            overflow: hidden;
+            white-space: nowrap;
+            scroll-behavior: smooth;
+        }
+
+        .carousel-video.dragging-video {
+            cursor: grab;
+            scroll-behavior: auto;
+        }
+
+        .carousel-video.dragging-video img {
+            pointer-events: none;
+        }
+
+        .carousel-video iframe,
+        .carousel-video div {
+            border-radius: 15px;
+            box-shadow: 0 8px 16px -6px grey;
+            z-index: 9999;
+            height: 240px;
+            margin-left: 14px;
+            object-fit: cover;
+            width: calc(100% / 2);
+        }
+
+        .youtube-style-box {
+            display: inline-block;
+            width: calc(97% / 3);
+            margin-left: 14px;
+            vertical-align: top;
+        }
+
+        .youtube-style-box {
+            background: black;
+            border-radius: 16px;
+        }
+
+        a.play-button {
+            background-color: black;
+            color: white;
+            border: none;
+            width: 100%;
+            height: 100%;
+            padding: 15px 30px;
+            border-radius: 16px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .play-button:hover {
+            background-color: black;
+            transform: scale(1.05);
+        }
+
+        img.youtube-logo {
+            background: rgba(255, 255, 255, 0.677);
+            border-radius: 15px;
+            padding: 3px;
+            width: 60px;
+            margin: 10px;
+        }
+
+        @media screen and (max-width: 900px) {
+
+            .carousel-video iframe,
+            .carousel-video div {
+                width: 100%;
+            }
+        }
+
+
+    /* Testimonials */
+        .splideTestimonials {
+        box-sizing: border-box;
+        font-family: "Epilogue", sans-serif;
+        max-width: 1024px;
+        margin: 0rem auto;
+    }
+
+    .splideTestimonials .splide__slide {
+        padding: 2rem 1rem;
+        display: flex;
+        justify-content: center;
+        background: white;
+    }
+
+    .splideTestimonials .splide__slide__container {
+        max-width: 800px;
+        text-align: center;
+    }
+
+    .splideTestimonials .slide__content {
+        margin: 1rem 0;
+        font-size: 1.3rem;
+    }
+
+    .splideTestimonials .slide-img__wrapper {
+        display: flex;
+        align-items: center;
+    }
+
+    .splideTestimonials .slide-img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    .splideTestimonials .slide-img__caption {
+        margin-left: 1rem;
+    }
+
+    .splideTestimonials .slide-img__caption span {
+        color: #ff6801;
+        font-weight: 500;
+    }
+
+    /* Adding custom styling to the pagination */
+    .splideTestimonials .splide__pagination__page.is-active {
+        /* here I have changed the scale from 1.4 to 1.5 */
+        transform: scale(1.5);
+        /* changed from default bg-color to blue */
+        background: #ff6801;
+    }
+
+    .splideTestimonials .splide__arrow {
+        background: white;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        color: #ff6801;
+        font-size: 1rem;
+        padding: 0.5rem;
+        height: 2.5rem !important;
+        width: 2.5rem !important;
+        transition: .15s;
+        border-radius: 50% !important;
+    }
+
+    .splide__arrow:hover {
+        scale: 1.2;
+        color: white;
+        fill: white;
+        background: #ff6801;
+    }
+
+    /* Content */
+    .testimonial {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .testimonial .description .stars {
+        color: #ff6801;
+        font-size: 1.5rem;
+        margin: 1rem auto 0;
+        text-align: center;
+    }
+
+    .testimonial .description {
+        font-size: 17px;
+        font-weight: 400;
+        font-style: italic;
+        color: #5c5c5c;
+        background: rgba(250, 250, 250, 0.3);
+        line-height: 30px;
+        min-height: 264px;
+        padding: 2rem;
+        position: relative;
+        text-align: left;
+    }
+
+    .testimonial .description {
+        flex: 1;
+    }
+
+    .testimonial .description:before {
+        content: "";
+        width: 95%;
+        background: #FAFAFA;
+        border-top: 2px solid #ff6801;
+        margin: 0 auto;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+
+    .testimonial .description:after {
+        content: "";
+        width: 20px;
+        height: 20px;
+        background: #fff;
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        border-bottom: 2px solid #ff6801;
+        border-right: 2px solid #ff6801;
+        transform: translateX(-50%) rotate(45deg);
+    }
+
+    .testimonial .pic {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        margin: 20px auto 0.5rem;
+        overflow: hidden;
+    }
+
+    .testimonial .pic img {
+        width: 100%;
+        height: auto;
+    }
+
+    .testimonial .name {
+        display: inline-block;
+        font-size: 17px;
+        font-weight: 600;
+        color: #ff6801;
+        text-transform: capitalize;
+        margin: 0;
+    }
+
+    .testimonial .post {
+        display: inline-block;
+        color: #8c8c8c;
+        font-size: 14px;
+    }
+
+    .splideTestimonials .splide__pagination li button {
+        border-radius: 50% !important;
+        padding: 0 !important;
+        min-height: unset;
+    }
+
+    .splide__slide__container,
+    .slide__content {
+        display: flex;
+    }
+
+    /* Frequently ask questions */
+    .faq-container {
+        display: flex;
+        flex-direction: column;
+        font-family: Epilogue, sans-serif;
+        gap: 1rem;
+        margin: 0;
+        padding: 1rem;
+    }
+
+    .faq-container a {
+        font-weight: bolder;
+        color: black;
+        text-decoration: none;
+    }
+
+    .find-installer-link {
+        text-align: center;
+        margin-left: 40px;
+        padding: 10px;
+        color: white;
+        width: 200px;
+        border-radius: 30px;
+        background-color: #ff6700;
+        cursor: pointer;
+        box-shadow: 0 4px 8px #0003, 0 12px 40px #0003;
+        transition: 0.3s;
+    }
+
+    .find-installer-link:hover {
+        transform: scale(1.1);
+        box-shadow: 0 4px 8px #dbd7d733, 0 12px 40px #e7e3e333;
+    }
+
+    /* Core styles/functionality */
+    .tab input {
+        position: absolute;
+        opacity: 0;
+        z-index: -1;
+    }
+
+    .tab__content {
+        max-height: 0;
+        overflow: hidden;
+        transition: all 0.45s;
+    }
+
+    .tab input:checked~.tab__content {
+        max-height: 35rem;
+    }
+
+    /* Visual styles */
+    .accordion {
+        border: 2px solid #ff6700;
+        border-radius: 1rem;
+        border-width: 2px 2px 2px 2px;
+        overflow: hidden;
+    }
+
+    .accordion h1 {
+        font-size: 1.4em;
+    }
+
+    .accordion .tab__label {
+        border-bottom: 1px solid #ff6700;
+    }
+
+    #last-tab:not(:checked) {
+        border-bottom: none;
+    }
+
+    .border-h1 {
+        border-top: 1px solid #ff6700;
+    }
+
+    .tab__label,
+    .tab__close {
+        display: flex;
+        color: #000;
+        background-color: #ffffff;
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 16px;
+    }
+
+    .tab__label {
+        justify-content: space-between;
+        padding: 1rem;
+    }
+
+    .tab__label::after {
+        content: "\276F";
+        width: 1em;
+        height: 1em;
+        text-align: center;
+        transform: rotate(90deg);
+        transition: all 0.35s;
+    }
+
+    .tab input:checked+.tab__label::after {
+        transform: rotate(270deg);
+    }
+
+    .tab__content p {
+        margin: 0;
+        padding: 1rem;
+    }
+
+    .tab__content h1 {
+        margin: 0;
+        padding: 1rem 1rem 0 1rem;
+    }
+
+    .tab__close {
+        justify-content: flex-end;
+        padding: 0.5rem 1rem;
+        font-size: 0.75rem;
+    }
+
+    /* Arrow animation */
+    .tab input:not(:checked)+.tab__label:hover::after {
+        animation: bounce 0.5s infinite;
+    }
+
+    @keyframes bounce {
+        25% {
+            transform: rotate(90deg) translate(0.25rem);
+        }
+        75% {
+            transform: rotate(90deg) translate(-0.25rem);
+        }
+    }
+
+    @media (max-width: 500px) {
+        .accordion h1 {
+            font-size: 1.2em;
+        }
+
+        .accordion p {
+            font-size: 0.9em;
+        }
+
+        .find-installer-link {
+            margin-left: 20px;
+        }
+
+        .tab input:checked~.tab__content {
+            max-height: 35rem;
+        }
+    }
+
+    .parent {
+        position: relative;
+        font-family: Epilogue, sans-serif;
+        display: flex;
+        width: 100%;
+        height: 400px;
+        background: url("https://www.mbtek.com/cdn/shop/files/need-repair-1.webp?v=1712542739");
+
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        border-radius: 30px;
+        margin-top: 35px;
+    }
+
+    .one,
+    .two {
+        position: absolute;
+        height: 400px;
+        width: 65%;
+
+        display: flex;
+    }
+
+    .one {
+        flex: 1;
+    }
+
+    .one-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        position: relative;
+        z-index: 3;
+        width: 85%;
+
+        gap: 30px;
+    }
+
+    .one-content p {
+        font-size: 0.8rem;
+        position: absolute;
+        bottom: -9px;
+        left: 29px;
+    }
+
+    .two {
+        right: 0;
+        top: 0;
+        background-color: rgba(255, 255, 255, 0.824);
+        -webkit-clip-path: polygon(50% 0, 100% 0%, 100% 100%, 0% 320%);
+
+        clip-path: polygon(50% 0, 100% 0%, 100% 100%, 0% 320%);
+        flex: 2;
+    }
+
+    .two-content {
+        display: flex;
+        width: 90%;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 30px;
+        justify-content: center;
+        color: #000;
+        position: relative;
+        z-index: 3;
+    }
+
+    .one-content h1 {
+        color: #ffffff;
+    }
+
+    .hammer svg {
+        position: absolute;
+        top: 5px;
+        left: 25px;
+    }
+
+    .envelope svg {
+        position: absolute;
+        top: 8px;
+        left: 45px;
+    }
+
+    .button-composer {
+        color: white;
+        font-size: large;
+        padding: 10px;
+        width: 250px;
+        border-radius: 15px;
+        border-width: 0px;
+        background-color: #ff6700;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 12px 40px 0 rgba(0, 0, 0, 0.2);
+        transition: 0.3s;
+        cursor: pointer;
+        position: relative;
+    }
+
+    .button-composer:hover {
+        transform: scale(1.1);
+        box-shadow: 0 4px 8px 0 rgba(219, 215, 215, 0.2),
+            0 12px 40px 0 rgba(231, 227, 227, 0.2);
+    }
+
+    @media (max-width: 885px) {
+
+        .one-content h1,
+        .two-content h1 {
+            font-size: 1.3rem;
+        }
+
+        .two-content {
+            width: 92%;
+        }
+
+        .two-content h1 {
+            margin-right: 30px;
+        }
+
+        .one-content p {
+            font-size: 0.8rem;
+        }
+    }
+
+    @media (max-width: 790px) {
+        .two {
+            -webkit-clip-path: polygon(36% 0, 100% 0%, 100% 100%, 0% 320%);
+
+            clip-path: polygon(36% 0, 100% 0%, 100% 100%, 0% 320%);
+        }
+
+        .one-content {
+            width: 75%;
+        }
+
+        .button-composer {
+            width: 200px;
+            font-size: small;
+        }
+
+        .hammer svg {
+            width: 20px;
+        }
+
+        .envelope svg {
+            width: 20px;
+            top: 5px;
+            left: 35px;
+        }
+    }
+
+    @media (max-width: 690px) {
+        .one-content p {
+            font-size: 0.7rem;
+        }
+        .hero-desc-section-content.bg-image-hero-desc h1 {
+            font-size: 38px;
+        }
+    }
+
+    @media (max-width: 545px) {
+        .hero-desc-section-content.bg-image-hero-desc {
+            padding: 20px;
+        }
+        .parent {
+            background: none;
+            flex-direction: column;
+            height: 800px;
+        }
+
+        .one,
+        .two {
+            justify-content: center;
+            display: flex;
+            flex-direction: column;
+
+            width: 100%;
+
+            height: 400px;
+        }
+
+        .one {
+            background: url("https://www.mbtek.com/cdn/shop/files/need-repair-1.webp?v=1712542739");
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            position: static;
+            height: 400px;
+            padding-top: 20px;
+            border-radius: 15px;
+        }
+
+        .two {
+            position: static;
+            background: none;
+            clip-path: none;
+        }
+
+        .one-content {
+            width: 100%;
+            margin: 0;
+        }
+
+        .two-content {
+            width: 100%;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .one-content p {
+            font-size: 0.8rem;
+            position: static;
+            padding-left: 10px;
+            padding-right: 10px;
+            padding-top: 10px;
+        }
+    }
+
+    /* Manual styles */
+    .manualContainer {
+        text-align: center;
+    }
+
+    .manual-link {
+        display: flex;
+        gap: 10px;
+    }
+
+    .manual-link svg {
+        width: 18px;
+        height: auto;
+        color: #fa651d;
+    }
+
+
+</style>
+
+
+<div class="options-detail-product">
+    <div id="features" onclick="changeContent('featureDetails')" class="options active-detail">Features</div>
+    {% comment %} <div id="specs" onclick="changeContent('specsDetails')" class="options ">Specs</div> {% endcomment %}
+    <div id="reviews" onclick="changeContent('reviewsDetails')" class="options ">Reviews/Q&A</div>
+    {% comment %} <div id="manual" onclick="changeContent('manualDetails')" class="options ">Manual</div>  {% endcomment %}
+    {% comment %} <div id="certifications" onclick="changeContent('certificationsDetails')" class="options ">Certifications</div> {% endcomment %} 
+</div>
+
+<div id="featureDetails" class="feature-details content">
+    <div class="container-desc-main-features">
+        <div class="hero-desc-section">
+            <div class="hero-desc-section-content bg-image-hero-desc">
+                <h4>APOLLO Hydro One</h4>
+                <h1>Advanced Precision, Effortless Control</h1>
+                <p>Revolutionize your system with intelligent flow management and one-touch pressurization, ensuring peak American-made efficiency and ultimate climate comfort.</p>
+            </div>
+            
+        </div>
+        <div class="first-main-container">
+            <div class="first-column-main-container">
+                <div class="container-desc-main-features-first">
+                    <div>
+                        <div class="titles">
+                            <h3>New <span class="text-red">Hydro</span></h3>
+                            <h3 class="text-red">Main Features</h3>
+                        </div>
+                        <div class="main-features">
+                            <ul>
+                                <li>
+                                    <svg class="uno roundNumber" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                        fill="currentColor">
+                                        <path
+                                            d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM320 352h-48V144c0-5.906-3.25-11.31-8.453-14.09c-5.172-2.812-11.5-2.5-16.42 .7813l-48 32C191.8 167.6 189.8 177.5 194.7 184.9c4.875 7.344 14.8 9.312 22.19 4.438L240 173.9V352H192c-8.844 0-16 7.156-16 16S183.2 384 192 384h128c8.844 0 16-7.156 16-16S328.8 352 320 352z">
+                                        </path>
+                                    </svg>
+                                    <div>
+                                        <h5>Powerful & Versatile Performance</h5>
+                                        <p>Delivers exceptional flow with up to 20 ft of head and a capacity of 25 GPM, ensuring reliable circulation tailored to the specific requirements of your installation site.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <svg class="dos roundNumber" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                        fill="currentColor">
+                                        <path
+                                            d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM336 352H218.5l87.27-76.5c34.63-30.38 38.64-81.88 9.172-117.2c-14.66-17.56-35.28-28.22-58.08-30c-22.95-2-44.84 5.5-62.02 20.56L177.6 163.9C170.1 169.8 170.3 179.8 176.1 186.5C181.9 193.2 192 193.8 198.7 188l17.27-15.09C226.6 163.6 240.2 159.3 254.4 160.2c14.12 1.125 26.91 7.719 36 18.62c18.27 21.91 15.77 53.81-5.688 72.66l-119.3 104.5c-5.016 4.406-6.781 11.44-4.422 17.66C163.4 379.9 169.3 384 176 384h160c8.844 0 16-7.156 16-16S344.8 352 336 352z">
+                                        </path>
+                                    </svg>
+                                    <div>
+                                        <h5>Certified Safety & Quality</h5>
+                                        <p>Built using premium UL/CSA certified materials to guarantee the highest safety standards, long-term durability, and full compliance with North American regulations.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <svg class="tres roundNumber" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                        fill="currentColor">
+                                        <path
+                                            d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM272 224H251.3l79.16-67.84c5.094-4.375 6.922-11.44 4.594-17.72C332.7 132.2 326.7 128 320 128H176C167.2 128 160 135.2 160 144S167.2 160 176 160h100.8L197.6 227.8C192.5 232.2 190.7 239.3 193 245.6C195.3 251.8 201.3 256 208 256h64C298.5 256 320 277.5 320 304S298.5 352 272 352H217.5c-11.97 0-22.55-7.625-26.33-19c-2.797-8.344-11.8-12.94-20.25-10.12c-8.375 2.812-12.91 11.88-10.12 20.25C168.1 367.6 191.8 384 217.5 384H272c44.11 0 80-35.88 80-80S316.1 224 272 224z">
+                                        </path>
+                                    </svg>
+                                    <div>
+                                        <h5>American-Engineered Design</h5>
+                                        <p>Proudly designed in the USA with a focus on the specific needs of American infrastructure, providing a solution that combines local expertise with heavy-duty performance.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                            <ul>
+                                <li>
+                                    <svg class="roundNumber" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                        fill="currentColor">
+                                        <path
+                                            d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM336 288H320V208C320 199.2 312.8 192 304 192S288 199.2 288 208V288H183.6l55.23-138.1c3.281-8.188-.7187-17.5-8.922-20.78C221.8 125.9 212.4 129.8 209.1 138.1l-64 160C143.2 303 143.8 308.6 146.8 312.1C149.7 317.4 154.7 320 160 320h128v48c0 8.844 7.156 16 16 16s16-7.156 16-16V320h16c8.844 0 16-7.156 16-16S344.8 288 336 288z">
+                                        </path>
+                                    </svg>
+                                    <div>
+                                        <h5>Easy Pressurization</h5>
+                                        <p>Glycol pressurization system allows you to pressurize your system with just the push of a button.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <svg class="cinco roundNumber" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                        fill="currentColor">
+                                        <path
+                                            d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM285.9 233.5L204 223.6L220.4 160H320c8.844 0 16-7.156 16-16S328.8 128 320 128H208C200.7 128 194.3 132.9 192.5 140l-24 93.31C167.4 237.8 168.2 242.6 170.8 246.4C173.4 250.2 177.5 252.7 182.1 253.2l99.86 12C303.6 268 320 286.6 320 308.4C320 332.5 300.5 352 276.4 352H218.4c-12.36 0-23.28-7.875-27.2-19.59C188.4 324 179.3 319.4 170.9 322.3c-8.391 2.812-12.91 11.88-10.11 20.25C169.1 367.3 192.2 384 218.4 384h58.06C318.1 384 352 350.1 352 308.4C352 270.5 323.6 238.3 285.9 233.5z">
+                                        </path>
+                                    </svg>
+                                    <div>
+                                        <h5>Intelligent Control Capabilities</h5>
+                                        <p>Real-time data-driven adjustments ensure optimal water flow and comfort.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <svg class="seis roundNumber" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                        fill="currentColor">
+                                        <path
+                                            d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM265.4 192.1l48.19-36.14c7.062-5.312 8.5-15.34 3.219-22.41C313.7 130.2 308.8 128 304 128c-3.344 0-6.719 1.031-9.594 3.188L204.8 198.4C163.2 229.6 160 277.7 160 288c0 52.94 43.06 96 96 96s96-43.06 96-96C352 238.3 313.9 197.8 265.4 192.1zM256 352c-35.35 0-64-28.65-64-64c0-35.35 28.65-64 64-64s64 28.65 64 64C320 323.3 291.3 352 256 352z">
+                                        </path>
+                                    </svg>
+                                    <div>
+                                        <h5>Energy Efficiency and Savings</h5>
+                                        <p>Optimizes consumption to reduce costs while promoting environmental sustainability.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                            {% comment %} <ul>
+                                <li>
+                                    <svg class="roundNumber" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                        fill="currentColor">
+                                        <path
+                                            d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM336 288H320V208C320 199.2 312.8 192 304 192S288 199.2 288 208V288H183.6l55.23-138.1c3.281-8.188-.7187-17.5-8.922-20.78C221.8 125.9 212.4 129.8 209.1 138.1l-64 160C143.2 303 143.8 308.6 146.8 312.1C149.7 317.4 154.7 320 160 320h128v48c0 8.844 7.156 16 16 16s16-7.156 16-16V320h16c8.844 0 16-7.156 16-16S344.8 288 336 288z">
+                                        </path>
+                                    </svg>
+                                    <div>
+                                        <h5>Robust Construction</h5>
+                                        <p>Built for longevity with high-quality components and includes 1" NPT stainless steel flange unions for secure connections.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <svg class="cinco roundNumber" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                        fill="currentColor">
+                                        <path
+                                            d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM285.9 233.5L204 223.6L220.4 160H320c8.844 0 16-7.156 16-16S328.8 128 320 128H208C200.7 128 194.3 132.9 192.5 140l-24 93.31C167.4 237.8 168.2 242.6 170.8 246.4C173.4 250.2 177.5 252.7 182.1 253.2l99.86 12C303.6 268 320 286.6 320 308.4C320 332.5 300.5 352 276.4 352H218.4c-12.36 0-23.28-7.875-27.2-19.59C188.4 324 179.3 319.4 170.9 322.3c-8.391 2.812-12.91 11.88-10.11 20.25C169.1 367.3 192.2 384 218.4 384h58.06C318.1 384 352 350.1 352 308.4C352 270.5 323.6 238.3 285.9 233.5z">
+                                        </path>
+                                    </svg>
+                                    <div>
+                                        <h5>External PWM Control</h5>
+                                        <p>Supports external pulse width modulation (PWM) signals, allowing the pump to be controlled by external heating or cooling controllers.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <svg class="seis roundNumber" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"
+                                        fill="currentColor">
+                                        <path
+                                            d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 480c-123.5 0-224-100.5-224-224s100.5-224 224-224s224 100.5 224 224S379.5 480 256 480zM265.4 192.1l48.19-36.14c7.062-5.312 8.5-15.34 3.219-22.41C313.7 130.2 308.8 128 304 128c-3.344 0-6.719 1.031-9.594 3.188L204.8 198.4C163.2 229.6 160 277.7 160 288c0 52.94 43.06 96 96 96s96-43.06 96-96C352 238.3 313.9 197.8 265.4 192.1zM256 352c-35.35 0-64-28.65-64-64c0-35.35 28.65-64 64-64s64 28.65 64 64C320 323.3 291.3 352 256 352z">
+                                        </path>
+                                    </svg>
+                                    <div>
+                                        <h5>Compact & Easy Installation</h5>
+                                        <p>Designed with a small footprint and plug-and-play simplicity, making it ideal for tight spaces in boilers or HVAC systems.</p>
+                                    </div>
+                                </li>
+                            </ul> {% endcomment %}
+                        </div>
+                    </div>
+                    <div class="second-column-main-container">
+                            <div style="text-align: right; text-align: end; padding-right: 1rem">
+                            <div class="made-in-badge mi-usa">
+                                <div class="usa-image">
+                                <img width="100" height="100"
+                                    src="https://cdn.shopify.com/s/files/1/2939/8336/files/pngwing.com.png?v=1743783177"
+                                    alt=""
+                                />
+                                </div>
+                                <div class="usa-text">
+                                Leakproofing parts + pipe sealing parts<br />
+                                <span class="usa">Made in Texas, USA</span>
+                                </div>
+                            </div>
+                            </div>
+                        <img src="https://cdn.shopify.com/s/files/1/2939/8336/files/left-side-hydro-one-covered.png?v=1768414166" alt="" width="1000"
+                        height="auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="second-container-main-features">
+            <div class="second-main-features-cards">
+                <div class="container-desc-img">
+                    <img width="1000" height="auto"
+                        src="https://cdn.shopify.com/s/files/1/2939/8336/files/Artboard_1-1_c747b557-1663-4463-8ba3-d3776a5b7f79.png?v=1768413756" alt="">
+                    
+                </div>
+                <div class="flip grid-a">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="front-container">
+                                <h2>Intelligent Flow Control</h2>
+                                <svg width="45px" height="45px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g id="style=stroke"> <g id="setting"> <path id="vector (Stroke)" fill-rule="evenodd" clip-rule="evenodd" d="M12 9.75C10.7574 9.75 9.75 10.7574 9.75 12C9.75 13.2426 10.7574 14.25 12 14.25C13.2426 14.25 14.25 13.2426 14.25 12C14.25 10.7574 13.2426 9.75 12 9.75ZM8.25 12C8.25 9.92893 9.92893 8.25 12 8.25C14.0711 8.25 15.75 9.92893 15.75 12C15.75 14.0711 14.0711 15.75 12 15.75C9.92893 15.75 8.25 14.0711 8.25 12Z" fill="#000000"></path> <path id="vector (Stroke)_2" fill-rule="evenodd" clip-rule="evenodd" d="M9.60347 3.77018C9.3358 3.32423 8.77209 3.18551 8.35347 3.43457L8.34256 3.44105L6.61251 4.43096C6.06514 4.74375 5.8763 5.45289 6.1894 5.9948L5.54 6.37001L6.18888 5.99391C6.72395 6.91704 6.86779 7.92882 6.38982 8.75823C5.91192 9.58753 4.96479 9.97001 3.9 9.97001C3.26678 9.97001 2.75 10.4917 2.75 11.12V12.88C2.75 13.5084 3.26678 14.03 3.9 14.03C4.96479 14.03 5.91192 14.4125 6.38982 15.2418C6.86773 16.0711 6.72398 17.0827 6.18909 18.0058C5.87642 18.5476 6.06491 19.2561 6.6121 19.5688L8.35352 20.5654C8.77214 20.8144 9.33577 20.6758 9.60345 20.2299L9.71093 20.0442C10.2458 19.1214 11.052 18.4925 12.0087 18.4925C12.9662 18.4925 13.77 19.1219 14.3 20.0458C14.3002 20.0462 14.3004 20.0466 14.3007 20.047L14.4065 20.2298C14.6742 20.6758 15.2379 20.8145 15.6565 20.5655L15.6674 20.559L17.3975 19.5691C17.9434 19.2571 18.1351 18.5578 17.8198 18.0038C17.2858 17.0813 17.1426 16.0705 17.6202 15.2418C18.0981 14.4125 19.0452 14.03 20.11 14.03C20.7432 14.03 21.26 13.5084 21.26 12.88V11.12C21.26 10.4868 20.7384 9.97001 20.11 9.97001C19.0452 9.97001 18.0981 9.58753 17.6202 8.75824C17.1423 7.92899 17.286 6.91744 17.8208 5.99445C18.1336 5.45258 17.9451 4.74391 17.3979 4.43119L15.6565 3.43466C15.2379 3.1856 14.6742 3.32423 14.4065 3.77019L14.2991 3.95579C13.7642 4.8786 12.958 5.50751 12.0012 5.50751C11.0439 5.50751 10.2402 4.87825 9.71021 3.95455C9.70992 3.95403 9.70962 3.95352 9.70933 3.95301L9.60347 3.77018ZM7.59248 2.14193C8.75191 1.45656 10.2226 1.87704 10.8946 3.00654L10.8991 3.01421L11.0091 3.20423L11.0107 3.20701C11.3807 3.85247 11.7666 4.00751 12.0012 4.00751C12.237 4.00751 12.6259 3.85115 13.0009 3.20423C13.001 3.20412 13.0009 3.20434 13.0009 3.20423L13.1154 3.00651C13.7874 1.877 15.2581 1.45656 16.4175 2.14193L18.1421 3.12883C19.4147 3.85604 19.8463 5.48713 19.1194 6.74522L19.1189 6.74611C18.7439 7.39298 18.8028 7.8062 18.9198 8.00929C19.0369 8.21249 19.3648 8.47001 20.11 8.47001C21.5616 8.47001 22.76 9.65323 22.76 11.12V12.88C22.76 14.3317 21.5768 15.53 20.11 15.53C19.3648 15.53 19.0369 15.7875 18.9198 15.9907C18.8028 16.1938 18.7439 16.607 19.1189 17.2539L19.1212 17.2579C19.8444 18.5235 19.4157 20.1431 18.1425 20.871C18.1424 20.871 18.1426 20.8709 18.1425 20.871L16.4174 21.8581C15.258 22.5434 13.7874 22.123 13.1154 20.9935L13.1109 20.9858L13.0009 20.7958L12.9993 20.793C12.6293 20.1476 12.2434 19.9925 12.0087 19.9925C11.773 19.9925 11.3841 20.1489 11.0091 20.7958C11.009 20.7959 11.0091 20.7957 11.0091 20.7958L10.8946 20.9935C10.2226 22.123 8.75199 22.5434 7.59257 21.8581L5.8679 20.8712C5.86776 20.8711 5.86803 20.8713 5.8679 20.8712C4.59558 20.1439 4.16378 18.5128 4.8906 17.2548L4.89112 17.2539C5.26605 16.607 5.20721 16.1938 5.09018 15.9907C4.97308 15.7875 4.64521 15.53 3.9 15.53C2.43322 15.53 1.25 14.3317 1.25 12.88V11.12C1.25 9.66837 2.43322 8.47001 3.9 8.47001C4.64521 8.47001 4.97308 8.21249 5.09018 8.00929C5.20721 7.8062 5.26605 7.39298 4.89112 6.74611L4.8906 6.74522C4.16378 5.48726 4.59518 3.85639 5.86749 3.12906L7.59248 2.14193Z" fill="#000000"></path> </g> </g> </g></svg>
+                            </div>
+                            <div class="flip-icon-front">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+                                viewBox="-1.5 0 24 24">
+                                <path
+                                    d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="flip-card-back">
+                            <p class="gridP">Real-time data-driven technology automatically adjusts water flow to ensure peak performance and consistent home comfort.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip grid-b">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="front-container">
+                                <h2>One-Touch Pressurization</h2>
+                                <svg width="45px" height="45px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M20.6933 17.3294C21.0506 15.9959 21.0964 14.5982 20.8271 13.2442C20.5577 11.8902 19.9806 10.6164 19.1402 9.52115C18.2998 8.42593 17.2187 7.53872 15.9806 6.92815C14.7425 6.31757 13.3805 6 12 6C10.6195 6 9.25752 6.31757 8.0194 6.92815C6.78128 7.53872 5.70021 8.42593 4.85982 9.52115C4.01943 10.6164 3.44225 11.8902 3.17293 13.2442C2.90361 14.5982 2.94937 15.9959 3.30667 17.3294" stroke="#000" stroke-width="2" stroke-linecap="round"></path> <path d="M12.7657 15.5823C13.2532 16.2916 12.9104 17.3738 12 17.9994C11.0897 18.625 9.95652 18.5571 9.46906 17.8477C8.94955 17.0917 7.15616 12.8409 6.06713 10.2114C5.86203 9.71621 6.4677 9.3 6.85648 9.669C8.92077 11.6283 12.2462 14.8263 12.7657 15.5823Z" stroke="#000" stroke-width="2"></path> <path d="M12 6V8" stroke="#000" stroke-width="2" stroke-linecap="round"></path> <path d="M5.63599 8.63574L7.0502 10.05" stroke="#000" stroke-width="2" stroke-linecap="round"></path> <path d="M18.364 8.63574L16.9498 10.05" stroke="#000" stroke-width="2" stroke-linecap="round"></path> <path d="M20.6934 17.3291L18.7615 16.8115" stroke="#000" stroke-width="2" stroke-linecap="round"></path> <path d="M3.30664 17.3291L5.23849 16.8115" stroke="#000" stroke-width="2" stroke-linecap="round"></path> </g></svg>
+                            </div>
+                            <div class="flip-icon-front">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+                                viewBox="-1.5 0 24 24">
+                                <path
+                                    d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="flip-card-back">
+                            <p class="gridP">Simplify maintenance with an integrated glycol system that allows you to pressurize the unit with a single button press.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip grid-d">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="front-container">
+                                <h2>Total System Protection</h2>
+                                <svg width="45" height="45" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M9 12L11 14L15 9.99999M20 12C20 16.4611 14.54 19.6937 12.6414 20.683C12.4361 20.79 12.3334 20.8435 12.191 20.8712C12.08 20.8928 11.92 20.8928 11.809 20.8712C11.6666 20.8435 11.5639 20.79 11.3586 20.683C9.45996 19.6937 4 16.4611 4 12V8.21759C4 7.41808 4 7.01833 4.13076 6.6747C4.24627 6.37113 4.43398 6.10027 4.67766 5.88552C4.9535 5.64243 5.3278 5.50207 6.0764 5.22134L11.4382 3.21067C11.6461 3.13271 11.75 3.09373 11.857 3.07827C11.9518 3.06457 12.0482 3.06457 12.143 3.07827C12.25 3.09373 12.3539 3.13271 12.5618 3.21067L17.9236 5.22134C18.6722 5.50207 19.0465 5.64243 19.3223 5.88552C19.566 6.10027 19.7537 6.37113 19.8692 6.6747C20 7.01833 20 7.41808 20 8.21759V12Z" stroke="#000000" stroke-width="1.6799999999999997" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+                            </div>
+                            <div class="flip-icon-front">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+                                viewBox="-1.5 0 24 24">
+                                <path
+                                    d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="flip-card-back">
+                            <p class="gridP">An advanced bypass valve and UL/CSA materials safeguard your system against pressure spikes and mechanical wear.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip grid-e">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="front-container">
+                                <h2>High-Efficiency Engineering</h2>
+                                <svg fill="#000000" height="45px" width="45px" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 305.954 305.954" xml:space="preserve"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M256.538,103.561C256.538,46.366,210.177,0,152.976,0C95.787,0,49.416,46.366,49.416,103.561 c0,42.953,26.157,96.479,63.401,120.476c-5.295,0.165-9.565,4.46-9.565,9.804c0,3.575,1.901,6.704,4.747,8.434 c1.092,0.664,1.092,2.195,0,2.859c-2.845,1.73-4.747,4.859-4.747,8.434c0,3.584,1.911,6.719,4.77,8.445 c1.09,0.658,1.094,2.187,0.009,2.852c-3.076,1.886-5.058,5.417-4.747,9.33c0.416,5.239,5.034,9.156,10.29,9.156h16.421 c0.23,12,10.411,22.603,22.973,22.603c12.58,0,22.752-10.603,22.98-22.603h16.478c4.723,0,9.006-3.156,10.032-7.766 c0.979-4.397-1.091-8.57-4.496-10.712c-1.012-0.637-1.055-2.13-0.038-2.759c2.852-1.767,4.778-4.954,4.778-8.52 c0-3.56-1.919-6.739-4.763-8.506c-1.001-0.622-1.001-2.119,0.001-2.74c2.844-1.765,4.762-4.94,4.762-8.5 c0-5.344-4.27-9.642-9.564-9.807C230.391,200.043,256.538,146.513,256.538,103.561z M152.171,216.91 c-0.401-11.844-2.507-18.704,3.692-35.134c2.654-7.032,12.909-19.107,7.064-68.754c-0.073-0.625,0.319-1.21,0.926-1.379 c0.607-0.169,1.246,0.129,1.507,0.702c11.438,25.212,11.268,51.989,10.141,61.136c22.186-10.779,32.666-35.558,22.544-62.769 c-8.248-22.215-45.363-46.475-62.833-56.911c-1.027-0.613-2.332-0.492-3.229,0.299s-1.181,2.072-0.699,3.167 c5.048,11.475,9.286,33.849-10.963,64.547c-12.918,22.788,2.469,47.8,23.888,54.751c-6.255,14.355-5.829,25.67-2.398,38.862 c-38.757-9.605-72.667-66.646-72.667-111.867c0-46.227,37.613-83.834,83.833-83.834c46.223,0,83.835,37.607,83.835,83.834 C236.811,153.053,195.922,217.769,152.171,216.91z"></path> </g></svg>
+                            </div>
+                            <div class="flip-icon-front">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="#D3D3D3" width="35px" height="35px"
+                                viewBox="-1.5 0 24 24">
+                                <path
+                                    d="m7.5 21 2.999-3v1.5c4.143 0 7.501-3.359 7.501-7.502 0-2.074-.842-3.952-2.202-5.309l2.114-2.124c1.908 1.901 3.088 4.531 3.088 7.437 0 5.798-4.7 10.498-10.498 10.498-.001 0-.001 0-.002 0v1.5zm-7.5-9c.007-5.796 4.704-10.493 10.499-10.5h.001v-1.5l3 3-3 3v-1.5s-.001 0-.002 0c-4.143 0-7.502 3.359-7.502 7.502 0 2.074.842 3.952 2.203 5.31l-2.112 2.124c-1.907-1.89-3.088-4.511-3.088-7.407 0-.01 0-.02 0-.03v.002z" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="flip-card-back">
+                            <p class="gridP">Engineered in the USA with a 25gpm high-efficiency pump to maximize energy savings while reducing environmental impact.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </div>
+
+    <section style="margin: 2.5rem auto">
+        <div style="font-family: Nunito Sans">
+            <h1
+            style="color: black; font-size: 37px; font-weight: 700; margin-bottom: 0"
+            >
+            Introducing the new Apollo Hydro Smart Station
+            </h1>
+            <h2 class="orange-title">
+            The perfect fit for all Apollo series products!
+            </h2>
+        </div>
+
+        <div class="hss-integrations">
+            <div class="hss-integrations__item">
+            <p>
+                <b>Air-to-Water Heat Pump</b>
+                Supplies heating and hot water needs when linked to the Hydro Smart
+                Station.
+            </p>
+            <div
+                style="
+                background-image: url('https://cdn.shopify.com/s/files/1/2939/8336/files/Artboard_2_b8b63e8c-785c-4ed5-8652-3dbbe21f687f.png?v=1768413755');
+                "
+                class="img"
+            ></div>
+            </div>
+
+            <div class="hss-integrations__item">
+            <p>
+                <b>Zone Valve Control Box</b>
+                Distributes hot/cold water to different zones in your home with the
+                Hydro Smart Station for customized comfort.
+            </p>
+            <div
+                style="
+                background-image: url('https://cdn.shopify.com/s/files/1/2939/8336/files/Artboard_3_cd806450-d145-46d9-9f57-228682b547b0.png?v=1768413754');
+                "
+                class="img"
+            ></div>
+            </div>
+
+            <div class="hss-integrations__final-container">
+            <div class="hss-integrations__item">
+                <p>
+                    <b>Pex Manifold</b>
+                    Central hub for efficient water distribution throughout the system when
+                    integrated with the Hydro Smart Station.
+                </p>
+                <div
+                style="
+                background-image: url('https://cdn.shopify.com/s/files/1/2939/8336/files/Artboard_4_030513a2-de52-44c0-bbe1-1cce0690830b.png?v=1768413754');
+                "
+                class="img"
+                ></div>
+            </div>
+
+            <div class="hss-integrations__item">
+                <p>
+                <b>Fan Coil Units (FCUs)</b>
+                Facilitates efficient heat/cold transfer between water and air when
+                combined with the Hydro Smart Station
+                </p>
+                <div
+                style="
+                    background-image: url('https://cdn.shopify.com/s/files/1/2939/8336/files/Artboard_5_767f7848-bc62-4a52-a2b8-af8499fb58af.png?v=1768413756');
+                "
+                class="img"
+                ></div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+
+        {% comment %} Customer videos reviews {% endcomment %}
+        {% comment %} <div class="container-video">
+            <h1 class="titleSlider-video">Customer video reviews</h1>
+            <div class="wrapper-video">
+                <svg id="left-video" width="24px" height="24px" viewBox="0 0 24 24" stroke-width="1.5" fill="none"
+                    xmlns="http://www.w3.org/2000/svg" color="#000000" class="arrow-left">
+                    <path d="M11 6L5 12L11 18" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                    <path d="M19 6L13 12L19 18" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                </svg>
+                <div class="carousel-video">
+                    <iframe class="image-item" id="ecom-elements__popup-video-ecom-65hwy0rrzw8" frameborder="0"
+                        allowfullscreen=""
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        loading="lazy"
+                        data-src="https://www.youtube.com/embed/aXFVf1rguLo?si=90S5WadX4Le9ShQp?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=avICywxA5Ws&amp;autoplay=0&amp;loop=0"
+                        src="https://www.youtube.com/embed/avICywxA5Ws?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=avICywxA5Ws&amp;autoplay=0&amp;loop=0"></iframe>
+                    {<iframe id="ecom-elements__popup-video-ecom-2ia8gqao60x" frameborder="0" allowfullscreen=""
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        class="image-item" loading="lazy"
+                        data-src="https://www.youtube.com/embed/ELsYjO7KzH8?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=ELsYjO7KzH8&amp;autoplay=0&amp;loop=0"
+                        src="https://www.youtube.com/embed/ELsYjO7KzH8?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=ELsYjO7KzH8&amp;autoplay=0&amp;loop=0"></iframe>
+                    <iframe id="ecom-elements__popup-video-ecom-urjj52c4gbo" frameborder="0" allowfullscreen=""
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        class="image-item" loading="lazy"
+                        data-src="https://www.youtube.com/embed/1BNCRVlReyE?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=1BNCRVlReyE&amp;autoplay=0&amp;loop=0"
+                        src="https://www.youtube.com/embed/1BNCRVlReyE?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=1BNCRVlReyE&amp;autoplay=0&amp;loop=0"></iframe>
+                    <iframe id="ecom-elements__popup-video-ecom-qk5opyznt3m" frameborder="0" allowfullscreen=""
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        class="image-item" loading="lazy"
+                        data-src="https://www.youtube.com/embed/hs89g6QcDCM?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=hs89g6QcDCM&amp;autoplay=0&amp;loop=0"
+                        src="https://www.youtube.com/embed/hs89g6QcDCM?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=hs89g6QcDCM&amp;autoplay=0&amp;loop=0"></iframe>
+                    <iframe id="ecom-elements__popup-video-ecom-gcye7a6c6th" frameborder="0" allowfullscreen=""
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        class="image-item" loading="lazy"
+                        data-src="https://www.youtube.com/embed/eTY8w8yTCqg?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=eTY8w8yTCqg&amp;autoplay=0&amp;loop=0"
+                        src="https://www.youtube.com/embed/eTY8w8yTCqg?version=3?&amp;controls=1&amp;mute=0&amp;showinfo=0&amp;iv_load_policy=3&amp;playlist=eTY8w8yTCqg&amp;autoplay=0&amp;loop=0"></iframe> 
+                        <div class="youtube-style-box">
+                            <a href="https://www.youtube.com/@mbtekofficial" target="_blank" class="play-button">View more
+                                videos on our <img width="auto" height="auto" src="https://www.gstatic.com/youtube/img/branding/youtubelogo/svg/youtubelogo.svg" alt="YouTube Logo" class="youtube-logo"></a>
+                        </div>
+                </div>
+                <svg id="right-video" width="24px" height="24px" viewBox="0 0 24 24" stroke-width="1.5" fill="none"
+                    xmlns="http://www.w3.org/2000/svg" color="#000000" class="arrow-right">
+                    <path d="M13 6L19 12L13 18" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                    <path d="M5 6L11 12L5 18" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                </svg>
+            </div>
+        </div> {% endcomment %}
+        <script>
+            const carouselVideo = document.querySelector(".carousel-video"),
+                firstVideo = carouselVideo.querySelectorAll("iframe")[0],
+                arrowVideoIcons = document.querySelectorAll(".wrapper-video svg");
+    
+            let isDragVideoStart = false,
+                isDraggingVideo = false,
+                prevPageVideoX,
+                prevScrollLeftVideo,
+                positionVideoDiff;
+            const showHideVideoIcons = () => {
+                // showing and hiding prev/next icon according to carouselVideo scroll left value
+                let scrollVideoWidth =
+                    carouselVideo.scrollWidth - carouselVideo.clientWidth; // getting max scrollable width
+                arrowVideoIcons[0].style.display =
+                    carouselVideo.scrollLeft == 0 ? "none" : "block";
+                arrowVideoIcons[1].style.display =
+                    carouselVideo.scrollLeft == scrollVideoWidth ? "none" : "block";
+            };
+            arrowVideoIcons.forEach((icon) => {
+                icon.addEventListener("click", () => {
+                    let firstVideoWidth = firstVideo.clientWidth +
+                        14; // getting first img width & adding 14 margin value
+                    // if clicked icon is left, reduce width value from the carouselVideo scroll left else add to it
+                    carouselVideo.scrollLeft +=
+                        icon.id == "left-video" ? -firstVideoWidth : firstVideoWidth;
+                    setTimeout(() => showHideVideoIcons(), 60); // calling showHideVideoIcons after 60ms
+                });
+            });
+            const autoVideoSlide = () => {
+                // if there is no image left to scroll then return from here
+                if (
+                    carouselVideo.scrollLeft -
+                    (carouselVideo.scrollVideoWidth - carouselVideo.clientWidth) >
+                    -1 ||
+                    carouselVideo.scrollLeft <= 0
+                )
+                    return;
+                positionVideoDiff = Math.abs(positionVideoDiff); // making positionVideoDiff value to positive
+                let firstVideoWidth = firstVideo.clientWidth + 14;
+                // getting difference value that needs to add or reduce from carouselVideo left to take middle img center
+                let valVideoDiff = firstVideoWidth - positionVideoDiff;
+                if (carouselVideo.scrollLeft > prevScrollLeftVideo) {
+                    // if user is scrolling to the right
+                    return (carouselVideo.scrollLeft +=
+                        positionVideoDiff > firstVideoWidth / 3 ?
+                        valVideoDiff :
+                        -positionVideoDiff);
+                }
+                // if user is scrolling to the left
+                carouselVideo.scrollLeft -=
+                    positionVideoDiff > firstVideoWidth / 3 ? valVideoDiff : -positionVideoDiff;
+            };
+            const dragVideoStart = (e) => {
+                // updatating global variables value on mouse down event
+                isDragVideoStart = true;
+                prevPageVideoX = e.pageX || e.touches[0].pageX;
+                prevScrollLeftVideo = carouselVideo.scrollLeft;
+            };
+            const draggingVideo = (e) => {
+                // scrolling images/carouselVideo to left according to mouse pointer
+                if (!isDragVideoStart) return;
+                e.preventDefault();
+                isDraggingVideo = true;
+                carouselVideo.classList.add("dragging-video");
+                positionVideoDiff = (e.pageX || e.touches[0].pageX) - prevPageVideoX;
+                carouselVideo.scrollLeft = prevScrollLeftVideo - positionVideoDiff;
+                showHideVideoIcons();
+            };
+            const dragVideoStop = () => {
+                isDragVideoStart = false;
+                carouselVideo.classList.remove("dragging-video");
+                if (!isDraggingVideo) return;
+                isDraggingVideo = false;
+                autoVideoSlide();
+            };
+            carouselVideo.addEventListener("mousedown", dragVideoStart);
+            carouselVideo.addEventListener("touchstart", dragVideoStart);
+            document.addEventListener("mousemove", draggingVideo);
+            carouselVideo.addEventListener("touchmove", draggingVideo);
+            document.addEventListener("mouseup", dragVideoStop);
+            carouselVideo.addEventListener("touchend", dragVideoStop);
+        </script>
+
+    {% comment %} Testimonials slider {% endcomment %}
+
+
+    <div class="splide splideTestimonials">
+        <div class="splide__track">
+            <ul class="splide__list">
+                <li class="splide__slide">
+                    <div class="splide__slide__container">
+                        <div class="slide__content">
+
+                            <div class="testimonial">
+                                <div class="description">
+                                    I've been using the Heat Pump Station for over a year now, and I am happier with my
+                                    purchase. With this, I got my whole system up and running in no time.
+                                    <div class="stars">
+                                        ★★★★★
+                                    </div>
+                                </div>
+                                <div class="pic">
+                                    <img width="auto" height="auto" src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+                                        alt="">
+                                </div>
+                                <h3 class="name">Raquel,</h3>
+                                <span class="post">A Happy Customer</span>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="splide__slide">
+                    <div class="splide__slide__container">
+                        <div class="slide__content">
+
+                            <div class="testimonial">
+                                <div class="description">
+                                    Plumbing in unit nice and clean. Nice quality parts.
+                                    Makes it very simple to hook up [the] unit.
+                                    Would recommend it for new or retrofit installs.
+                                    <div class="stars">
+                                        ★★★★★
+                                    </div>
+                                </div>
+                                <div class="pic">
+                                    <img width="auto" height="auto" src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+                                        alt="">
+                                </div>
+                                <h3 class="name">J.H.,</h3>
+                                <span class="post">A Happy Customer</span>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="splide__slide">
+                    <div class="splide__slide__container">
+                        <div class="slide__content">
+
+                            <div class="testimonial">
+                                <div class="description">
+                                    I am extremely happy with this all in one solution (...). The components are well placed
+                                    and of good quality.
+                                    The station looks good and really cleans up the plumbing installation.
+                                    <div class="stars">
+                                        ★★★★★
+                                    </div>
+                                </div>
+                                <div class="pic">
+                                    <img width="auto" height="auto" src="https://cdn.shopify.com/s/files/1/2939/8336/files/mingcute--user-1-fill.svg?v=1714646831"
+                                        alt="">
+                                </div>
+                                <h3 class="name">Scott,</h3>
+                                <span class="post">A Happy Customer</span>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+
+    <script defer src="https://cdn.jsdelivr.net/npm/@splidejs/splide@2.4.21/dist/js/splide.min.js"></script> 
+
+    <script defer>
+        document.addEventListener("DOMContentLoaded", function () {
+            new Splide('.splideTestimonials', {
+                type: 'loop',
+                perPage: 3,
+                breakpoints: {
+                    1024: {
+                        perPage: 3,
+
+                    },
+                    767: {
+                        perPage: 2,
+
+                    },
+                    640: {
+                        perPage: 1,
+
+                    },
+                },
+                updateOnMove: true,
+            }).mount();
+        })
+    </script>
+
+    {% comment %} Frequently ask questions {% endcomment %}
+
+    <div class="faq-container" style="max-width: 1024px;width:100%;margin:1rem auto;">
+        <h1>Frequently asked questions</h1>
+        <section class="accordion">
+            <div class="tab">
+                <input type="checkbox" name="accordion-1" id="cb1" />
+                <label for="cb1" class="tab__label">General</label>
+                <div class="tab__content">
+                    <h1>Where can I find a dealer?</h1>
+                    <p>
+                        You can speak directly with one of our sales agents via
+                        <a target="_blank" rel="nofollow" href="tel:1-888-301-0737">phone</a>, <a
+                            href="mailto:info@mbtek.com">email</a> or
+                        <a href="sms:1-888-301-0737">text message</a> for more
+                        information.
+                    </p>
+                    <h1>Who will install my heat pump?</h1>
+                    <p>
+                        Mbtek does not complete the installation. Any HVAC professional
+                        will be able to install your purchase. If you require assistance
+                        finding one, we are here to help.
+                    </p>
+                    <a href="https://www.google.com/maps/d/u/0/viewer?mid=11w8982kwIXNLi-L2iOEByzbrGD_e8Ug&ll=52.16598223525943%2C-106.38064930000004&z=3"
+                        target="_blank">
+                        <div class="find-installer-link">Find Installer</div>
+                    </a>
+                    <h1>Where can I find parts?</h1>
+                    <p>
+                        <a href="/collections/heatpump-spare-parts" target="_blank">Here</a>
+                        We have spare parts ready to ship the following business day.
+                    </p>
+                </div>
+            </div>
+            <div class="tab">
+                <input type="checkbox" name="accordion-1" id="cb2" />
+                <label for="cb2" class="tab__label">Payment and Shipping</label>
+                <div class="tab__content">
+                    <h1>When will I receive my unit?</h1>
+                    <p>
+                        As soon as the unit is in stock, we will book the shipment
+                        following business day. The availability (or ETA) of a specific
+                        unit is mentioned on the top of each product page. Depending on
+                        your location, delivery can take anywhere from 3 to 12 days
+                    </p>
+                    <h1>
+                        Do I have to pay customs fees if my unit is coming from another
+                        country?
+                    </h1>
+                    <p>No. We take responsibility for these charges.</p>
+                    <h1>Are your products shipped in the U.S. or Canada?</h1>
+                    <p>
+                        It varies for each product. However, we have warehouses in
+                        Pennsylvania (U.S.), Alberta (CAN), and Quebec (CAN).
+                    </p>
+                </div>
+            </div>
+            <div class="tab">
+                <input type="checkbox" name="accordion-1" id="cb3" />
+                <label for="cb3" class="tab__label" id="last-tab">Warranty</label>
+                <div class="tab__content">
+                    <h1 class="border-h1">What is the product warranty?</h1>
+                    <p>The compressor includes a 5-year warranty.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    {% comment %} Find a installer section {% endcomment %}
+
+    <div class="parent">
+        <div class="one">
+            <div class="one-content">
+                <h1>Need an installer?</h1>
+                <h1>We made it easy for you.</h1>
+                <button id="find-installer" class="button-composer">
+                    Find an installer
+                    <div class="hammer">
+                        <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1"
+                            id="_x32_" width="25px" height="25px" viewBox="0 0 512 512" xml:space="preserve">
+                            <g>
+                                <path class="st0" style="fill: white"
+                                    d="M46.162,507.995c2.594,2.594,6.141,4.047,9.813,4s7.172-1.563,9.719-4.219l257.922-264.093l-45.969-45.969   L12.99,455.073c-2.656,2.531-4.188,6.047-4.219,9.719c-0.047,3.672,1.391,7.219,4,9.813L46.162,507.995z" />
+                                <path class="st0" style="fill: white"
+                                    d="M493.412,332.074c13.469-34.469,20.063-127.641-27.859-175.563c-25.438-25.438-75.844-75.828-75.844-75.828   c-13.234-13.25-26.359-0.953-36.141-10.734s0-25.422-8.813-34.219L312.475,3.449c-4.594-4.594-12.047-4.594-16.625,0   l-44.984,44.969c-4.594,4.594-4.609,12.047,0,16.641l32.281,32.281c8.797,8.813,24.438-0.984,34.219,8.797   c13.219,13.203,10.969,27.609,2.656,35.906l-16.625,16.641l-4.734,18l45.984,45.969l17.438-5.297   c14.672-14.672,31.656-16.75,40.844-7.563c57.719,59.203,58.953,103.953,67.75,125.953   C476.287,349.777,490.24,345.511,493.412,332.074z M402.834,209.699C402.771,209.621,402.74,209.589,402.834,209.699   L402.834,209.699z" />
+                            </g>
+                        </svg>
+                    </div>
+                </button>
+                <p>
+                    Please note that listed installers are independent contractors and
+                    not employees of MBTek.<br />
+                    They are skilled professionals familiar with our products and
+                    capable of efficient installation.
+                </p>
+            </div>
+        </div>
+        <div class="two">
+            <div class="two-content">
+                <h1>Any Questions?</h1>
+                <h1>Reach out to us</h1>
+                <button id="contact-boiler" class="button-composer">
+                    Contact Us
+                    <div class="envelope">
+                        <svg version="1.1" id="lni_lni-envelope" xmlns="http://www.w3.org/2000/svg"
+                            xmlns:xlink="http://www.w3.org/1999/xlink" width="25px" height="25px" viewBox="0 0 64 64"
+                            xml:space="preserve" fill="#fff">
+                            <path
+                                d="M57,10.9H7c-3.2,0-5.8,2.6-5.8,5.8v30.7c0,3.2,2.6,5.8,5.8,5.8h50c3.2,0,5.8-2.6,5.8-5.8V16.7C62.8,13.5,60.2,10.9,57,10.9z M57,14.4c0.5,0,0.9,0.1,1.3,0.4L33.4,29.9c-0.9,0.5-1.9,0.5-2.8,0L5.7,14.8c0.4-0.2,0.8-0.4,1.3-0.4H57z M57,49.6H7c-1.2,0-2.3-1-2.3-2.3v-29l24,14.6c1,0.6,2.1,0.9,3.2,0.9c1.1,0,2.2-0.3,3.2-0.9l24-14.6v29C59.3,48.6,58.2,49.6,57,49.6z">
+                            </path>
+                        </svg>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const buttonComposer = document.getElementById("contact-boiler");
+        const findInstaller = document.getElementById("find-installer");
+
+        buttonComposer.addEventListener("click", (event) => {
+            event.preventDefault();
+            window.open("https://www.mbtek.com/pages/contact", "_blank");
+        });
+        findInstaller.addEventListener("click", (event) => {
+            event.preventDefault();
+            window.open(
+                "https://www.google.com/maps/d/u/0/viewer?mid=11w8982kwIXNLi-L2iOEByzbrGD_e8Ug&ll=52.16598223525943%2C-106.38064930000004&z=3",
+                "_blank"
+            );
+        });
+    </script>
+
+</div>
+
+<div id="specsDetails" class="specs-details content">
+    <h2>Technical <span>Specifications</span></h2>
+{% comment %} 
+        <div class="tableContainer">
+        <div class="images-3ton">
+          <div class="image-container">
+            <div class="table-aligner">
+              <img width="1000" height="auto" alt="" src="https://cdn.shopify.com/s/files/1/2939/8336/files/MotorizedMixingValve_2_measurement_image.png?v=1756143894" >
+              <table class="tablita-table">
+                <tr class="filaTitulo">
+                  <td>G</td>
+                  <td>G 3/4"</td>
+                  <td>G 1"</td>
+                  <td>G 1 1/4"</td>
+                  <td>G 1 1/5"</td>
+                  <td>G 2"</td>
+                </tr>
+                <tr>
+                  <td>H</td>
+                  <td>5.51"</td>
+                  <td>5.67"</td>
+                  <td>5.87"</td>
+                  <td>6.06"</td>
+                  <td>6.26"</td>
+                </tr>
+                <tr>
+                  <td>H1</td>
+                  <td>1.69"</td>
+                  <td>1.85"</td>
+                  <td>2.05"</td>
+                  <td>2.24"</td>
+                  <td>2.44"</td>
+                </tr>
+                <tr>
+                  <td>L</td>
+                  <td>2.68"</td>
+                  <td>3.50"</td>
+                  <td>4.04"</td>
+                  <td>4.45"</td>
+                  <td>5.00"</td>
+                </tr>
+                <tr>
+                  <td>S</td>
+                  <td>1.26"</td>
+                  <td>1.54"</td>
+                  <td>1.89"</td>
+                  <td>2.20"</td>
+                  <td>2.76"</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+      
+          <div class="image-container">
+            <img data-mce-fragment="1" height="250" width="250" alt="" src="https://cdn.shopify.com/s/files/1/2939/8336/files/3_Way_valve.png?v=1761700354">
+          </div>
+        </div>
+    </div> {% endcomment %}
+    <h3><span class="text-orange">Basic</span> Information:</h3>
+    <table class="specTable">
+        <tr>
+            <th class="tableHeaders">Feature</th>
+            <th class="tableHeaders">Specification</th>
+        </tr>
+        <tr>
+            <td>Model</td>
+            <td>SPM-A Series (e.g., SPM25-6-130A)</td>
+        </tr>
+        <tr>
+            <td>Inlet / Outlet Diameter</td>
+            <td>1" (25mm)</td>
+        </tr>
+        <tr>
+            <td>Max. Head</td>
+            <td>6 meters</td>
+        </tr>
+        <tr>
+            <td>Max. Flow Rate</td>
+            <td>44 GPM (approx. 3.2 m³/h)</td>
+        </tr>
+        <tr>
+            <td>Energy Efficiency Index (EEI)</td>
+            <td>≤ 0.20</td>
+        </tr>
+        <tr>
+            <td>Voltage / Frequency</td>
+            <td>230V, 50/60Hz</td>
+        </tr>
+        <tr>
+            <td>Power Consumption</td>
+            <td>4W - 65W</td>
+        </tr>
+        <tr>
+            <td>Max. System Pressure</td>
+            <td>10 bar (1.0 MPa)</td>
+        </tr>
+        <tr>
+            <td>Liquid Temperature Range</td>
+            <td>+2ºC to +110ºC (+35.6ºF to +230ºF)</td>
+        </tr>
+        <tr>
+            <td>Ambient Temperature</td>
+            <td>0ºC to +40ºC</td>
+        </tr>
+        <tr>
+            <td>Insulation Class</td>
+            <td>F</td>
+        </tr>
+        <tr>
+            <td>Motor Type</td>
+            <td>High-efficiency ECM (Permanent Magnet)</td>
+        </tr>
+        <tr>
+            <td>Control Signal</td>
+            <td>PWM (External control available)</td>
+        </tr>
+        <tr>
+            <td>Operating Modes</td>
+            <td>AUTO, Proportional Pressure, Constant Pressure, Constant Speed, Night Setback</td>
+        </tr>
+    </table>
+    <h3><span class="text-orange">Advanced &</span> Auxiliary Technical Specifications:</h3>
+    <table class="specTable">
+        <tr>
+            <th class="tableHeaders">Category</th>
+            <th class="tableHeaders">Technical Feature</th>
+            <th class="tableHeaders">Detailed Specification / Requirement</th>
+        </tr>
+        <tr>
+            <td rowspan="2">Regulatory Compliance</td>
+            <td>Energy Efficiency</td>
+            <td>ErP Directive (2009/125/EC)</td>
+        </tr>
+        <tr>
+            <td>Environmental Standards</td>
+            <td>RoHS II Directive (2011/65/EU)</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Wiring Configuration</td>
+            <td>Power Cable (3-core)</td>
+            <td>Brown: Live (L) / Blue: Neutral (N) / Yellow-Green: Earth (PE)</td>
+        </tr>
+        <tr>
+            <td>PWM Signal Cable</td>
+            <td>Black: GND / Red: Signal Input / Yellow: Signal Output</td>
+        </tr>
+        <tr>
+            <td rowspan="3">Cavitation Prevention</td>
+            <td>Min. Intake @ 85ºC</td>
+            <td>0.5 meters (0.049 bar)</td>
+        </tr>
+        <tr>
+            <td>Min. Intake @ 90ºC</td>
+            <td>2.8 meters (0.27 bar)</td>
+        </tr>
+        <tr>
+            <td>Min. Intake @ 110ºC</td>
+            <td>11.0 meters (1.08 bar)</td>
+        </tr>
+        <tr>
+            <td rowspan="3">Internal Construction</td>
+            <td>Rotor Assembly</td>
+            <td>Permanent magnet rotor with stainless steel can assembly</td>
+        </tr>
+        <tr>
+            <td>Sealing System</td>
+            <td>High-resistance control box sealing with flat gaskets</td>
+        </tr>
+        <tr>
+            <td>Control Unit</td>
+            <td>Integrated PCB with frequency conversion electronics</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Operational Safety</td>
+            <td>Electronic Protection</td>
+            <td>Locked-rotor protection and dry-run resistance</td>
+        </tr>
+        <tr>
+            <td>Voltage Faults</td>
+            <td>Automatic Overvoltage and Undervoltage shutdown</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Installation Limits</td>
+            <td>Installation Orientation</td>
+            <td>Motor shaft must be strictly horizontal</td>
+        </tr>
+        <tr>
+            <td>Media Compatibility</td>
+            <td>Pure water only (not for medical or chemical use)</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Scalability</td>
+            <td>Thermal Capacity (Single)</td>
+            <td>Suitable for systems up to 40KW</td>
+        </tr>
+        <tr>
+            <td>Thermal Capacity (Series)</td>
+            <td>Suitable for systems up to 95KW (2x Pumps)</td>
+        </tr>
+    </table>
+</div>
+
+<div id="reviewsDetails" class="reviews-details content">
+    <h1>Reviews</h1>
+    <!-- Start of Judge.me code -->
+    <div style='clear:both'></div>
+    <div id='judgeme_product_reviews' class='jdgm-widget jdgm-review-widget' data-id='{{ product.id }}'>
+        {{ product.metafields.judgeme.widget }}
+    </div>
+    <!-- End of Judge.me code -->
+
+</div>
+
+<div id="manualDetails" class="manual-details content">
+    <div>
+        <h2>Technical & User <strong class="text-orange">Manuals</strong></h2>
+        <p>This documentation covers many of the topics of interest to end-users and maintenance staff. For any
+            additional inquiries, <strong class="text-orange">contact us.</strong></p>
+
+        <a class="manual-link" href="https://drive.google.com/file/d/1KjFg13gzPREjHMNsPakofIiS2XlZxs0g/preview" target="_blank"><span class="ecom-iconlist--icon"
+                data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor">
+                    <path
+                        d="M365.3 125.3l-106.5-106.5C246.7 6.742 230.5 0 213.5 0H64C28.65 0 0 28.65 0 64l.0065 384c0 35.35 28.65 64 64 64H320c35.35 0 64-28.65 64-64V170.5C384 153.5 377.3 137.3 365.3 125.3zM224 34.08c4.477 1.566 8.666 3.846 12.12 7.299l106.5 106.5C346.1 151.3 348.4 155.5 349.9 160H240C231.2 160 224 152.8 224 144V34.08zM352 448c0 17.64-14.36 32-32 32H64c-17.64 0-32-14.36-32-32V64c0-17.64 14.36-32 32-32h128v112C192 170.5 213.5 192 240 192H352V448zM208 240C208 231.2 200.8 224 192 224S176 231.2 176 240v121.4L123.3 308.7C120.2 305.6 116.1 304 112 304S103.8 305.6 100.7 308.7c-6.25 6.25-6.25 16.38 0 22.62l80 80c6.25 6.25 16.38 6.25 22.62 0l80-80c6.25-6.25 6.25-16.38 0-22.62s-16.38-6.25-22.62 0L208 361.4V240z">
+                    </path>
+                </svg></span>
+            <div class="ecom-iconlist-content">
+                <p class="ecom-iconlist--title">Pump High Efficiency 1" Manual</p>
+            </div>
+        </a>
+        <div class="manualContainer">
+            <iframe height="640" width="80%" src="https://drive.google.com/file/d/1KjFg13gzPREjHMNsPakofIiS2XlZxs0g/preview" frameborder="0"></iframe>
+        </div>
+
+        <a class="manual-link" href="https://drive.google.com/file/d/1IMixfZgjRQDnQWskvXoRjXLAgq1Bfnjg/preview" target="_blank"><span class="ecom-iconlist--icon"
+                data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor">
+                    <path
+                        d="M365.3 125.3l-106.5-106.5C246.7 6.742 230.5 0 213.5 0H64C28.65 0 0 28.65 0 64l.0065 384c0 35.35 28.65 64 64 64H320c35.35 0 64-28.65 64-64V170.5C384 153.5 377.3 137.3 365.3 125.3zM224 34.08c4.477 1.566 8.666 3.846 12.12 7.299l106.5 106.5C346.1 151.3 348.4 155.5 349.9 160H240C231.2 160 224 152.8 224 144V34.08zM352 448c0 17.64-14.36 32-32 32H64c-17.64 0-32-14.36-32-32V64c0-17.64 14.36-32 32-32h128v112C192 170.5 213.5 192 240 192H352V448zM208 240C208 231.2 200.8 224 192 224S176 231.2 176 240v121.4L123.3 308.7C120.2 305.6 116.1 304 112 304S103.8 305.6 100.7 308.7c-6.25 6.25-6.25 16.38 0 22.62l80 80c6.25 6.25 16.38 6.25 22.62 0l80-80c6.25-6.25 6.25-16.38 0-22.62s-16.38-6.25-22.62 0L208 361.4V240z">
+                    </path>
+                </svg></span>
+            <div class="ecom-iconlist-content">
+                <p class="ecom-iconlist--title">Pump High Efficiency 1" Technical Specification</p>
+            </div>
+        </a>
+        <div class="manualContainer">
+            <iframe height="640" width="80%" src="https://drive.google.com/file/d/1IMixfZgjRQDnQWskvXoRjXLAgq1Bfnjg/preview" frameborder="0"></iframe>
+        </div>
+
+    </div>
+</div>
+
+<div id="certificationsDetails" class="manual-details content">
+    <div>
+        <h2>Technical & User <strong class="text-orange">Certifications</strong></h2>
+        <p>This documentation covers many of the topics of interest to end-users and maintenance staff. For any
+            additional inquiries, <strong class="text-orange">contact us.</strong></p>
+
+        <a class="manual-link" href="https://drive.google.com/file/d/16VGRZzf95XAf4PP8BXSjrwx7qzEYs0Ry/preview" target="_blank"><span class="ecom-iconlist--icon"
+                data-image="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor">
+                    <path
+                        d="M365.3 125.3l-106.5-106.5C246.7 6.742 230.5 0 213.5 0H64C28.65 0 0 28.65 0 64l.0065 384c0 35.35 28.65 64 64 64H320c35.35 0 64-28.65 64-64V170.5C384 153.5 377.3 137.3 365.3 125.3zM224 34.08c4.477 1.566 8.666 3.846 12.12 7.299l106.5 106.5C346.1 151.3 348.4 155.5 349.9 160H240C231.2 160 224 152.8 224 144V34.08zM352 448c0 17.64-14.36 32-32 32H64c-17.64 0-32-14.36-32-32V64c0-17.64 14.36-32 32-32h128v112C192 170.5 213.5 192 240 192H352V448zM208 240C208 231.2 200.8 224 192 224S176 231.2 176 240v121.4L123.3 308.7C120.2 305.6 116.1 304 112 304S103.8 305.6 100.7 308.7c-6.25 6.25-6.25 16.38 0 22.62l80 80c6.25 6.25 16.38 6.25 22.62 0l80-80c6.25-6.25 6.25-16.38 0-22.62s-16.38-6.25-22.62 0L208 361.4V240z">
+                    </path>
+                </svg></span>
+            <div class="ecom-iconlist-content">
+                <p class="ecom-iconlist--title">Single Room Energy Recovery Ventilator (ERV) Certification</p>
+            </div>
+        </a>
+        <div class="manualContainer">
+            <iframe height="640" width="80%" src="https://drive.google.com/file/d/16VGRZzf95XAf4PP8BXSjrwx7qzEYs0Ry/preview" frameborder="0"></iframe>
+        </div>
+    </div>
+</div>
+
+<script>
+    const featuresOption = document.getElementById('features');
+    //const specsOption = document.getElementById('specs');
+    const reviewsOption = document.getElementById('reviews');
+    //const manualOption = document.getElementById('manual');
+    // const certificationsOption = document.getElementById('certifications');
+
+    featuresOption.addEventListener("click", () => {
+        featuresOption.classList.add("active-detail")
+        //specsOption.classList.remove('active-detail')
+        reviewsOption.classList.remove('active-detail')
+        //manualOption.classList.remove('active-detail')
+        //certificationsOption.classList.remove('active-detail')
+    });
+
+//    specsOption.addEventListener("click", () => {
+//        specsOption.classList.toggle("active-detail")
+//        featuresOption.classList.remove('active-detail')
+//        reviewsOption.classList.remove('active-detail')
+//        manualOption.classList.remove('active-detail')
+//        certificationsOption.classList.remove('active-detail')
+//    });
+
+    reviewsOption.addEventListener("click", () => {
+        reviewsOption.classList.add("active-detail")
+        featuresOption.classList.remove('active-detail')
+        //specsOption.classList.remove('active-detail')
+        //manualOption.classList.remove('active-detail')
+        //certificationsOption.classList.remove('active-detail')
+    });
+
+ // manualOption.addEventListener("click", () => {
+    //  manualOption.classList.toggle("active-detail")
+    //  featuresOption.classList.remove('active-detail')
+    //  specsOption.classList.remove('active-detail')
+    //  reviewsOption.classList.remove('active-detail')
+    //  certificationsOption.classList.remove('active-detail')
+  //});
+//
+//    certificationsOption.addEventListener("click", () => {
+//        certificationsOption.classList.toggle("active-detail")
+//        featuresOption.classList.remove('active-detail')
+//        specsOption.classList.remove('active-detail')
+//        reviewsOption.classList.remove('active-detail')
+//        manualOption.classList.remove('active-detail')
+//    });
+
+
+    function changeContent(item) {
+
+        console.log(item)
+        let content = document.querySelectorAll('.content');
+        content.forEach(function (content) {
+            content.style.display = 'none'
+        });
+
+        const activeContent = document.getElementById(item)
+
+        activeContent.style.display = 'block'
+    }
+
+    changeContent('featureDetails');
+</script>
+
+{% schema %}
+{
+"name": "Features Section",
+"tag": "section",
+"class": "feature-product-section",
+"settings": [
+{
+"type": "inline_richtext",
+"label": "Title",
+"id": "inline_richtext_1"
+},
+{
+"type": "image_picker",
+"id": "image_picker_1",
+"label": "Main Image"
+}
+],
+"blocks": [
+{
+"type": "mainfeatures",
+"name": "Main Features",
+"settings": [
+{
+"type": "inline_richtext",
+"id": "inline_richtext_settings",
+"label": "Title Product"
+}
+]
+}
+],
+"presets": [
+{
+"name": "Hydro One",
+"settings": {
+
+}
+}
+]
+}
+{% endschema %}
