@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "performance_dashboard": {
+      "type": "performance-test-dashboard",
+      "settings": {}
+    }
+  },
+  "order": ["performance_dashboard"]
+}

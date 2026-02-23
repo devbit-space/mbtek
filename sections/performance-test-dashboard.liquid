@@ -1,0 +1,147 @@
+{% comment %}
+  Performance Test Dashboard — use with template page.performance-test
+  Creates a page at /pages/performance-test (create page in Admin and assign this template)
+{% endcomment %}
+<div class="container mt__60 mb__60" id="performance-test-dashboard">
+  <h1 class="h2 mb__20">Performance Test Dashboard</h1>
+  <p class="mb__30">Use this page to measure load times and Core Web Vitals–style metrics. Run in incognito and/or with throttling for realistic results.</p>
+
+  <div class="perf-grid" style="display:grid; gap:1.5rem; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); margin-bottom:2rem;">
+    <div class="perf-card" style="border:1px solid #e0e0e0; border-radius:8px; padding:1.25rem; background:#fafafa;">
+      <h2 class="h4" style="margin:0 0 0.5rem 0;">Navigation Timing</h2>
+      <table class="perf-table" style="width:100%; font-size:0.9rem;">
+        <tbody>
+          <tr><td>DOM Ready</td><td id="perf-dom"><em>…</em></td></tr>
+          <tr><td>Window Load</td><td id="perf-load"><em>…</em></td></tr>
+          <tr><td>DOM Interactive</td><td id="perf-dom-interactive"><em>…</em></td></tr>
+          <tr><td>First Byte (TTFB)</td><td id="perf-ttfb"><em>…</em></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="perf-card" style="border:1px solid #e0e0e0; border-radius:8px; padding:1.25rem; background:#fafafa;">
+      <h2 class="h4" style="margin:0 0 0.5rem 0;">Core Web Vitals (when available)</h2>
+      <table class="perf-table" style="width:100%; font-size:0.9rem;">
+        <tbody>
+          <tr><td>LCP</td><td id="perf-lcp"><em>…</em></td></tr>
+          <tr><td>FID / INP</td><td id="perf-fid"><em>…</em></td></tr>
+          <tr><td>CLS</td><td id="perf-cls"><em>…</em></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="perf-card" style="border:1px solid #e0e0e0; border-radius:8px; padding:1.25rem; background:#fafafa;">
+      <h2 class="h4" style="margin:0 0 0.5rem 0;">Resources</h2>
+      <table class="perf-table" style="width:100%; font-size:0.9rem;">
+        <tbody>
+          <tr><td>DOM nodes (approx)</td><td id="perf-nodes"><em>…</em></td></tr>
+          <tr><td>Scripts</td><td id="perf-scripts"><em>…</em></td></tr>
+          <tr><td>Stylesheets</td><td id="perf-styles"><em>…</em></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="perf-suggestions" style="border:1px solid #e0e0e0; border-radius:8px; padding:1.25rem; background:#f5f5f5;">
+    <h2 class="h4" style="margin:0 0 0.75rem 0;">Suggestions</h2>
+    <ul id="perf-suggestions-list" style="margin:0; padding-left:1.25rem; font-size:0.9rem;"></ul>
+  </div>
+</div>
+
+<script>
+(function() {
+  function formatMs(ms) {
+    if (ms == null || typeof ms !== 'number') return '—';
+    return Math.round(ms) + ' ms';
+  }
+  function set(id, text) {
+    var el = document.getElementById(id);
+    if (el) el.innerHTML = text;
+  }
+  function addSuggestion(msg) {
+    var list = document.getElementById('perf-suggestions-list');
+    if (list) { var li = document.createElement('li'); li.textContent = msg; list.appendChild(li); }
+  }
+
+  if (!window.performance || !window.performance.timing) {
+    set('perf-dom', 'N/A');
+    set('perf-load', 'N/A');
+    set('perf-ttfb', 'N/A');
+    set('perf-dom-interactive', 'N/A');
+    addSuggestion('Navigation Timing not fully supported.');
+  } else {
+    var t = performance.timing;
+    var domReady = t.domContentLoadedEventEnd - t.navigationStart;
+    var loadEnd = t.loadEventEnd - t.navigationStart;
+    var domInteractive = t.domInteractive - t.navigationStart;
+    var ttfb = t.responseStart - t.navigationStart;
+
+    set('perf-dom', formatMs(domReady));
+    set('perf-load', formatMs(loadEnd));
+    set('perf-dom-interactive', formatMs(domInteractive));
+    set('perf-ttfb', formatMs(ttfb));
+
+    if (ttfb > 600) addSuggestion('TTFB is high; check server and hosting.');
+    if (loadEnd > 5000) addSuggestion('Full load is slow; consider deferring non-critical scripts and images.');
+  }
+
+  if (document.readyState === 'complete') {
+    fillCwv();
+    fillResources();
+  } else {
+    window.addEventListener('load', function() {
+      fillCwv();
+      fillResources();
+    });
+  }
+
+  function fillCwv() {
+    if (typeof PerformanceObserver === 'undefined') {
+      set('perf-lcp', '—');
+      set('perf-fid', '—');
+      set('perf-cls', '—');
+      return;
+    }
+    try {
+      new PerformanceObserver(function(list) {
+        var entries = list.getEntries();
+        var last = entries[entries.length - 1];
+        if (last) set('perf-lcp', formatMs(last.startTime));
+      }).observe({ type: 'largest-contentful-paint', buffered: true });
+    } catch (e) { set('perf-lcp', '—'); }
+    try {
+      new PerformanceObserver(function(list) {
+        var entries = list.getEntries();
+        for (var i = 0; i < entries.length; i++)
+          if (entries[i].name === 'first-input') { set('perf-fid', formatMs(entries[i].processingStart - entries[i].startTime)); break; }
+      }).observe({ type: 'first-input', buffered: true });
+    } catch (e) { set('perf-fid', '—'); }
+    var cls = 0;
+    try {
+      new PerformanceObserver(function(list) {
+        for (var i = 0; i < list.getEntries().length; i++) {
+          var e = list.getEntries()[i];
+          if (!e.hadRecentInput) cls += e.value;
+        }
+        set('perf-cls', cls.toFixed(3));
+      }).observe({ type: 'layout-shift', buffered: true });
+    } catch (e) { set('perf-cls', '—'); }
+  }
+
+  function fillResources() {
+    var scripts = document.querySelectorAll('script[src]').length;
+    var styles = document.querySelectorAll('link[rel="stylesheet"]').length;
+    var nodes = document.getElementsByTagName('*').length;
+    set('perf-nodes', String(nodes));
+    set('perf-scripts', String(scripts));
+    set('perf-styles', String(styles));
+    if (scripts > 25) addSuggestion('Many script tags; consider combining or deferring non-critical scripts.');
+    if (styles > 10) addSuggestion('Many stylesheets; consider critical CSS and merging where possible.');
+  }
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Performance test",
+  "settings": []
+}
+{% endschema %}
